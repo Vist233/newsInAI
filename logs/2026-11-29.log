@@ -25,3 +25,13 @@
 [09:21:45] insight 对你 115 字
 [09:21:45] 内容写入 content/2026-11-29.json，共 37 条
 [09:21:45] build rc=0 items: 37 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
+[09:21:48] commit rc=0 [main f604fc0] daily: 2026-11-29 自动更新
+[09:21:53] push main rc=0    bc3f8a1..f604fc0  main -> main
+[09:22:06] insight 今天 250 字
+[09:22:14] 站点验证：2026-11-29 已上线
+[09:22:14] === 完成，降级项 0 ===
+[09:22:27] insight 转向 111 字
+[09:24:17] insight 对你 长度 162 不在 15-120，重试
+[09:24:55] insight 对你 117 字
+[09:24:55] 内容写入 content/2026-11-29.json，共 37 条
+[09:24:55] build rc=0 items: 37 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
