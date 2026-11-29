@@ -39,3 +39,7 @@
 [18:25:20] insight 对你 0 字
 [18:25:20] 内容写入 content/2026-11-28.json，共 25 条
 [18:25:20] build rc=0 items: 25 | kinds: ['hacker_news', 'news', 'paper', 'youtube']
+[18:25:21] commit rc=0 [main bc3f8a1] daily: 2026-11-28 自动更新
+[18:25:26] push main rc=0    6854077..bc3f8a1  main -> main
+[18:25:49] 站点验证：2026-11-28 已上线
+[18:25:49] === 完成，降级项 0 ===

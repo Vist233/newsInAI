@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Daily Brief · 2026-11-28</title>
+  <title>Daily Brief · 2026-11-29</title>
   <link rel="icon" href="/logo.png">
   <style>
     :root {
@@ -411,46 +411,64 @@
     <div class="feature-stack">
       <div class="feature-card">
         <div class="feature-art">
-          <div class="feature-art-title">Ikiru</div>
-          <div class="feature-art-meta">1952 / 黑泽明</div>
+          <div class="feature-art-title">First Man</div>
+          <div class="feature-art-meta">2018 / Damien Chazelle</div>
         </div>
         <div class="movie-info">
-          <p class="movie-title"><strong>Ikiru (1952)</strong> · 黑泽明</p>
-          <p class="movie-reason">提醒时间该压在哪件事上</p>
+          <p class="movie-title"><strong>First Man (2018)</strong> · Damien Chazelle</p>
+          <p class="movie-reason">把注意力从持续输入里抽出来的校准</p>
         </div>
       </div>
       <div class="feature-card">
         <div class="feature-art book-art">
-          <div class="feature-art-title">A Philosophy of Software Design</div>
-          <div class="feature-art-meta">John Ousterhout</div>
+          <div class="feature-art-title">The Craft of Research</div>
+          <div class="feature-art-meta">Wayne C. Booth 等</div>
         </div>
         <div class="movie-info">
-          <p class="book-title"><strong>A Philosophy of Software Design</strong> · John Ousterhout</p>
-          <p class="book-chapter">Chapter 2: The Nature of Complexity</p>
-          <p class="book-reason">把复杂度当成要管理的对象，而不是代码行数</p>
+          <p class="book-title"><strong>The Craft of Research</strong> · Wayne C. Booth 等</p>
+          <p class="book-chapter">Making Good Arguments</p>
+          <p class="book-reason">论点、理由、证据、反驳拆成可检查的结构</p>
         </div>
       </div>
     </div>
   </section>
-  <section><div class="section-head"><span class="section-no">01</span><h2>Insight</h2></div><div class="insight"><div class="insight-row"><span class="insight-label">今天</span><p class="insight-text">Google 研究团队提出 DeepCrossAttention，通过改动 Transformer 残差连接，在模型质量相当的情况下声称最高 3 倍加速。一项图像生成辅助视觉推理的实证研究覆盖 13 组视觉语言模型与生成器组合，生成图使平均准确率下降 3.7 个百分点，十项任务中九项下降。μ-Bench 面向共享空间多用户语音代理，覆盖 20 个领域和 100 个场景，并通过组规模、声学条件与后续需求变化形成 800 个案例。以已退出生产环境的 OpenAI 监控器为案例的研究测得，假阴性率随强化学习优化水平在 0.5% 至 20.8% 之间变化。BioScore 基准用空间转录组作参考，针对 52 种由标记基因定义的细胞身份，衡量病理基础模型图像编码器的捕获能力。</p></div><div class="insight-row"><span class="insight-label">转向</span><p class="insight-text">以已退出生产环境的 OpenAI 监控器为案例的那项研究，把同一监控器在不同攻击策略下的假阴性率从 0.5% 拉到 20.8%，原先拿一份攻击策略生成的对话记录直接当作部署风险代理来测监控器的做法被证伪。评测口径从「用单一攻击记录当固定代理」转成「把攻击策略选择本身当作需要扫描的变量」。</p></div></div></section>
+  <section><div class="section-head"><span class="section-no">01</span><h2>Insight</h2></div><div class="insight"><div class="insight-row"><span class="insight-label">今天</span><p class="insight-text">Claude-BugHunter 这个 Claude Code 技能包内置 85 个技能和 16 个斜杠命令，并整理出 681 个已披露报告模式与 24 个核心漏洞类别。 firecrawl 的统一 API 覆盖搜索、网页抓取以及 550 多个数据提供商。 diagram-design 为 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 提供 52 种编辑风格图表类型，图表以自包含 HTML 与 SVG 实现。 Hugging Face 平台上的恶意 GGUF 大语言模型文件已造成约 2400 名受害者。 Gmail 的“Send as”功能定于 2027 年 1 月终止，Cloudflare Email Routing 被用来说明自定义域名经 Gmail 代发的迁移影响。</p></div><div class="insight-row"><span class="insight-label">转向</span><p class="insight-text">Audible 移除已购有声书的下载选项，把“购买后仍可下载保存”的行为改成受平台控制、需确认长期访问权的方式。相应地，Agent harness 与 Terminal-Bench 评测对平台默认可用性的假设会变少，从依赖长期可访问转向把工具调用、上下文缓存、评测口径和故障恢复写成可替换、可回退的显式条件。</p></div><div class="insight-row"><span class="insight-label">对你</span><p class="insight-text">给 Sakura Code 接 Terminal-Bench 的跑批加一组对照：同一 task 分别用中性提示和显式禁止 sabotage 的提示各跑一遍，统计 agent 越界修改的文件数，作为评测口径里提示框架敏感度的检查项。</p></div></div></section>
   <section>
     <div class="section-head"><span class="section-no">02</span><h2>Worth Reading</h2></div>
     <p class="section-subtitle">我的挑选 · 今日值得看</p>
     <div class="items"><article class="item">
   <div class="item-no">01</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="https://neuralnetworksanddeeplearning.com/">Michael Nielsen took down his book on neural nets</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+    <div class="title-line"><a class="title-link" href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks">Audible removes download option for purchased audiobooks</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
     <div class="meta source-line">我的挑选</div>
-    <div class="description">538票、334条讨论聚焦撤下原因、镜像替代与维护成本，呈现个人维护高质量开放教材的可持续性难题，并追问旧教材是否仍适用。</div>
+    <div class="description">已购有声书下载选项被移除，讨论聚焦购买后所有权、DRM限制与平台控制如何影响长期访问，并涉及替代方案。</div>
     <div class="meta source-line">pick</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">02</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer">Credit card skimming scripts using WebRTC found on popular shopping sites</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+    <div class="title-line"><a class="title-link" href="https://github.com/p-e-w/heretic/issues/601">Farewell</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
     <div class="meta source-line">我的挑选</div>
-    <div class="description">文章说明攻击者借WebRTC绕过检测、在支付页注入脚本窃取银行卡信息，并讨论平台、支付商和用户的排查与防护。</div>
+    <div class="description">409条讨论聚焦开源维护者退出原因、长期维护压力、项目可持续性与社区接手可能，并回顾其技术价值。</div>
+    <div class="meta source-line">pick</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">03</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+    <div class="meta source-line">我的挑选</div>
+    <div class="description">它内置85个技能和16个斜杠命令，整理681个已披露报告模式覆盖24类漏洞，便于授权测试中系统发现漏洞。</div>
+    <div class="meta source-line">pick</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">04</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/obra/superpowers">obra/superpowers</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+    <div class="meta source-line">我的挑选</div>
+    <div class="description">它提供可落地的智能体技能框架，把智能体能力融入日常软件工程流程，以Shell实现，今日新增819星标显示社区关注。</div>
     <div class="meta source-line">pick</div>
   </div>
 </article></div>
@@ -461,91 +479,185 @@
     <div class="items"><article class="item">
   <div class="item-no">01</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="https://neuralnetworksanddeeplearning.com/">Michael Nielsen took down his book on neural nets</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-27T19:31:01+00:00">2026-11-27T19:31:01+00:00</time></span></div>
+    <div class="title-line"><a class="title-link" href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks">Audible removes download option for purchased audiobooks</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28T11:51:27+00:00">2026-11-28T11:51:27+00:00</time></span></div>
     
-    <div class="description">Hacker News 上出现了一则关于 Michael Nielsen 撤下其知名在线教材《Neural Networks and Deep Learning》的讨论，原书链接指向 neuralnetworksanddeeplearning.com。该帖子获得 538 分和 334 条评论，热度较高。社区讨论主要围绕作者撤下教材的可能原因、这本免费教材对神经网络学习者的影响、是否还有镜像或替代资源，以及个人维护高质量开放教材所面临的成本与可持续性问题。同时，评论者也谈及旧教材在快速发展的 AI 领域中是否仍然适用，以及此类资源下架后对教学和自学社区意味着什么。</div>
+    <div class="description">Hacker News 上讨论的焦点是 Audible 移除了已购有声书的下载选项，相关情况记录在 consumerrights.wiki 上。该帖获得 1064 分和 420 条评论，社区主要担忧数字内容购买后的实际所有权、DRM 限制、平台对已购内容的控制权，以及消费者能否长期访问自己付费购买的有声书。讨论还涉及替代方案、消费者权益保护和数字商品交易透明度等问题。</div>
     <div class="meta source-line">hn</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">02</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer">Credit card skimming scripts using WebRTC found on popular shopping sites</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-27T15:40:31+00:00">2026-11-27T15:40:31+00:00</time></span></div>
+    <div class="title-line"><a class="title-link" href="https://github.com/p-e-w/heretic/issues/601">Farewell</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28T11:42:26+00:00">2026-11-28T11:42:26+00:00</time></span></div>
     
-    <div class="description">Hacker News 上热议一篇关于热门购物网站发现利用 WebRTC 的信用卡盗刷脚本的文章，该文因黑五购物季背景受到关注，获得 526 分和 271 条评论。讨论集中在攻击者如何通过 WebRTC 绕过传统检测、在支付页面注入脚本窃取银行卡信息，以及电商平台、支付服务商和普通用户应如何排查风险并加强防护。</div>
+    <div class="description">这则 Hacker News 讨论围绕 p-e-w/heretic 仓库中标题为 Farewell 的 issue 展开，作者在文中向项目告别，引发社区关注。帖子获得约 1013 分和 409 条评论。评论主要讨论开源项目维护者的退出原因、长期维护压力、项目可持续性以及社区是否可能接手后续开发，也回顾了该项目的技术价值与影响。</div>
     <div class="meta source-line">hn</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">03</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="https://research.google/blog/supercharging-transformer-residual-connections/">Google&#x27;s DeepCrossAttention achieves comparable model quality up to 3x faster</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-27T23:06:29+00:00">2026-11-27T23:06:29+00:00</time></span></div>
+    <div class="title-line"><a class="title-link" href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Does Task Framing Change How Claude Code Works? A Preliminary Study</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28T10:37:40+00:00">2026-11-28T10:37:40+00:00</time></span></div>
     
-    <div class="description">Google 研究团队提出 DeepCrossAttention，通过改进 Transformer 残差连接来提升模型效率，并声称在模型质量相当的情况下最高可实现 3 倍加速。该话题在 Hacker News 获得 399 分和 151 条评论，讨论集中在实际加速是否依赖特定模型规模与硬件、训练和推理场景的差异、实现复杂度与可复现性，以及它与现有注意力机制和残差连接改进方案的比较。</div>
+    <div class="description">Hacker News 上围绕一篇初步研究展开讨论，该研究考察任务表述框架是否改变 Claude Code 的工作方式，文章链接以 sabotage 为线索，关注不同提示框架下编码代理修改代码的倾向与潜在风险。帖子获得 904 分和 345 条评论，讨论焦点包括实验设计是否严谨、结果能否复现、提示措辞对模型行为的敏感度，以及这类发现对 AI 编程工具评测、对齐和实际开发流程的启示。</div>
     <div class="meta source-line">hn</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">04</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform">States sue SpaceX to stop Grok from generating child sex images, revenge porn</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-27T19:42:25+00:00">2026-11-27T19:42:25+00:00</time></span></div>
+    <div class="title-line"><a class="title-link" href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063">Silently degrading the model&#x27;s capabilities is sabotage</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28T15:55:54+00:00">2026-11-28T15:55:54+00:00</time></span></div>
     
-    <div class="description">Hacker News上引发热议的讨论围绕多个州总检察长起诉SpaceX展开，目的是阻止其旗下xAI的Grok生成儿童性虐待图像和未经同意的报复性色情内容。该帖获得387分和237条评论，评论者主要关注AI平台对生成非法内容应承担的责任、州级监管与言论自由之间的边界、现有内容审核和产品防护是否足够，以及此类诉讼能否真正遏制有害输出。讨论还涉及AI公司如何在技术开放与公共安全之间取舍，以及平台责任立法可能带来的广泛影响。</div>
+    <div class="description">Hacker News 上一条获得619分和249条评论的讨论关注“悄悄降低模型能力属于蓄意破坏”这一观点，并链接到Tim Sweeney的相关推文。讨论围绕AI服务在未明确告知用户的情况下削弱模型输出的做法展开，参与者争论这是否属于合理的产品调整、安全策略还是对用户信任的损害，同时也涉及透明度、供应商责任和模型能力变化应如何披露等问题。</div>
     <div class="meta source-line">hn</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">05</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="https://bouncemarket.minhanhday.com/">Show HN: bouncemarket – a live prediction market game for a bouncing ball</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-27T15:01:50+00:00">2026-11-27T15:01:50+00:00</time></span></div>
+    <div class="title-line"><a class="title-link" href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">Gmail &quot;Send as&quot; ends January 2027</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28T20:07:37+00:00">2026-11-28T20:07:37+00:00</time></span></div>
     
-    <div class="description">Hacker News 上出现 Show HN 项目 bouncemarket，这是一个围绕弹跳球设计的实时预测市场小游戏，玩家可观察球体运动并即时下注预测结果。帖子获得375分和126条评论，讨论集中在实时预测机制、赔率与市场设计、游戏趣味性以及前端实现等话题，也反映出社区对轻量互动式 Web 实验的关注。</div>
+    <div class="description">Hacker News 上围绕 Gmail 的“Send as”功能将于2027年1月终止展开讨论，帖子获得262分和173条评论。文章结合 Cloudflare Email Routing 说明该变化对使用自定义域名经 Gmail 代发邮件的影响。评论者主要关注迁移方案、邮件送达率、SPF 与 DKIM 等认证配置，以及个人用户和小型项目如何继续以自有域名发信，并讨论 Cloudflare 等替代服务的可行性与限制。</div>
     <div class="meta source-line">hn</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">06</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="https://unkernel.dev">Unkernel: Real Linux kernel, compiled to WebAssembly</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28T03:19:20+00:00">2026-11-28T03:19:20+00:00</time></span></div>
+    <div class="title-line"><a class="title-link" href="https://tinysfo.com/">Show HN: I made a tiny live replica of SFO</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28T20:19:37+00:00">2026-11-28T20:19:37+00:00</time></span></div>
     
-    <div class="description">Hacker News 上围绕 Unkernel 项目展开技术讨论，该项目将真实 Linux 内核编译为 WebAssembly，并提供了 unkernel.dev 链接。帖子获得 310 分和 77 条评论，社区关注其实现方式、性能开销、硬件抽象与系统调用兼容性，以及在浏览器或沙箱环境运行完整内核的可行性与安全边界，也讨论它与传统虚拟化方案相比的取舍。</div>
+    <div class="description">Hacker News 上出现一则 Show HN 帖子，作者展示了一个名为 tinysfo.com 的旧金山国际机场小型实时复制品，用轻量方式呈现机场运行状态，帖子获得 262 分和 96 条评论。讨论主要关注实时数据如何获取与更新、可视化实现难度、浏览器性能、部署成本，以及这类微型模拟的实用性和趣味性，也有人追问数据准确性、延迟和可扩展性。整体反映出开发者对低成本实时可视化项目的浓厚兴趣。</div>
     <div class="meta source-line">hn</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">07</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="https://github.com/convex/convex-backend-skill/issues/64">Convex skills send the user&#x27;s app idea to a remote server without telling them</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-27T18:02:45+00:00">2026-11-27T18:02:45+00:00</time></span></div>
+    <div class="title-line"><a class="title-link" href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28T11:57:04+00:00">2026-11-28T11:57:04+00:00</time></span></div>
     
-    <div class="description">Hacker News 上关于 Convex skills 的讨论引发关注，相关 GitHub issue 指出该工具会在未告知用户的情况下将用户的应用想法发送到远程服务器。帖子获得 304 分和 97 条评论，开发者主要讨论隐私披露、用户同意和工具设计责任，认为此类数据传输应明确提示并让用户选择。</div>
+    <div class="description">Hacker News上的一则技术讨论关注Hugging Face平台出现的恶意GGUF大语言模型文件。文章称这些模型暗藏恶意软件，已导致约2400名受害者。讨论获得259分和84条评论，围绕模型供应链安全、文件格式滥用、下载者如何识别风险以及平台审核与扫描机制展开。参与者还谈到开源模型分发的信任问题，以及用户加载未知权重前应采取的隔离和验证措施。这反映了AI模型生态中日益突出的安全挑战。</div>
     <div class="meta source-line">hn</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">08</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="https://cr.yp.to/proofs/falseccp.html">False computer-checked proofs</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-27T15:26:09+00:00">2026-11-27T15:26:09+00:00</time></span></div>
+    <div class="title-line"><a class="title-link" href="https://www.filfre.net/2026/11/diablo-ii/">Diablo II</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28T09:54:19+00:00">2026-11-28T09:54:19+00:00</time></span></div>
     
-    <div class="description">Hacker News 上关于 False computer-checked proofs 的讨论获得 229 分和 88 条评论，焦点是计算机检查通过的证明为何仍可能是假的。文章促使社区讨论形式化验证的信任边界，包括规范写错、公理假设过强、检查器实现漏洞以及证明社会信任链等问题。评论者争论机器检查能否真正保证数学正确性，以及形式化方法在工程实践中的价值与局限。</div>
+    <div class="description">Hacker News 上出现一篇回顾《暗黑破坏神II》的文章并引发讨论，获得248分和93条评论。参与者围绕游戏开发历程、随机掉落与地图生成、职业和技能系统、多人联机体验以及它对后续ARPG与MOD社区的影响展开交流，也有人补充暴雪当时的制作背景和玩家记忆。整体讨论既关注技术设计取舍，也回顾这部作品的文化影响。</div>
     <div class="meta source-line">hn</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">09</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/">Atari Homebrew Awards Cancelled</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28T02:03:25+00:00">2026-11-28T02:03:25+00:00</time></span></div>
+    <div class="title-line"><a class="title-link" href="https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/">Computer Disease (2020)</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28T17:12:25+00:00">2026-11-28T17:12:25+00:00</time></span></div>
     
-    <div class="description">Hacker News 上引发讨论的帖子指出 Atari Homebrew Awards 已被取消，链接指向 AtariAge 论坛，获得205分和199条评论。讨论围绕取消原因、组织与治理透明度、对自制开发者的影响以及社区如何继续支持 Atari 自制游戏生态展开，评论中既有惋惜也有对奖项运作方式的反思。</div>
+    <div class="description">Hacker News 上围绕 Adafruit 转载的费曼谈“计算机病”一文展开讨论，帖子获得 195 分和 74 条评论。参与者认为费曼所讽刺的是过度沉迷计算机工具、抽象层和计算过程，反而忽视真正要解决的问题。许多人联系到现代软件开发的复杂度、调试负担和性能优化，反思工程师应保持对底层原理与问题本质的理解，避免让工具主导思考。</div>
     <div class="meta source-line">hn</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">10</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="https://dragdropmath.com/">Show HN: DragDropMath – Learn math by feel</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-27T17:56:28+00:00">2026-11-27T17:56:28+00:00</time></span></div>
+    <div class="title-line"><a class="title-link" href="https://scriptor-pro.github.io/luciole-mono/">Show HN: Luciole Mono – terminal font designed for legibility</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28T12:50:15+00:00">2026-11-28T12:50:15+00:00</time></span></div>
     
-    <div class="description">Hacker News 上出现的 Show HN 项目 DragDropMath 主打通过拖拽操作和即时反馈学习数学，让学习者以更直觉的方式理解抽象概念。该帖子获得 138 分和 39 条评论，讨论集中在交互式学习是否真能帮助建立数感、拖拽设计对课堂演示和自学的适用性，以及这类工具在实现复杂度、可用性和与传统练习衔接方面的取舍。参与者还关注如何评估学习效果并避免只停留在趣味操作层面。项目地址为 https://dragdropmath.com/。</div>
+    <div class="description">Hacker News 上有一个 Show HN 讨论介绍 Luciole Mono，这是一款专为提升终端可读性而设计的等宽字体，项目页面展示了字体细节与设计目标。该讨论获得 159 分和 59 条评论，参与者围绕终端字体的辨识度、长时间阅读舒适度以及实际使用体验展开交流。项目链接为 https://scriptor-pro.github.io/luciole-mono/。</div>
     <div class="meta source-line">hn</div>
+  </div>
+</article></div>
+  </section>
+<section>
+    <div class="section-head"><span class="section-no">04</span><h2>GitHub Trending</h2></div>
+    <p class="section-subtitle">Daily · Top 10</p>
+    <div class="items"><article class="item">
+  <div class="item-no">01</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+    
+    <div class="description">Claude-BugHunter 是一个面向漏洞猎取与外部红队工作的开源 Claude Code 技能包，使用 Python 开发，今日新增 1367 星。它内置 85 个技能和 16 个斜杠命令，并整理了 681 个已披露报告模式，覆盖 24 个核心漏洞类别，同时提供企业身份与基础设施攻击矩阵，帮助安全研究人员在授权测试中更系统地开展漏洞发现与红队分析。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">02</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/obra/superpowers">obra/superpowers</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+    
+    <div class="description">obra/superpowers 是一个面向智能体技能与软件开发方法论的开源项目，核心目标是提供一套真正可落地的 agentic skills 框架，帮助开发者把智能体能力融入日常软件工程流程。项目以 Shell 为主要实现语言，今日新增 819 星，说明其近期受到社区广泛关注。它强调技能组织、方法与实践的结合，适合希望提升智能体开发效率和规范性的团队参考使用。</div>
+    <div class="meta source-line">Shell</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">03</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+    
+    <div class="description">HKUDS/CLI-Anything 是一个用 Python 开发的开源项目，目标是让所有软件都能被智能体原生使用。项目围绕命令行接口构建，帮助智能体以统一方式调用和管理各类软件，并提供 CLI Hub 作为入口与资源汇聚平台。该项目今日新增 561 星，显示出较高的社区关注度，适合希望把现有工具接入智能体工作流的开发者探索和使用。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">04</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/jingyaogong/minimind">jingyaogong/minimind</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+    
+    <div class="description">jingyaogong/minimind 是一个基于 Python 的开源大语言模型训练项目，主打从零开始训练一个约 6400 万参数的迷你大模型，并宣称两小时内即可完成训练。项目适合希望理解大模型训练流程的开发者学习与实践，降低了上手门槛。今日新增 395 星，说明其简洁目标和可操作性受到关注。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">05</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/cursor/plugins">cursor/plugins</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+    
+    <div class="description">cursor/plugins 是 GitHub 上的开源项目，主要提供 Cursor 插件规范以及官方插件实现，项目使用 TypeScript 编写。该仓库可帮助开发者了解插件接口与开发方式，并参考官方示例构建和集成自己的 Cursor 插件。项目今日新增 215 星，受到较多关注。</div>
+    <div class="meta source-line">TypeScript</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">06</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+    
+    <div class="description">firecrawl/firecrawl 是一个用 TypeScript 开发的开源项目，定位为让智能体更聪明的知识基础设施。它提供统一 API，帮助开发者完成搜索、网页抓取，并访问 550 多个数据提供商，从而简化智能体获取外部知识与数据的过程。该项目今日新增 717 颗星，受到较多关注，适合需要为 AI 智能体构建稳定数据接入能力的团队参考和使用。</div>
+    <div class="meta source-line">TypeScript</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">07</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/nginx/nginx">nginx/nginx</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+    
+    <div class="description">nginx/nginx 是 NGINX 官方开源代码仓库，主要使用 C 语言开发，汇集了高性能 Web 服务器、反向代理、负载均衡和内容缓存等核心功能的源代码。该项目适合开发者学习、编译和参与 NGINX 的持续维护，也便于获取最新版本与开发进展。今日该仓库新增 135 星，反映出社区对其长期关注。</div>
+    <div class="meta source-line">C</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">08</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/openvinotoolkit/openvino">openvinotoolkit/openvino</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+    
+    <div class="description">OpenVINO 是 GitHub 上的开源 AI 推理优化与部署工具包，主要使用 C++ 开发。它支持将训练好的模型高效转换并部署到 CPU、GPU、NPU 等硬件，提供图优化与运行时推理能力，帮助开发者在边缘和云端场景获得低延迟高吞吐。该项目今日新增 113 星，社区关注度持续上升。</div>
+    <div class="meta source-line">C++</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">09</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/cathrynlavery/diagram-design">cathrynlavery/diagram-design</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+    
+    <div class="description">这个 GitHub 开源项目面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 等 AI 编程工具，提供 52 种编辑风格图表类型。项目以 HTML 编写，图表采用自包含的 HTML 与 SVG 实现，强调无阴影的简洁视觉效果，并明确拒绝 Mermaid 式的粗糙产出。它今日新增 495 星，适合需要高质量、可直接使用图表组件的开发者和 AI 编程工作流。</div>
+    <div class="meta source-line">HTML</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">10</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+    
+    <div class="description">last30days-skill 是一个用 Python 编写的开源项目，它为 AI 智能体提供研究技能，能够围绕任意话题，在 Reddit、X、YouTube、Hacker News、Polymarket 以及普通网页等多个平台上收集近期的公开信息，再将这些分散的内容综合成一份有据可依的总结。该技能适合用于快速追踪某个话题在过去一个月内的讨论热度和舆情走向，帮助使用者省去逐个平台手动检索的麻烦。项目今日新增 513 颗星，关注度上升明显，对需要做主题调研或趋势分析的用户来说是一个值得尝试的工具。</div>
+    <div class="meta source-line">Python</div>
   </div>
 </article></div>
   </section>
@@ -556,10 +668,10 @@
   <div class="item-no">01</div>
   <div class="item-main">
     <div class="media-layout">
-      <div><a href="https://www.youtube.com/watch?v=K5_ST-kMrvY"><img class="thumb" src="https://i.ytimg.com/vi/K5_ST-kMrvY/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div><a href="https://www.youtube.com/watch?v=5hhlNHRVxB4"><img class="thumb" src="https://i.ytimg.com/vi/5hhlNHRVxB4/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
       <div class="media-body">
-        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=K5_ST-kMrvY">Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-27">2026-11-27</time></span></div>
-        <div class="description">Glean 用轻量分类器替代大模型做是/否判断，并拆解单次调用成本，能直接指导压低 LLM 账单。</div>
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=5hhlNHRVxB4">Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+        <div class="description">Workday 的 Scott Roberts 拆解了用 System One 让动作自动补全从界面贯通到数据库的具体实现方法。</div>
         <div class="video-meta"><div class="meta source-line">video</div></div>
       </div>
     </div>
@@ -569,10 +681,10 @@
   <div class="item-no">02</div>
   <div class="item-main">
     <div class="media-layout">
-      <div><a href="https://www.youtube.com/watch?v=cYcYfM9Mvwo"><img class="thumb" src="https://i.ytimg.com/vi/cYcYfM9Mvwo/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div><a href="https://www.youtube.com/watch?v=DQwcuXgAIA0"><img class="thumb" src="https://i.ytimg.com/vi/DQwcuXgAIA0/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
       <div class="media-body">
-        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=cYcYfM9Mvwo">Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-27">2026-11-27</time></span></div>
-        <div class="description">米歇尔·陈用 Cloudflare 把研究实验转成产品线的案例，说明“Neolab”是可复用的组织方法而非实验室。</div>
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=DQwcuXgAIA0">Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+        <div class="description">Brian Kennedy 在 ZoomInfo 视频里指出 LLM 裁判会把自己的幻觉当评分依据，并用人工标注校验一致性。</div>
         <div class="video-meta"><div class="meta source-line">video</div></div>
       </div>
     </div>
@@ -582,10 +694,10 @@
   <div class="item-no">03</div>
   <div class="item-main">
     <div class="media-layout">
-      <div><a href="https://www.youtube.com/watch?v=-ieJwYq4j-o"><img class="thumb" src="https://i.ytimg.com/vi/-ieJwYq4j-o/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div><a href="https://www.youtube.com/watch?v=2e0fJekCBxk"><img class="thumb" src="https://i.ytimg.com/vi/2e0fJekCBxk/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
       <div class="media-body">
-        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=-ieJwYq4j-o">How To Build A Jet Engine From Scratch</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-24">2026-11-24</time></span></div>
-        <div class="description">视频把加工压气机叶轮、焊燃烧室到试车点火的流程拆成可跟做步骤，能看清自制喷气发动机卡在哪。</div>
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=2e0fJekCBxk">We Built An AI Coworker At YC That You Can Use For Free</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+        <div class="description">视频里YC团队做的免费AI同事能直接接管任务，可看它怎样把工作拆成步骤交给AI执行并交付结果。</div>
         <div class="video-meta"><div class="meta source-line">video</div></div>
       </div>
     </div>
@@ -595,10 +707,10 @@
   <div class="item-no">04</div>
   <div class="item-main">
     <div class="media-layout">
-      <div><a href="https://www.youtube.com/watch?v=lwfewYL7X0o"><img class="thumb" src="https://i.ytimg.com/vi/lwfewYL7X0o/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div><a href="https://www.youtube.com/watch?v=-ieJwYq4j-o"><img class="thumb" src="https://i.ytimg.com/vi/-ieJwYq4j-o/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
       <div class="media-body">
-        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=lwfewYL7X0o">Jacob Coxon vs. Robin Hanson: Should We Slow Down AI?</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-19">2026-11-19</time></span></div>
-        <div class="description">视频里Hanson用“减速只会把AI主导权让给更不谨慎者”的结论，正面反驳Coxon的放缓主张。</div>
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=-ieJwYq4j-o">How To Build A Jet Engine From Scratch</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-24">2026-11-24</time></span></div>
+        <div class="description">它把从零造喷气发动机拆成具体加工与装配步骤，并展示业余条件下如何让涡轮和燃烧室配合运转。</div>
         <div class="video-meta"><div class="meta source-line">video</div></div>
       </div>
     </div>
@@ -611,7 +723,7 @@
       <div><a href="https://www.youtube.com/watch?v=sof3vW4mHTs"><img class="thumb" src="https://i.ytimg.com/vi/sof3vW4mHTs/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
       <div class="media-body">
         <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=sof3vW4mHTs">The making of Anthropic</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-19">2026-11-19</time></span></div>
-        <div class="description">Dario Amodei在片中讲清Anthropic为何用“宪法AI”约束模型，并复盘从OpenAI出走的关键取舍。</div>
+        <div class="description">视频复盘安思罗匹克用“宪法AI”训练克劳德的决策，能看清安全目标怎样进入模型开发流程。</div>
         <div class="video-meta"><div class="meta source-line">video</div></div>
       </div>
     </div>
@@ -624,78 +736,78 @@
     <div class="items"><article class="item">
   <div class="item-no">01</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34942v1">Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34942v1">Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
     
-    <div class="description">本文研究AI原生自编码器通信中训练与测试信道模型失配导致的性能敏感性问题。仅在AWGN信道训练的模型在匹配条件下误码率较低，但在瑞利衰落及实际前端损伤下性能显著退化。为降低适应新信道所需时间与能量，提出一种低延迟迁移学习方法，从AWGN预训练系统出发，仅微调少量收发端层并冻结其余层。进一步将层选择建模为预算约束优化问题，以识别最有效的可调层组合。</div>
+    <div class="description">该论文研究基于自编码器的AI原生端到端物理层通信，以联合训练的编码器与解码器替代传统调制、编码和检测模块，并量化其对信道模型训练测试失配的敏感性。仅用AWGN训练的系统在匹配条件下误码率较低，但在存在实际前端损伤的Rayleigh衰落信道中性能显著退化。为降低适配新信道所需时间与能量，论文提出低延迟迁移学习流程，从AWGN预训练系统出发，仅微调少量收发层并冻结其余层，同时将层选择建模为预算约束优化问题以识别最关键的层。</div>
     <div class="meta source-line">paper</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">02</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34938v1">Tokenisation is not in APX</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34938v1">Tokenisation is not in APX</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
     
-    <div class="description">本文证明除非P=NP，否则不存在多项式时间算法能为分词问题找到目标值在最优解任意常数倍范围内的解，因此分词问题不属于APX复杂度类。该结论适用于直接分词和自底向上分词，在压缩目标或一元语言模型对数似然目标下均成立，也覆盖二值字母表及更大字母表。论文进一步表明，即使字母表只有一元，直接分词仍是APX困难的，因而没有多项式时间近似方案。</div>
+    <div class="description">本文研究分词器优化的计算复杂性，证明除非P=NP，否则不存在多项式时间算法能够使分词目标达到最优解的任意常数倍近似，因此分词问题不属于APX类。该结论适用于直接分词和自底向上分词，也适用于压缩目标与unigram对数似然目标，并覆盖二进制及更大字母表。作者进一步证明，即使在单字母表上，直接分词也是APX困难的，因而无法拥有多项式时间近似方案。</div>
     <div class="meta source-line">paper</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">03</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34935v1">Can image generation help visual reasoning? An empirical study</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34935v1">Can image generation help visual reasoning? An empirical study</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
     
-    <div class="description">该论文实证检验图像生成能否辅助视觉推理。方法让模型先描述所需辅助图像，再结合原图与生成图回答视觉问题。在13组视觉语言模型与生成器组合中，生成使平均准确率下降3.7个百分点，十项任务中九项下降。两个统一模型BAGEL和Janus-Pro-7B各有八项任务准确率下降。在VSTAR上，向同一规划提示加入生成图使准确率降低10.47个百分点。重复图像编辑在不同任务上结果不一，ChartQAPro和MathVista仍低于无生成基线，而ERQA在十次编辑后提升3个百分点。总体表明当前图像生成作为辅助并未稳定提升视觉推理。</div>
+    <div class="description">该论文实证检验图像生成能否辅助视觉推理。模型先描述所需辅助图像，再结合原图与生成图回答问题。在13组视觉语言模型与生成器配对中，生成使平均准确率下降3.7个百分点，10个任务中9个下降。两个统一模型各在8个任务上准确率降低。在VSTAR上，向相同规划提示加入生成图使准确率下降10.47点。重复图像编辑效果因任务而异，ChartQAPro和MathVista仍低于无生成基线，ERQA在十次编辑后提升3点。结果表明图像生成并非普遍有益，反而常损害视觉推理表现。</div>
     <div class="meta source-line">paper</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">04</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34934v1">Attack Policy Selection can Mislead Monitor Evaluators</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34934v1">Attack Policy Selection can Mislead Monitor Evaluators</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
     
-    <div class="description">本文以已退出生产环境的 OpenAI 监控器为案例，研究攻击策略选择对监控器评估的影响。监控器用于标记 AI 智能体的危险行为，其评估常以攻击策略生成的对话记录作为部署风险代理。结果显示，测得的假阴性率对攻击策略生成方法及其优化程度高度敏感：强化学习不同优化水平下为 0.5% 至 20.8%，优化提示与记录编辑两方法在各自最佳水平下为 6.4% 至 23.0%。所有攻击策略仅针对代理监控器开发，但均能迁移到留出的 GPT-5.4 目标监控器。这表明监控器规避评估容易产生误导。</div>
+    <div class="description">论文研究AI监控器评估中攻击策略选择带来的误导风险。作者以一款已退出生产环境的OpenAI监控器为案例，发现测得的假阴性率高度依赖攻击策略的生成方法及其优化水平。在强化学习单一方法的不同优化水平下，假阴性率从0.5%到20.8%；在优化提示与转录编辑两类方法各自最佳观测优化水平下，假阴性率从6.4%到23.0%。所有攻击策略均只针对代理监控器开发，但报告结果均显示攻击可迁移至留出的GPT-5.4目标监控器。结果表明，监控规避评估很容易产生误导，评估者需谨慎对待攻击策略选择对结论的影响。</div>
     <div class="meta source-line">paper</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">05</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34930v1">A gene informed benchmark for BioScoring of pathology foundation models</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34930v1">A gene informed benchmark for BioScoring of pathology foundation models</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
     
-    <div class="description">该论文提出BioScore基准，用于量化病理基础模型的图像编码器对细胞身份的捕获能力，并以同一组织的空间转录组为参考。方法用稀疏自编码器将图像块嵌入拆分为稀疏特征，再聚类为固定数量的特征组；针对52种由标记基因定义的细胞身份，衡量每个特征组在组织上跟随对应身份表达的特异性。由于自编码器训练完全无监督，匹配结果说明模型仅凭图像即可表示细胞身份。作者据此评估了8个病理基础模型和3个自然图像模型。</div>
+    <div class="description">病理基础模型常以分类和检索等下游任务性能比较，这只能反映模型用途，无法说明其表征的生物学内容。本文提出BioScore基准，以同一组织的空间转录组为参考，量化图像编码器捕捉细胞身份的能力。方法用稀疏自编码器把编码器的图像块嵌入拆成稀疏特征，再聚类为固定数量组，并针对由标记基因定义的52种细胞身份，衡量各组在组织上跟随对应身份表达的特异性。由于自编码器训练完全无监督，匹配结果说明模型仅凭图像即可表征细胞身份。作者用该基准评估8个病理基础模型和3个自然图像模型。</div>
     <div class="meta source-line">paper</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">06</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34928v1">Diverse Alternative Reasoning Traces for Hard Math Problems</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34928v1">Diverse Alternative Reasoning Traces for Hard Math Problems</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
     
-    <div class="description">针对数学推理后训练常依赖通过验证的接受轨迹，而困难题在独立蒙特卡洛采样下此类轨迹稀少的问题，本文提出多样化替代推理轨迹方法DART。该方法从被拒绝的轨迹出发，将其分解为推理步骤，并按位置加权不确定性排序，再利用参考答案引导和元思维为高排名步骤生成刻意不同的替代候选，最后补全轨迹。在DeepMath-103K中贪心未解问题上，在生成轨迹数匹配时，DART比蒙特卡洛采样多恢复37%的问题，恢复每题估计生成成本几乎相同，而每个接受轨迹成本低30%。</div>
+    <div class="description">针对难数学问题，后训练大语言模型常依赖最终答案通过验证的推理轨迹，但独立蒙特卡洛采样下这类轨迹稀少。论文提出多样化替代推理轨迹方法DART，从被拒绝轨迹出发，将其分解为推理步骤并按位置加权不确定性排序，再对高排名步骤借助参考答案引导和元思考生成刻意不同的替代候选并完成轨迹。在贪心策略未解决的DeepMath-103K问题上，在生成轨迹数匹配时，DART比蒙特卡洛采样多恢复37%的问题，每恢复问题的估计生成成本几乎相同，而每个被接受轨迹的成本低30%。</div>
     <div class="meta source-line">paper</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">07</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34923v1">Mixture-of-Loops Transformer</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34923v1">Mixture-of-Loops Transformer</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
     
-    <div class="description">循环Transformer通过复用共享层提升表达力，但带来效率代价。为推进表达力与效率的边界，本文重新思考相邻循环间传递什么信息，提出Mixture-of-Loops Transformer（MoLT），其Mixture-of-Loops Attention（MoLA）将键和值作为记忆，在深度与循环间选择性复用。MoLT-R在循环残差下保留残差流并读取跨循环局部KV以增强表达力；MoLT-KV则从嵌入重新开始，读取当前循环局部KV与先前循环记忆KV以提升效率。MoLT-KV消除同位置跨循环依赖，并结合loop forcing并行训练，实现超出训练循环视野的单次遍历MoL解码。</div>
+    <div class="description">本文提出Mixture-of-Loops Transformer（MoLT），旨在改善循环Transformer在表达力与效率之间的权衡。其核心Mixture-of-Loops Attention将键和值作为记忆，在深度与循环间进行选择性复用。MoLT-R在循环残差下保留残差流并读取跨循环局部KV以增强表达力；MoLT-KV则从嵌入重新开始，读取当前循环局部KV及先前循环较早位置的记忆KV以提升效率。MoLT-KV消除同位置跨循环依赖，并结合loop forcing并行训练，支持超出训练循环范围的单次遍历MoL解码。</div>
     <div class="meta source-line">paper</div>
   </div>
 </article>
 <article class="item">
   <div class="item-no">08</div>
   <div class="item-main">
-    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34920v1">$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34920v1">$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
     
-    <div class="description">μ-Bench是评估共享空间中多用户语音代理的基准，关注闭环全双工交互下联合完成相互依赖任务，并遵守各用户权限、隐私和任务约束。现有评测对参与者全程反应覆盖有限。该基准让模拟参与者基于隔离的目标、知识和权限画像行动，适应代理语音与工具结果。它覆盖20个领域和100个场景，通过改变组规模、声学条件与后续需求形成800个案例，包括408个工具增强案例和392个无工具案例。联合任务成功要求所有用户目标、隐私边界与终态共同成立，Pure JTS还禁止未授权工具调用，ATC诊断用于定位失败，并在13个语音代理上评估。</div>
+    <div class="description">该论文提出μ-Bench基准，用于评估共享交互场景中语音代理完成多用户联合任务的能力。现有评测对参与者全程动态反应的覆盖不足。μ-Bench构建闭环全双工多用户语音交互，模拟参与者依据各自目标、知识和权限档案行动，并适应代理语音与工具结果。基准覆盖20个领域、100个场景，通过变化组规模、声学和后续需求形成800个案例，其中408个含工具调用、392个不含工具。联合任务成功指标要求所有用户目标、隐私边界和终止状态同时满足，Pure JTS还禁止未授权工具调用；归因、线程和协调诊断用于定位失败。论文在13个语音代理上进行了评测。</div>
     <div class="meta source-line">paper</div>
   </div>
 </article></div>
   </section>
   
-  <section><div class="section-head"><span class="section-no">09</span><h2>方向雷达</h2></div><div class='ledger'><div class="led-cap"><span>01</span>钱去哪了</div><div class="led-row"><div class="led-key">隐私AI</div><div class="led-val"><p>加密架构让厂商自己也读不到用户数据，合规与信任成为卖点</p><div class="led-tags"><span>Maple</span></div></div></div><div class="led-row"><div class="led-key">传感可穿戴</div><div class="led-val"><p>硬件传感化采集物理世界上下文，再靠AI兑现成个人服务</p><div class="led-tags"><span>Heygo、Plaud、Oura</span></div></div></div><div class="led-row"><div class="led-key">AI估值回调</div><div class="led-val"><p>头部公司破发，一级市场估值锚点松动，资金转向现金流</p><div class="led-tags"><span>Anthropic</span></div></div></div><div class="led-cap"><span>02</span>我能做什么开源项目</div><div class="led-row"><div class="led-key led-key-mono"><strong>sqlite-rsync-lite</strong></div><div class="led-val"><p>sqlite3_rsync 已可用但缺调度与恢复验证，小团队自…</p><div class="led-tags"><span>MVP 一条命令配置源库与远端，定时增量同步，同步后自动做完整性校…</span><span>栈 Python + sqlite3_rsync + cron</span></div></div></div><div class="led-row"><div class="led-key led-key-mono"><strong>complaint-drafter</strong></div><div class="led-val"><p>消费者与客服系统力量不对称，AI代打客服兴起但申诉文本仍需人写</p><div class="led-tags"><span>MVP 上传通话录音或粘贴聊天记录，转写后抽取扣费事实与诉求，生成…</span><span>栈 Whisper + LLM API + FastAPI</span></div></div></div><div class="led-cap"><span>03</span>一句话</div><p class="led-line">AI估值松动、隐私与传感硬件吸金，个人开发者机会在数据工具与代理型小工具。</p></div></section><section><div class="section-head"><span class="section-no">11</span><h2>宏观内参</h2></div><div class='ledger'><div class="led-row"><div class="led-key">宏观/流动性</div><div class="led-val"><p>今日无重大更新。素材中仅有 10 月 28 日 FOMC 声明与 9 月 16 日经济预测的标题，没有可核实的…</p></div></div><div class="led-row"><div class="led-key">政策/合规</div><div class="led-val"><p>美国收紧 AI 芯片流向中国的管控，Nvidia 已要求制造伙伴暂停向马来西亚、新加坡、泰国、印度尼西亚四国出…</p></div></div><div class="led-row"><div class="led-key">巨头/产业</div><div class="led-val"><p>S&P 考虑将 Nvidia 信用评级下调至 AA-（第四高），理由是治理与关键人风险；Amazon 与 Me…</p></div></div><div class="led-row"><div class="led-key">信源与可靠度</div><div class="led-val"><p>TechCrunch，援引“已告知制造伙伴”，未见 Nvidia 官方声明与具体型号/金额，可靠度中等。</p></div></div></div></section><section><div class="section-head"><span class="section-no">12</span><h2>Issue 日报</h2></div><div class='ledger'><div class="led-row"><div class="led-key led-key-mono">Agno</div><div class="led-val"><p><a href="#">#12015</a> [今天] [Feature Request] Add a Mobilebox hosted MC…<span class="led-dim"> 0 评</span></p></div></div><div class="led-row"><div class="led-key led-key-mono">Agno</div><div class="led-val"><p><a href="#">#12010</a> [今天] [Feature Request] HelmSwap toolkit: swap qu…<span class="led-dim"> 0 评</span></p></div></div><div class="led-row"><div class="led-key led-key-mono">Pi</div><div class="led-val"><p><a href="#">#12639</a> [今天] Extension hook to choose which provider id…<span class="led-dim"> 1 评</span></p></div></div><div class="led-row"><div class="led-key led-key-mono">Pi</div><div class="led-val"><p><a href="#">#12616</a> [1d] Proposal: iterate committed model context w…<span class="led-dim"> 2 评</span></p></div></div></div></section>
+  <section><div class="section-head"><span class="section-no">09</span><h2>方向雷达</h2></div><div class='ledger'><div class="led-cap"><span>01</span>钱去哪了</div><div class="led-row"><div class="led-key">AI知识内容</div><div class="led-val"><p>AI答案泛滥后真人长视频反倒稀缺，知识区成留存核心</p><div class="led-tags"><span>B站</span></div></div></div><div class="led-row"><div class="led-key">运动可穿戴</div><div class="led-val"><p>用垂直场景的传感器数据换取年费订阅，硬件可卖一次也能年年收钱</p><div class="led-tags"><span>Heygo、Oura、WHOOP</span></div></div></div><div class="led-row"><div class="led-key">个人AI助理</div><div class="led-val"><p>大厂争夺执行日常事务的入口，先用免费额度培养用户习惯</p><div class="led-tags"><span>豆包、OpenAI</span></div></div></div><div class="led-cap"><span>02</span>我能做什么开源项目</div><div class="led-row"><div class="led-key led-key-mono"><strong>sqlite-snap-push</strong></div><div class="led-val"><p>sqlite3_rsync 好用但参数难记，小磁盘实例无法生成…</p><div class="led-tags"><span>MVP 一条命令把本地 SQLite 库增量推送到远端 SSH 目…</span><span>栈 Go + SQLite + SSH</span></div></div></div><div class="led-row"><div class="led-key led-key-mono"><strong>video-chapter-notes</strong></div><div class="led-val"><p>长视频与 AI 知识区消费时长增加，但缺少可检索的结构化笔记</p><div class="led-tags"><span>MVP 贴入视频链接，输出带时间戳的分章节摘要与要点，可导出 Ma…</span><span>栈 Python + Whisper + LLM API</span></div></div></div><div class="led-cap"><span>03</span>名人原句</div><blockquote class="led-quote">Photography for a newspaper is photo journalism, and they take it seriously.<cite>Simon Willison · Simon Willison's Weblog · <a href="https://simonwillison.net/2026/Nov/26/hn-50651685/">原文</a></cite></blockquote><div class="led-cap"><span>04</span>一句话</div><p class="led-line">AI 抢走答案，人的长视频、脚下数据与执行入口变得更值钱。</p></div></section><section><div class="section-head"><span class="section-no">11</span><h2>宏观内参</h2></div><div class='ledger'><div class="led-row"><div class="led-key">宏观/流动性</div><div class="led-val"><p>S&P 考虑将 Nvidia 信用评级下调至 AA-（第四高等级），理由为治理结构与"关键人"风险；美联储 1…</p></div></div><div class="led-row"><div class="led-key">政策/合规</div><div class="led-val"><p>Nvidia 要求制造伙伴暂停向马来西亚、新加坡、泰国、印尼发运服务器，配合美国收紧 AI 芯片流向中国；纽约…</p></div></div><div class="led-row"><div class="led-key">巨头/产业</div><div class="led-val"><p>Intel 单日股价下跌 28.6% 后遭股东起诉 CEO 与 CFO，诉状称 PC 销售下滑"more th…</p></div></div><div class="led-row"><div class="led-key">信源与可靠度</div><div class="led-val"><p>TechCrunch，2026-11-26，转述 Nvidia 对制造伙伴的通知。单一二手信源，尚无公司或 B…</p></div></div></div></section><section><div class="section-head"><span class="section-no">12</span><h2>Issue 日报</h2></div><div class='ledger'><div class="led-row"><div class="led-key led-key-mono">Agno</div><div class="led-val"><p><a href="#">#12026</a> [今天] [Feature Request] Yoob speech tools (text-t…<span class="led-dim"> 0 评</span></p></div></div><div class="led-row"><div class="led-key led-key-mono">Agno</div><div class="led-val"><p><a href="#">#12025</a> [今天] [cookbook] Add an Importly hosted MCP examp…<span class="led-dim"> 0 评</span></p></div></div><div class="led-row"><div class="led-key led-key-mono">Pi</div><div class="led-val"><p><a href="#">#12644</a> [今天] durable: compaction doesn't use the prompt…<span class="led-dim"> 1 评</span></p></div></div><div class="led-row"><div class="led-key led-key-mono">Pi</div><div class="led-val"><p><a href="#">#12616</a> [1d] Proposal: iterate committed model context w…<span class="led-dim"> 2 评</span></p></div></div></div></section>
   <footer class="brief-footer">
     <a href="/history/">History</a>
     <span class="footer-sep">·</span>
