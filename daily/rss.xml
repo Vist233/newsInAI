@@ -5,13 +5,13 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:32:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:32:59 GMT</lastBuildDate>
     <item>
       <title>2026-11-30 Daily Brief</title>
       <link>https://news.zhangyvjing.com/reports/2026-11-30.html</link>
       <guid>https://news.zhangyvjing.com/reports/2026-11-30.html</guid>
-      <pubDate>Mon, 30 Nov 2026 01:32:49 GMT</pubDate>
-      <description>今天：Google Antigravity CLI 的 GitHub issue 报告称，通过 ACP 调用 custom-agent 时每个 token 消耗的配额达到正常情况的四倍。Claude-BugHunter 以 Python 开发，包含 85 项技能、16 个斜杠命令和 681 个已披露报告模式，覆盖 24 个核心漏洞类别。jingyaogong/minimind 主打在两小时内从零训练出 64M 大模型。Firecrawl 用 TypeScript 开发，其统一 API 覆盖 550 多个数据提供商。cathrynlavery/diagram-design 提供 52 种图表类型，可配合 Pi 等工具使用并输出自包含 HTML。 转向：Google Antigravity CLI 的 GitHub issue 报告 ACP 下 custom-agent 每 token 消耗 4 倍配额，对照正常情况的按 token 配额，代理调用的配额计量行为变成了对 custom-agent/ACP 额外放大。方向是配额透明度质疑变多，从只问 token 数转向追问配置错误、代理协议开销和计费规则。</description>
+      <pubDate>Mon, 30 Nov 2026 01:32:59 GMT</pubDate>
+      <description>今天：ExpressVPN 研究披露一个可公开访问的数据库暴露了近 20 亿条凭据。Google Antigravity ACP 的 custom-agent 在每个 token 上消耗四倍配额。四起联邦案件追踪到约 9.74 亿美元的 Nvidia 芯片和服务器流向中国。Claude-BugHunter 汇总 85 个技能、16 个斜杠命令和 681 个已披露报告模式，覆盖 24 类核心漏洞。diagram-design 提供 52 种图表类型，面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi，采用自包含 HTML 与 SVG。 转向：在“If you want failover to work well, use it often”这条里，旧做法是等真实故障才验证切换，主张改成定期演练主备切换，故障恢复的验证行为变了。方向上，故障恢复从被动等故障转主动定期演练，演练变多。 对你：在 Sakura Code/Pi harness 的评测配置里加一个定期主备切换演练用例，注入切换失败并记录工具调用成功率与恢复耗时，用 git grep -n "failover" 定位现有切换入口后跑该用例。</description>
     </item>
     <item>
       <title>Why I can't sell you a €1 email inbox</title>
@@ -19,7 +19,7 @@
       <guid>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</guid>
       <category>hacker_news</category>
       <pubDate>Sun, 29 Nov 2026 18:35:02 GMT</pubDate>
-      <description>这篇 Hacker News 讨论围绕作者为何无法以 1 欧元价格出售邮箱收件箱展开。文章的核心观点是，电子邮件服务的成本远不止存储，还包括反垃圾邮件、投递信誉维护、合规与法律义务、支付手续费、客户支持和滥用处理等，低价订阅难以覆盖这些持续开销。评论中，参与者讨论邮件托管的经济性与规模效应，比较自建邮箱与商业服务的隐私和可靠性，并争论低价甚至免费邮箱是否可能通过限制配额或附加服务实现。总体来看，讨论强调邮箱产品看似简单，实际运营门槛和长期成本很高。</description>
+      <description>这篇 Hacker News 讨论围绕“为什么我无法卖给你 1 欧元的邮箱收件箱”展开，作者从邮件服务的真实成本出发，解释低价邮箱难以持续，涉及服务器与存储、备份、反垃圾和反滥用、IP 声誉、合规、客户支持及支付手续费等。文章获得 656 分和 315 条评论，讨论延伸到自建邮件服务器、托管定价、免费邮箱商业模式和规模经济等问题。</description>
     </item>
     <item>
       <title>Google Antigravity ACP using "custom-agent" consumes 4x quota per token</title>
@@ -27,7 +27,7 @@
       <guid>https://github.com/google-antigravity/antigravity-cli/issues/1890</guid>
       <category>hacker_news</category>
       <pubDate>Sun, 29 Nov 2026 10:46:31 GMT</pubDate>
-      <description>Hacker News上热议Google Antigravity CLI的一个GitHub issue，用户报告通过ACP使用custom-agent时，每个token消耗的配额达到正常情况的四倍，引发对计费规则和配额透明度的质疑。该讨论获得593分和294条评论，参与者围绕这是否属于配置错误、代理协议带来的额外开销、配额计算方式以及官方是否会回应展开争论，并关注自定义代理是否被额外计费。</description>
+      <description>Hacker News 上关于 Google Antigravity ACP 使用 custom-agent 时每个 token 消耗四倍配额的讨论引发关注，帖子获得 593 分和 294 条评论。开发者依据 GitHub issue 反映该计费异常，讨论集中在配额规则是否透明、custom-agent 是否被重复计费、问题能否复现以及官方何时回应。评论者还分享了使用经验和临时规避方法，并呼吁 Google 澄清计费逻辑、修复异常并给出补偿或说明。</description>
     </item>
     <item>
       <title>If you want failover to work well, use it often</title>
@@ -35,7 +35,7 @@
       <guid>https://bencane.com/posts/2026-11-25-failover-often/</guid>
       <category>hacker_news</category>
       <pubDate>Sun, 29 Nov 2026 17:02:54 GMT</pubDate>
-      <description>这个 Hacker News 讨论围绕“要让故障转移真正可靠，就应经常使用它”展开，强调备用系统不能只在故障时启用，而要通过定期演练和自动化切换验证实际可用性。讨论关注切换过程中容易暴露的依赖、配置、权限、监控和运维流程问题，认为频繁演练能降低真实故障时的风险，并让团队熟悉步骤。帖子获得 286 分和 74 条评论，说明工程社区对高可用与故障演练话题有较高关注。</description>
+      <description>这篇 Hacker News 讨论围绕“想让故障转移可靠，就要经常使用它”展开。文章主张不要等真实故障才验证切换，而应定期演练主备切换，让隐藏依赖、配置漂移、监控盲点和手动步骤提前暴露。讨论区结合数据库复制、DNS、缓存、健康检查和值班流程等案例，争论频繁演练的成本与风险，并强调自动化、可回滚和真实流量验证的重要性。该帖获得286分和74条评论。</description>
     </item>
     <item>
       <title>Four federal cases trace $974M in Nvidia chips and servers to China</title>
@@ -43,7 +43,7 @@
       <guid>https://ailately.com/articles/chip-smuggling-route-to-china</guid>
       <category>hacker_news</category>
       <pubDate>Sun, 29 Nov 2026 18:28:11 GMT</pubDate>
-      <description>这则Hacker News讨论围绕四起美国联邦案件展开，这些案件追查了价值约9.74亿美元的英伟达芯片和服务器如何流向中国。帖子获得215分和89条评论，讨论重点涉及出口管制执行、芯片走私路线、AI算力供应链合规以及执法部门如何追踪高端GPU和服务器交易。对于关注中美技术竞争和半导体监管的读者，这一讨论提供了案件线索与社区观点的集中入口。</description>
+      <description>这则 Hacker News 讨论围绕四起联邦案件展开，涉及约 9.74 亿美元的 Nvidia 芯片和服务器被追踪流向中国，获得 215 分和 89 条评论。社区关注出口管制执行、走私路线、企业合规与芯片追踪机制，也讨论 AI 算力供应链紧张背景下政策有效性和执法难点。</description>
     </item>
     <item>
       <title>Banned from Google?</title>
@@ -51,7 +51,7 @@
       <guid>https://bannedfromgoogle.com/</guid>
       <category>hacker_news</category>
       <pubDate>Sun, 29 Nov 2026 23:02:27 GMT</pubDate>
-      <description>Hacker News上围绕Banned from Google?展开讨论，发起者通过bannedfromgoogle.com收集被Google封禁账号的案例，帖子获得209分和95条评论。评论者主要关注Google风控与封禁机制不透明、申诉渠道有限、个人数据和服务高度依赖单一平台带来的风险，并交流了备份数据、分散使用服务以及自托管替代方案的经验。</description>
+      <description>这个Hacker News讨论围绕名为Banned from Google?的页面展开，该页面似乎记录或展示用户被谷歌服务封禁的经历。帖子获得209分和95条评论，社区重点讨论大平台封禁账号时缺乏透明说明和有效申诉渠道的问题，以及开发者过度依赖谷歌生态带来的风险。评论还涉及如何备份数据、迁移服务、联系支持并降低单点依赖。整体反映技术社区对平台治理和账号恢复机制的关注。</description>
     </item>
     <item>
       <title>Borland's DOS compilers, rebuilt from their own binaries</title>
@@ -59,7 +59,7 @@
       <guid>https://github.com/abedegno/borland-reborn</guid>
       <category>hacker_news</category>
       <pubDate>Sun, 29 Nov 2026 12:51:39 GMT</pubDate>
-      <description>这则 Hacker News 讨论介绍了 GitHub 项目 borland-reborn，尝试从 Borland DOS 编译器自身的二进制文件中重建这些旧编译器。帖子获得 193 分和 77 条评论，社区关注逆向工程、二进制复原、旧工具链保存与可复现构建等话题。讨论还涉及重建方法的可行性、历史软件归档价值，以及 DOS 时代编译器和运行时细节对现代开发者的参考意义。</description>
+      <description>这篇 Hacker News 讨论介绍了一个从原始二进制文件重建 Borland DOS 编译器的项目，展示逆向分析、补丁和构建流程，让老编译器能在现代环境复现。评论聚焦旧软件归档的价值、二进制再构建的合法性与可验证性、与原始版本的行为差异、兼容性和发布风险，也讨论编译技术史与保存老工具链的实践。帖子获 193 分和 77 条评论，社区既肯定其考古意义，也提醒谨慎处理授权和可复现性问题。</description>
     </item>
     <item>
       <title>TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</title>
@@ -67,7 +67,7 @@
       <guid>https://arxiv.org/abs/2611.27425</guid>
       <category>hacker_news</category>
       <pubDate>Sun, 29 Nov 2026 17:12:02 GMT</pubDate>
-      <description>这篇Hacker News讨论围绕论文TrojanMaxxing展开，该工作提出用权重空间编程对视觉语言模型实施一次性后门植入，并声称能以较低成本控制模型行为。帖子获得190分和68条评论，评论者主要关注攻击的实用性、可复现性、模型供应链风险以及现有防御能否检测此类权重级篡改，也有人讨论公开此类方法对开源模型安全的利弊。</description>
+      <description>Hacker News 上围绕《TrojanMaxxing: One-shotting VLM backdoors with weight-space programming》展开讨论，介绍一种面向视觉语言模型的后门植入思路，利用权重空间编程实现少样本甚至一次性攻击。参与者关注该方法在模型供应链和开源权重场景中的现实风险，讨论现有后门检测与防御是否有效，并质疑实验设置、攻击成本和可复现性。该帖获得190分和68条评论。</description>
     </item>
     <item>
       <title>Nearly 2B credentials exposed in a publicly accessible database</title>
@@ -75,7 +75,7 @@
       <guid>https://www.expressvpn.com/research/2billion-credentials-exposed</guid>
       <category>hacker_news</category>
       <pubDate>Sun, 29 Nov 2026 17:26:09 GMT</pubDate>
-      <description>这篇Hacker News讨论围绕ExpressVPN研究披露的近20亿条凭据暴露在可公开访问数据库中展开，帖子获得188分和92条评论。评论者关注数据来源与去重情况、所谓凭据是否包含旧泄露或重复记录、实际可利用风险、数据库配置错误的责任归属，以及用户和企业应如何核验与补救。讨论也涉及公开披露的尺度、研究方法的透明度，以及此类大规模聚合数据事件对密码管理和安全实践的警示。</description>
+      <description>这则 Hacker News 讨论围绕 ExpressVPN 研究披露的近 20 亿条凭据暴露在可公开访问数据库一事展开。帖子获得 188 分和 92 条评论，社区关注泄露数据的来源与构成、是否包含明文密码和邮箱、可能引发的撞库与账户接管风险，以及个人和企业应如何排查受影响账户、启用多因素认证并改进数据管理。讨论也涉及公开暴露数据库的责任归属和泄露规模统计的可信度。</description>
     </item>
     <item>
       <title>Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
@@ -83,7 +83,7 @@
       <guid>https://twitter.com/AndrewCurran_/status/2127127873802911864</guid>
       <category>hacker_news</category>
       <pubDate>Sun, 29 Nov 2026 19:54:02 GMT</pubDate>
-      <description>Hacker News上围绕Andrew Curran转发的一条推文展开讨论，该推文称Anthropic在理论密码分析方面取得重大突破。帖子获得166分和89条评论，讨论集中在成果的学术价值、可验证性、实际安全影响以及宣传表述是否准确，也有人关注AI辅助数学研究对密码学的长期意义。</description>
+      <description>Hacker News 上围绕 Anthropic 在理论密码分析方面取得重大突破的讨论，重点关注该结果是否真正推动密码学理论、论文方法能否复现、从理论攻击到实际系统威胁还有多远，以及 AI 在数学发现中应扮演什么角色。评论中既有对研究意义的肯定，也有对结论强度、实验验证和宣传措辞的谨慎质疑。</description>
     </item>
     <item>
       <title>Underrated reasons to be thankful VI</title>
@@ -91,7 +91,7 @@
       <guid>https://dynomight.net/thanks-6/</guid>
       <category>hacker_news</category>
       <pubDate>Sun, 29 Nov 2026 18:03:47 GMT</pubDate>
-      <description>这篇 Hacker News 讨论围绕 Dynomight 的文章《被低估的感恩理由 VI》展开，获得 136 分和 42 条评论。作者列举了一些常被忽视却值得感谢的事物，并解释其背后的机制。评论者补充了个人经验，讨论从技术基础设施、科学进步到日常便利与制度安排，反思人们为何容易低估这些益处，以及感恩视角如何影响对风险和进步的看法。</description>
+      <description>这篇 Hacker News 讨论围绕 Dynomight 博客文章《Underrated reasons to be thankful VI》展开，文章列举了若干常被忽视却值得感恩的事物，涉及技术、社会协作与日常生活。帖子获得 136 分和 42 条评论，参与者补充了自己的感恩清单，也讨论这些理由为何被低估，以及感恩心态对技术社区和个人判断的影响。部分评论对具体条目提出异议或延伸，整体气氛偏向理性反思与经验分享。</description>
     </item>
     <item>
       <title>elementalsouls/Claude-BugHunter</title>
@@ -99,7 +99,7 @@
       <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
       <category>github_trending</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Claude-BugHunter 是一个用 Python 开发的开源 Claude Code 技能包，主要面向漏洞挖掘和外部红队工作。项目内置 85 项技能、16 个斜杠命令和 681 个已披露报告模式，覆盖 24 个核心漏洞类别，并提供企业身份与基础设施攻击矩阵。该项目今日新增 1,221 星，适合安全研究人员参考和使用。</description>
+      <description>该项目是一个用 Python 编写的 Claude Code 技能包，面向漏洞挖掘与外部红队工作，汇集 85 个技能、16 个斜杠命令和 681 个已披露报告模式，覆盖 24 类核心漏洞，并提供企业身份与基础设施攻击矩阵，适合安全研究人员参考和扩展。</description>
     </item>
     <item>
       <title>obra/superpowers</title>
@@ -107,7 +107,7 @@
       <guid>https://github.com/obra/superpowers</guid>
       <category>github_trending</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>obra/superpowers 是一个面向智能体技能与软件开发方法论的开源框架，采用 Shell 实现。它将可复用的智能体技能组织成体系，并提供可落地的工作流与实践方法，帮助开发者把 AI 智能体有效融入软件研发过程。项目强调实用性与可执行性，今日新增 826 星，受到社区关注。</description>
+      <description>obra/superpowers 是一个以 Shell 为主的开源项目，提供可落地的智能体技能框架与软件开发方法论。它关注让代理式技能在实际开发流程中稳定发挥作用，并为团队组织协作、任务执行与工程实践提供参考。项目今日新增 826 星，受到较多开发者关注，适合希望把智能体能力融入软件开发过程的人了解和使用。</description>
     </item>
     <item>
       <title>HKUDS/CLI-Anything</title>
@@ -115,7 +115,7 @@
       <guid>https://github.com/HKUDS/CLI-Anything</guid>
       <category>github_trending</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>HKUDS/CLI-Anything 是一个用 Python 开发的开源项目，目标是让所有软件都能成为智能体原生可用的工具。它通过命令行接口为 AI Agent 提供统一接入方式，帮助现有软件更便捷地被自动化代理发现、调用和组合，从而降低智能体集成各类应用的成本。项目今日新增 622 星，受到较多关注，并提供 CLI-Hub 入口 clianything.cc 供进一步了解。</description>
+      <description>HKUDS/CLI-Anything 是一个用 Python 开发的开源项目，目标是让所有软件都具备智能体原生能力，使 AI Agent 能以统一命令行接口调用和操作各类软件。项目提供 CLI-Hub 入口，方便开发者浏览、接入和扩展相关能力，降低软件与智能体集成的门槛。该项目今日新增 622 星，反映出社区对软件智能体化方向的关注。CLI-Hub 地址为 https://clianything.cc/。</description>
     </item>
     <item>
       <title>jingyaogong/minimind</title>
@@ -123,7 +123,7 @@
       <guid>https://github.com/jingyaogong/minimind</guid>
       <category>github_trending</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>jingyaogong/minimind 是一个基于 Python 的开源项目，主打在两小时内从零训练出 64M 大模型，帮助开发者以较低成本理解和实践大语言模型训练流程。项目因门槛低、上手快而受到关注，今日新增 353 星，适合学习实验和教学演示。</description>
+      <description>jingyaogong/minimind 是一个用 Python 实现的开源项目，主打两小时从零训练出属于自己的 64M 大模型，适合想学习大语言模型训练流程和动手复现的开发者。项目今日新增 353 星，关注度较高，通过简洁流程帮助用户理解并实践小规模 LLM 的完整训练过程。</description>
     </item>
     <item>
       <title>cursor/plugins</title>
@@ -131,7 +131,7 @@
       <guid>https://github.com/cursor/plugins</guid>
       <category>github_trending</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>cursor/plugins 是 Cursor 编辑器插件规范与官方插件的开源仓库，采用 TypeScript 编写，汇集插件接口定义和官方实现，帮助开发者理解插件机制并扩展 Cursor 功能。项目今日新增 175 星，受到开发者关注。</description>
+      <description>GitHub 上的 cursor/plugins 是一个使用 TypeScript 编写的开源项目，主要提供 Cursor 插件规范与官方插件实现。项目可帮助开发者了解插件接口、开发流程和集成方式，便于基于规范构建和扩展 Cursor 功能。今日新增 175 星，显示社区关注度较高，适合想参与 Cursor 插件生态或查阅官方插件示例的开发者参考。</description>
     </item>
     <item>
       <title>firecrawl/firecrawl</title>
@@ -139,7 +139,7 @@
       <guid>https://github.com/firecrawl/firecrawl</guid>
       <category>github_trending</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Firecrawl 是一个用 TypeScript 开发的开源知识基础设施项目，旨在让 AI 智能体更智能。它通过统一 API 提供搜索、网页抓取以及对 550 多个数据提供商的访问能力，帮助开发者更方便地为智能体接入和整合外部数据。项目今日新增 655 星，受到较多关注。</description>
+      <description>firecrawl/firecrawl 是一个用 TypeScript 开发的开源项目，定位为让智能体更聪明的知识基础设施。它通过统一 API 提供搜索、抓取以及对 550 多家数据提供方的访问能力，方便开发者把网页与外部数据接入 AI 智能体。项目今日新增 655 星，适合需要构建检索、数据采集与知识获取流程的开发者关注。</description>
     </item>
     <item>
       <title>nginx/nginx</title>
@@ -147,7 +147,7 @@
       <guid>https://github.com/nginx/nginx</guid>
       <category>github_trending</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>nginx/nginx 是 NGINX 官方开源代码仓库，主要使用 C 语言开发，汇集了 NGINX 核心服务器及相关组件的源码。该项目适合研究高性能 Web 服务器、反向代理、负载均衡和 HTTP 缓存等实现，也为开发者参与官方开源版本开发与问题反馈提供入口。今日新增 94 星，说明其持续受到关注。</description>
+      <description>nginx/nginx 是 NGINX 官方开源代码仓库，主要使用 C 语言开发，提供高性能 Web 服务器、反向代理、负载均衡和缓存等核心功能的源码。项目今日新增 94 星，说明其关注度较高。作为官方仓库，它适合开发者学习、构建和参与 NGINX 生态，也便于获取稳定可靠的官方实现与更新。</description>
     </item>
     <item>
       <title>openvinotoolkit/openvino</title>
@@ -155,7 +155,7 @@
       <guid>https://github.com/openvinotoolkit/openvino</guid>
       <category>github_trending</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>OpenVINO 是英特尔主导的开源 AI 推理优化与部署工具包，主要使用 C++ 开发，支持在 CPU、GPU、NPU 等硬件上高效运行深度学习模型。它提供模型转换、图优化、量化压缩和跨平台运行时等能力，兼容 ONNX、TensorFlow、PyTorch 等框架模型，帮助开发者将训练好的模型部署到云端、边缘和嵌入式设备。该项目在 GitHub 上较为活跃，今日新增约 101 星，适合需要高性能推理和异构加速的开发者使用。</description>
+      <description>OpenVINO 是 GitHub 上由 openvinotoolkit 维护的开源 AI 推理工具包，主要使用 C++ 开发。它面向模型优化与推理部署，帮助开发者将训练好的模型高效运行在多种硬件平台上，提升推理性能并简化落地流程。项目今日新增 101 颗星，受到社区关注，适合需要构建高性能 AI 推理应用的开发者使用。</description>
     </item>
     <item>
       <title>cathrynlavery/diagram-design</title>
@@ -163,7 +163,7 @@
       <guid>https://github.com/cathrynlavery/diagram-design</guid>
       <category>github_trending</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>cathrynlavery/diagram-design 是一个面向编辑型图表设计的开源项目，主要使用 HTML 实现。它可配合 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 等工具使用，提供 52 种图表类型。项目输出自包含的 HTML 与 SVG，强调简洁的视觉风格，不使用阴影，并避免 Mermaid 式粗糙生成效果，适合需要高质量图表设计与呈现的场景，今日新增约 530 星。</description>
+      <description>cathrynlavery/diagram-design 是面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑风格图表设计开源项目，提供 52 种图表类型，采用自包含 HTML 与 SVG，强调无阴影且拒绝 Mermaid 式粗糙输出。项目以 HTML 为主，今日新增 530 星，适合需要高质量可直接使用图表模板的开发者与创作者。</description>
     </item>
     <item>
       <title>mvanhorn/last30days-skill</title>
@@ -171,7 +171,7 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <category>github_trending</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>这个 GitHub 开源项目是一个面向 AI 智能体的研究技能，可围绕任意主题检索 Reddit、X、YouTube、Hacker News、Polymarket 和网页内容，并将多源信息综合成有依据的摘要。项目使用 Python 编写，今日新增 552 星，适合需要快速了解近期讨论、追踪热点并生成可靠总结的场景。</description>
+      <description>该项目是 GitHub 上的 Python 开源项目 mvanhorn/last30days-skill，提供面向 AI agent 的技能，可围绕任意主题跨 Reddit、X、YouTube、Hacker News、Polymarket 和网页进行检索，并将多源信息综合成有依据的摘要。项目今日新增 552 星，关注度较高，适合用于趋势调研、舆情跟踪和事实核查前的资料收集。</description>
     </item>
     <item>
       <title>Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning</title>
@@ -179,7 +179,7 @@
       <guid>http://arxiv.org/abs/2611.34942v1</guid>
       <category>paper</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>本文研究基于自编码器的AI原生物理层通信，将调制、编码与检测联合为收发端端到端训练的编码器解码器对，并量化信道模型训练测试失配对性能的影响。仅在AWGN信道训练的模型在匹配条件下误码率较低，但在存在实际前端损伤的Rayleigh衰落信道中显著退化。为降低适配新信道所需时间与能量，提出低延迟迁移学习流程，从AWGN预训练模型出发，仅微调少量收发层并冻结其余层。进一步将层选择建模为预算约束优化问题，以识别最有效的可调层子集。</description>
+      <description>本文研究基于自编码器的AI原生通信，端到端物理层学习以联合训练的编码器解码器替代调制编码与检测。论文量化了信道模型训练测试失配的敏感性：仅在AWGN上训练的模型在匹配条件下误码率较低，但在瑞利衰落及实际前端损伤下显著退化。为降低适应新信道所需时间与能量，作者提出低延迟迁移学习方案，从AWGN预训练系统出发，只微调收发端少量层并冻结其余层，同时将层选择建模为预算约束优化问题以识别最有效的层子集。该工作为AI原生通信的频谱适应与高效迁移提供了方法。</description>
     </item>
     <item>
       <title>Tokenisation is not in APX</title>
@@ -187,7 +187,7 @@
       <guid>http://arxiv.org/abs/2611.34938v1</guid>
       <category>paper</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>本文证明除非P=NP，否则不存在多项式时间算法能为分词（tokenisation）给出最优目标任意常数倍以内的解，因此分词问题不属于APX类。该结论适用于直接式和自底向上分词，在压缩目标与一元对数似然目标下，以及二进制或更大字母表上均成立。作者进一步证明，即使在单字母表上，直接式分词仍是APX困难的，因而没有多项式时间近似方案。</description>
+      <description>本文证明，除非P=NP，否则不存在多项式时间算法能够找到目标值处于最优值任意常数倍范围内的分词器，因此分词问题不属于APX复杂度类。该结论适用于直接式与自底向上式分词，在压缩目标或unigram对数似然目标下均成立，并覆盖二进制及更大字母表。作者进一步表明，即使仅考虑单字符字母表，直接式分词仍是APX难的，因而没有多项式时间近似方案。</description>
     </item>
     <item>
       <title>Can image generation help visual reasoning? An empirical study</title>
@@ -195,7 +195,7 @@
       <guid>http://arxiv.org/abs/2611.34935v1</guid>
       <category>paper</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>本文实证考察图像生成能否辅助视觉推理。作者让模型先描述所需辅助图像，再结合原图与生成图回答视觉问题。在13组视觉语言模型与生成器组合上，生成使平均准确率下降3.7个百分点，十项任务中九项退步。两个统一模型BAGEL和Janus-Pro-7B均在八项任务上准确率下降。在VSTAR中，于相同规划提示加入生成图后准确率下降10.47个百分点。反复编辑图像在不同任务上结果不一。ChartQAPro和MathVista仍低于无生成基线，而ERQA在十次编辑后提升3个百分点。结果表明，当前图像生成作为辅助手段总体上未稳定改善视觉推理。</description>
+      <description>本文实证检验生成辅助图像能否提升视觉推理。模型先描述所需辅助图，再结合原图与生成图回答问题。在13组视觉语言模型与生成器组合中，生成使平均准确率下降3.7个百分点，十个任务中九个下降。两个统一模型BAGEL和Janus-Pro-7B各在八个任务上准确率下降。在VSTAR上，将生成图加入同一规划提示反而使准确率下降10.47个百分点。重复图像编辑在不同任务上结果不一，ChartQAPro和MathVista仍低于无生成基线，ERQA经十次编辑后提升3个百分点。总体看，生成图像并未稳定帮助视觉推理。</description>
     </item>
     <item>
       <title>Attack Policy Selection can Mislead Monitor Evaluators</title>
@@ -203,7 +203,7 @@
       <guid>http://arxiv.org/abs/2611.34934v1</guid>
       <category>paper</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>论文研究AI监控器评估中攻击策略选择可能误导评估结果的问题。作者以某已下线OpenAI监控器为案例，发现测得的漏报率对攻击策略生成方法及其优化程度高度敏感：同一强化学习方法在不同优化水平下漏报率从0.5%升至20.8%，而优化提示与转录编辑两类方法在各自最佳优化水平下则从6.4%升至23.0%。所有攻击策略仅针对代理监控器开发，但结果均能迁移到留出的GPT-5.4目标监控器。研究提示，监控器规避评估若忽视攻击策略选择与优化差异，可能给出误导性结论。</description>
+      <description>论文以一款曾用于生产环境的OpenAI监控器为案例，发现其测得的假阴性率对攻击策略生成方法和优化水平高度敏感。仅强化学习单一方法在不同优化水平下，假阴性率从0.5%升至20.8%；在各自最佳观测优化水平下，优化提示与转录编辑两类方法间则从6.4%至23.0%。所有攻击策略均只针对代理监控器开发，但报告结果均显示攻击可迁移至留出的GPT-5.4目标监控器。这表明监控规避评估容易产生误导，不能仅凭代理攻击策略的表现推断部署监控器的实际鲁棒性。</description>
     </item>
     <item>
       <title>A gene informed benchmark for BioScoring of pathology foundation models</title>
@@ -211,7 +211,7 @@
       <guid>http://arxiv.org/abs/2611.34930v1</guid>
       <category>paper</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>该论文提出BioScore基准，用于评估病理基础模型在图像编码中表征细胞身份的能力。现有基准多衡量下游分类和检索性能，却难以反映模型所编码的生物学信息。BioScore以同一组织的空间转录组为参考，用稀疏自编码器将图像块嵌入分解为稀疏特征并聚类，再针对52种由标记基因定义的细胞身份，衡量各特征组与组织中该身份表达的特异性对应关系。由于自编码器训练完全无监督，匹配结果说明模型仅凭图像即可表征细胞身份。作者据此评估了8个病理基础模型和3个自然图像模型。</description>
+      <description>该论文提出BioScore基准，用同一组织的空间转录组作参考，量化病理图像编码器对细胞身份的捕获能力。方法以稀疏自编码器把图像块嵌入分解为稀疏特征，再聚类为固定数量特征组，并针对52种由标记基因定义的细胞身份，衡量各组在组织上跟随相应表达的特异性。由于自编码器训练完全无监督，匹配结果说明模型仅凭图像即可表示细胞身份。作者据此评估了8个病理基础模型和3个自然图像模型。</description>
     </item>
     <item>
       <title>Diverse Alternative Reasoning Traces for Hard Math Problems</title>
@@ -219,7 +219,7 @@
       <guid>http://arxiv.org/abs/2611.34928v1</guid>
       <category>paper</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>数学推理的后训练常依赖最终答案通过验证器的接受轨迹，但在难题上独立蒙特卡洛采样很难获得这类轨迹。为此，论文提出多样化替代推理轨迹方法DART，它从被拒绝轨迹出发，将其分解为推理步骤并按位置加权不确定性排序，再借助参考答案引导和元思考为高排名步骤生成刻意不同的替代候选，并完成整条轨迹。在贪心搜索未解决的DeepMath-103K问题上，相同生成轨迹数量下，DART比蒙特卡洛采样多恢复37%的问题，每个恢复问题的估计生成成本几乎相同，而每个接受轨迹的成本降低30%。这表明DART能提升难题推理轨迹挖掘效率并支持后训练。</description>
+      <description>本文介绍一种面向高难数学问题的推理轨迹挖掘方法DART。现有数学推理后训练多依赖最终答案通过验证器的可接受轨迹，但在独立蒙特卡洛采样下难题的此类轨迹十分稀少。DART从被拒绝的轨迹出发，将其分解为推理步骤，并按位置加权不确定性排序，再借助参考答案引导和元思考为高排名步骤生成刻意不同的替代候选，最后补全轨迹。在贪婪解码未解决的DeepMath-103K问题上，在生成轨迹数相同的条件下，DART比蒙特卡洛采样多恢复37%的问题，每个恢复问题的估计生成成本几乎相同，而每条可接受轨迹的成本降低30%。</description>
     </item>
     <item>
       <title>Mixture-of-Loops Transformer</title>
@@ -227,7 +227,7 @@
       <guid>http://arxiv.org/abs/2611.34923v1</guid>
       <category>paper</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>本文提出混合循环Transformer（MoLT），重新审视相邻循环间应传递何种信息这一核心问题。其混合循环注意力将键和值作为可跨深度与循环选择性重用的记忆。MoLT-R在循环残差下保留残差流并读取局部键值以增强表达力；MoLT-KV则从词嵌入重新开始，读取当前循环局部键值及前序循环较早位置的记忆键值以提升效率，并消除同位置跨循环依赖。结合循环强制并行训练，MoLT-KV支持超出训练循环视野的单次遍历混合循环解码。</description>
+      <description>循环Transformer通过复用共享层提升表达能力却牺牲效率。本文重新审视相邻循环间应传递的信息，提出Mixture-of-Loops Transformer。其Mixture-of-Loops Attention以键值作为记忆，在深度和循环间选择性复用。MoLT-R在循环残差下保留残差流并读取跨循环局部键值以增强表达；MoLT-KV从嵌入重新开始，读取当前循环局部键值及前序循环较早位置的记忆键值以提升效率。MoLT-KV消除同位置跨循环依赖，结合loop forcing并行训练，实现超出训练循环视野的单遍Mixture-of-Loops解码。</description>
     </item>
     <item>
       <title>$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents</title>
@@ -235,7 +235,7 @@
       <guid>http://arxiv.org/abs/2611.34920v1</guid>
       <category>paper</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>本文介绍 μ-Bench，一个面向共享空间语音代理多用户联合任务完成的基准，要求代理在满足相互依赖的用户请求时维护用户权限、隐私和任务约束。该基准采用闭环全双工多用户交互，模拟参与者依据彼此隔离的目标、知识和权限行动，并适应代理语音与工具结果。它覆盖20个领域、100个场景，通过改变群体规模、声学和后续需求形成800个案例，其中408个含工具调用。联合任务成功率要求所有用户目标、隐私边界和终止状态同时成立，纯联合任务成功率进一步禁止未授权工具调用，归因、线程与协调诊断用于定位失败。论文在13个语音代理上开展评估。</description>
+      <description>论文提出μ-Bench，面向共享空间语音代理在多用户闭环全双工交互中的联合任务完成评测。模拟参与者依据彼此隔离的目标、知识与权限档案行动，并随代理语音和工具结果调整。基准覆盖20个领域、100个场景，变化组规模、声学条件与追问需求，共800个案例，其中408个含工具、392个无工具。联合任务成功率要求所有用户目标、隐私边界和终止状态同时满足，纯联合成功率进一步禁止未授权工具调用，归因、线程与协调诊断用于定位失败。对13个语音代理的评估揭示多用户约束下仍存在显著挑战。</description>
     </item>
     <item>
       <title>The True Cost of AI Coding — Scott Tolinski, Syntax</title>
@@ -243,7 +243,7 @@
       <guid>https://www.youtube.com/watch?v=6zJIyE-Wy_8</guid>
       <category>youtube</category>
       <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Scott Tolinski 拆解 AI 编程的隐性维护成本，不只算生成速度。</description>
+      <description>托林斯基用案例算清 AI 写码省下的输入时间如何变成审查与维护负担，这个结论比空谈效率更实在。</description>
     </item>
     <item>
       <title>Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley</title>
@@ -251,7 +251,7 @@
       <guid>https://www.youtube.com/watch?v=438fSpJ-FjE</guid>
       <category>youtube</category>
       <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Frank Coyle 用本体给 Agent 设护栏，演示结构化知识如何约束智能体行为、减少越权和幻觉。</description>
+      <description>Frank Coyle 用本体约束智能体越界调用工具，这套护栏方法可直接用于设计可控 Agent。</description>
     </item>
     <item>
       <title>We Built An AI Coworker At YC That You Can Use For Free</title>
@@ -259,7 +259,7 @@
       <guid>https://www.youtube.com/watch?v=2e0fJekCBxk</guid>
       <category>youtube</category>
       <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <description>视频里YC团队演示的免费AI同事能接管重复工作，并交代了它在真实任务中的能力边界。</description>
+      <description>视频展示YC的免费AI同事把任务拆成可执行步骤，这套方法可直接用于日常协作。</description>
     </item>
     <item>
       <title>How To Build A Jet Engine From Scratch</title>
@@ -267,7 +267,7 @@
       <guid>https://www.youtube.com/watch?v=-ieJwYq4j-o</guid>
       <category>youtube</category>
       <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
-      <description>视频把从零自制喷气发动机拆成选材、加工、装配和点火测试，能看清每个环节要解决的具体工程问题。</description>
+      <description>视频拆解压气机、燃烧室和涡轮，演示从零加工装配喷气发动机的完整流程，展示自制航发核心步骤。</description>
     </item>
     <item>
       <title>The making of Anthropic</title>
@@ -275,7 +275,7 @@
       <guid>https://www.youtube.com/watch?v=sof3vW4mHTs</guid>
       <category>youtube</category>
       <pubDate>Wed, 18 Nov 2026 16:00:00 GMT</pubDate>
-      <description>视频里Anthropic的创立者解释宪法式AI如何从OpenAI路线分歧中成形，并成为公司早期核心方法，这段过程有具体决策节点。</description>
+      <description>阿莫代伊复盘Anthropic如何用“宪法AI”训练Claude，把安全约束落成可执行规则。</description>
     </item>
     <item>
       <title>Why I can't sell you a €1 email inbox</title>
@@ -283,7 +283,7 @@
       <guid>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</guid>
       <category>news</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>文章指出邮箱成本含反垃圾、投递信誉、合规、支付手续费、客服与滥用处理，低价订阅难覆盖这些持续开销。</description>
+      <description>文章逐项拆解服务器存储、备份、反垃圾、IP声誉、合规、客服和支付手续费等成本，说明1欧元邮箱难持续。</description>
     </item>
     <item>
       <title>Google Antigravity ACP using "custom-agent" consumes 4x quota per token</title>
@@ -291,7 +291,7 @@
       <guid>https://github.com/google-antigravity/antigravity-cli/issues/1890</guid>
       <category>news</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>该讨论披露经ACP调用自定义代理时每token配额耗用达正常四倍，并争论配置错误、协议开销和额外计费。</description>
+      <description>开发者据GitHub issue称custom-agent每token耗四倍配额，讨论涉计费透明、复现和临时规避，获593分294条评论。</description>
     </item>
     <item>
       <title>elementalsouls/Claude-BugHunter</title>
@@ -299,7 +299,7 @@
       <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
       <category>news</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>它内置85项技能、681个已披露报告模式并覆盖24类核心漏洞，安全研究人员可参考其漏洞挖掘与红队方法。</description>
+      <description>该Python包汇集85个技能、16个命令和681个报告模式，覆盖24类漏洞，可供安全研究参考扩展。</description>
     </item>
     <item>
       <title>obra/superpowers</title>
@@ -307,7 +307,7 @@
       <guid>https://github.com/obra/superpowers</guid>
       <category>news</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>它把可复用智能体技能组织成体系，提供可落地工作流，助AI融入软件研发，今日新增826个星标。</description>
+      <description>它提供可落地的智能体技能框架与开发方法，让代理式技能在实际流程中稳定生效，为团队协作和任务执行提供参考。</description>
     </item>
   </channel>
 </rss>
