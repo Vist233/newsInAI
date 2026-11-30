@@ -35,3 +35,7 @@
 [09:24:55] insight 对你 117 字
 [09:24:55] 内容写入 content/2026-11-29.json，共 37 条
 [09:24:55] build rc=0 items: 37 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
+[09:24:57] commit rc=0 [main 00f9cce] daily: 2026-11-29 自动更新
+[09:25:02] push main rc=0    f604fc0..00f9cce  main -> main
+[09:25:24] 站点验证：2026-11-29 已上线
+[09:25:24] === 完成，降级项 0 ===

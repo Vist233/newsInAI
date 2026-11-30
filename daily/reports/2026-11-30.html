@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Brief · 2026-11-30</title>
+  <link rel="icon" href="/logo.png">
+  <style>
+    :root {
+      --paper:#f1f0ec;
+      --field:#e6e3dc;
+      --ink:#111111;
+      --muted:#6e6c66;
+      --line:#c9c5bc;
+      --line-strong:#1c1c1c;
+      --signal:#d8ff3e;
+      --signal-soft:rgba(216,255,62,.34);
+      --font-sans:Inter,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+      --font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+      --item-no-width:52px;
+      --item-gap:18px;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0;
+      font-family:var(--font-sans);
+      background:
+        linear-gradient(rgba(201,197,188,.34) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(201,197,188,.34) 1px, transparent 1px),
+        var(--paper);
+      background-size:48px 48px,48px 48px,auto;
+      color:var(--ink);
+    }
+    main {
+      max-width:1120px;
+      margin:56px auto;
+      padding:42px 20px 72px;
+      background:var(--paper);
+      box-shadow:0 0 0 12px var(--paper);
+      position:relative;
+    }
+    header {
+      border-bottom:1px solid var(--line-strong);
+      padding-bottom:28px;
+      margin-bottom:0;
+    }
+    .eyebrow,.date,.meta,.tags,.section-no {
+      font-family:var(--font-mono);
+      color:var(--muted);
+      font-size:12px;
+      letter-spacing:0;
+    }
+    .identity {
+      font-family:var(--font-sans);
+      color:var(--ink);
+      font-size:clamp(36px,8vw,86px);
+      line-height:.92;
+      font-weight:800;
+      margin:8px 0 6px;
+      letter-spacing:0;
+    }
+    h1 { font-size:clamp(32px,7vw,74px); line-height:.92; margin:0; letter-spacing:0; font-weight:800; }
+    .hollow { color:transparent; -webkit-text-stroke:1.2px var(--ink); }
+    h2 { font-size:18px; margin:0; }
+    section { border-top:1px solid var(--line-strong); padding:34px 0; background:var(--paper); }
+    header + section { border-top:0; }
+    .section-head { display:flex; align-items:center; gap:12px; margin-bottom:16px; }
+    .section-no {
+      background:var(--signal);
+      color:var(--ink);
+      padding:2px 6px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      min-width:30px;
+      height:20px;
+      transform:translateY(-1px);
+    }
+    .insight { display: flex; flex-direction: column; gap: 14px; }
+    .insight-row { display: grid; grid-template-columns: 48px 1fr; gap: 14px; align-items: start; border-left: 1px solid rgba(60,56,50,.18); padding-left: 14px; }
+    .insight-label { font-size: 11px; letter-spacing: .12em; color: #8a8378; padding-top: 3px; }
+    .insight-text { margin: 0; font-size: 15.5px; line-height: 1.75; color: #2e2b26; }
+    .summary {
+      white-space:pre-wrap;
+      line-height:1.75;
+      font-size:16px;
+    }
+    .section-subtitle { margin:0 0 16px 0; color:var(--muted); font-size:13px; }
+    .feature-card {
+      display:grid;
+      grid-template-columns:260px minmax(0,1fr);
+      gap:24px;
+      align-items:stretch;
+    }
+    .feature-stack {
+      display:grid;
+      gap:22px;
+    }
+    .feature-art {
+      min-height:150px;
+      border:1px solid var(--line-strong);
+      background:
+        linear-gradient(135deg, rgba(216,255,62,.52), transparent 42%),
+        linear-gradient(var(--line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--line) 1px, transparent 1px),
+        var(--field);
+      background-size:auto, 28px 28px, 28px 28px, auto;
+      padding:14px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+    }
+    .feature-art-title {
+      font-size:28px;
+      line-height:.98;
+      font-weight:800;
+    }
+    .feature-art-meta {
+      font-family:var(--font-mono);
+      font-size:12px;
+      color:var(--ink);
+    }
+    .book-art {
+      background:
+        linear-gradient(135deg, rgba(17,17,17,.08), transparent 44%),
+        linear-gradient(var(--line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--line) 1px, transparent 1px),
+        var(--field);
+      background-size:auto, 28px 28px, 28px 28px, auto;
+    }
+    .movie-info p { margin:0 0 10px; }
+    .movie-title { font-size:20px; line-height:1.25; }
+    .movie-reason { line-height:1.75; max-width:720px; }
+    .book-title { font-size:20px; line-height:1.25; margin:0 0 10px; }
+    .book-chapter { margin:0 0 10px; color:var(--ink); line-height:1.5; }
+    .book-reason { margin:0; line-height:1.75; max-width:720px; }
+    .items { border-top:0; }
+    .item {
+      display:grid;
+      grid-template-columns:var(--item-no-width) minmax(0,1fr);
+      gap:var(--item-gap);
+      border-bottom:1px solid var(--line);
+      padding:16px 0;
+      align-items:start;
+    }
+    .item:last-child {
+      border-bottom:0;
+      padding-bottom:0;
+    }
+    .item-no {
+      font-family:var(--font-mono);
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.35;
+      padding-top:2px;
+    }
+    .item-main { min-width:0; }
+    .title-line {
+      display:flex;
+      align-items:baseline;
+      justify-content:space-between;
+      gap:14px;
+      width:100%;
+    }
+    .title-link {
+      color:var(--ink);
+      font-size:17px;
+      line-height:1.35;
+      text-decoration-thickness:1px;
+      text-underline-offset:4px;
+      flex:1;
+      min-width:0;
+    }
+    .item a:hover { background:var(--signal-soft); }
+    .inline-time {
+      flex:0 0 auto;
+      white-space:nowrap;
+      text-align:right;
+    }
+    .item a { color:var(--ink); }
+    .item a:hover { background:var(--signal-soft); }
+    .source-line {
+      margin-top:6px;
+      min-height:16px;
+    }
+    .media-layout {
+      display:grid;
+      grid-template-columns:220px minmax(0,1fr);
+      gap:24px;
+      align-items:stretch;
+    }
+    .media-body {
+      min-height:100%;
+      display:flex;
+      flex-direction:column;
+    }
+    .video-meta {
+      margin-top:auto;
+    }
+    .thumb {
+      display:block;
+      width:100%;
+      aspect-ratio:16/9;
+      object-fit:cover;
+      border:1px solid var(--line-strong);
+      background:var(--field);
+    }
+    .description {
+      margin-top:8px;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.65;
+      display:-webkit-box;
+      -webkit-line-clamp:3;
+      -webkit-box-orient:vertical;
+      overflow:hidden;
+    }
+    .monitor-link-row {
+      display:grid;
+      grid-template-columns:minmax(0,1fr) auto;
+      gap:20px;
+      align-items:center;
+    }
+    .monitor-title {
+      font-size:18px;
+      line-height:1.25;
+      margin:0 0 5px;
+    }
+    .monitor-overview {
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.55;
+      max-width:540px;
+      margin:0;
+    }
+    .monitor-facts {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:10px;
+      margin-top:14px;
+      max-width:620px;
+    }
+    .monitor-fact {
+      min-width:0;
+      padding:10px 12px;
+      border-top:2px solid var(--signal);
+      background:var(--field);
+    }
+    .monitor-fact-label {
+      display:block;
+      color:var(--muted);
+      font:10px/1.2 var(--font-mono);
+      letter-spacing:.04em;
+      text-transform:uppercase;
+    }
+    .monitor-fact-value {
+      display:block;
+      color:var(--ink);
+      font-size:25px;
+      font-weight:800;
+      line-height:1.1;
+      margin:5px 0 3px;
+    }
+    .monitor-fact-copy {
+      display:block;
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.35;
+    }
+    .monitor-link {
+      display:inline-flex;
+      align-items:center;
+      border:1px solid var(--ink);
+      background:var(--field);
+      color:var(--ink);
+      padding:8px 10px;
+      font:12px/1 var(--font-mono);
+      text-decoration:none;
+      max-width:100%;
+      overflow-wrap:anywhere;
+    }
+    .monitor-link:hover {
+      background:var(--signal);
+      color:var(--ink);
+    }
+    .brief-footer {
+          margin-top:42px;
+          padding-top:18px;
+          border-top:1px solid var(--line);
+          display:flex;
+          justify-content:center;
+          align-items:center;
+          font:12px/1 var(--font-mono);
+        }
+        .brief-footer a {
+          color:var(--muted);
+          text-decoration:none;
+        }
+        .brief-footer a:hover {
+          color:var(--ink);
+          text-decoration:underline;
+          text-decoration-color:var(--signal);
+          text-underline-offset:4px;
+        }
+        .brief-footer .footer-sep {
+          color:var(--muted);
+          margin: 0 10px;
+          user-select:none;
+          pointer-events:none;
+        }
+        @media (max-width:720px) {
+          .brief-footer .footer-sep { margin: 0 8px; }
+        }
+    @media (max-width:720px) {
+      :root {
+        --item-no-width:38px;
+      }
+      .title-line {
+        flex-direction:column;
+        align-items:flex-start;
+        gap:4px;
+      }
+      .inline-time {
+        text-align:left;
+      }
+      .media-layout { grid-template-columns:1fr; }
+      .feature-card { grid-template-columns:1fr; }
+      .monitor-link-row {
+        grid-template-columns:1fr;
+        grid-template-areas:"action" "details";
+      }
+      .monitor-copy { grid-area:details; }
+      .monitor-facts { grid-template-columns:repeat(3,minmax(0,1fr)); }
+      .monitor-link { grid-area:action; }
+      .monitor-link { justify-self:start; }
+    }
+  
+  /* 台账行：与主站 item 同一字号阶梯（标题 15 / 正文 14 / 标签 11） */
+  .ledger { border-top: 1px solid var(--line-strong); }
+  .led-cap {
+    display: flex; gap: 10px; align-items: baseline; padding: 15px 0 7px;
+    font-family: var(--font-mono); font-size: 11px; color: var(--muted);
+  }
+  .led-cap span { color: var(--ink); }
+  .led-row {
+    display: grid; grid-template-columns: 180px minmax(0, 1fr);
+    gap: 18px; padding: 11px 0; border-top: 1px solid var(--line); align-items: start;
+  }
+  .led-key { font-size: 15px; font-weight: 500; line-height: 1.5; color: var(--ink); }
+  .led-key-mono { font-family: var(--font-mono); font-weight: 400; font-size: 12px; color: var(--muted); padding-top: 4px; }
+  .led-val { min-width: 0; }
+  .led-val p { margin: 0; font-size: 14px; line-height: 1.62; color: var(--muted); }
+  .led-val a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .led-val a:hover { border-bottom-color: var(--ink); }
+  .led-dim { color: var(--muted); font-size: 12px; }
+  .led-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .led-tags span {
+    font-family: var(--font-mono); font-size: 11px; color: var(--muted);
+    border: 1px solid var(--line); padding: 1px 6px;
+  }
+  .led-quote {
+    margin: 10px 0 0; padding: 0 0 0 16px; border-left: 2px solid var(--ink);
+    font-size: 15px; line-height: 1.7; color: var(--ink);
+  }
+  .led-quote cite {
+    display: block; margin-top: 6px; font-style: normal;
+    font-family: var(--font-mono); font-size: 11px; color: var(--muted);
+  }
+  .led-quote cite a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .led-line { margin: 12px 0 0; font-size: 15px; line-height: 1.7; color: var(--ink); }
+
+  /* 岗位统计 */
+  .stat-top { display: flex; align-items: flex-end; gap: 20px; padding: 6px 0 18px; }
+  .stat-num { font-family: var(--font-mono); font-size: 44px; line-height: 1; color: var(--ink); letter-spacing: -.02em; }
+  .stat-meta { display: flex; flex-wrap: wrap; gap: 16px; padding-bottom: 4px; font-size: 13px; color: var(--muted); }
+  .stat-meta b { font-family: var(--font-mono); font-weight: 400; color: var(--ink); }
+  .stat-dim { color: var(--muted); font-size: 12px; }
+  .stat-body { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 32px; align-items: start; border-top: 1px solid var(--line); padding-top: 18px; }
+  .donut { display: block; }
+  .jobs-table { min-width: 0; }
+  .jobs-row {
+    display: grid; grid-template-columns: minmax(0, 1fr) 64px 64px 64px;
+    gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line);
+    font-size: 14px; align-items: baseline;
+  }
+  .jobs-head {
+    border-bottom: 1px solid var(--line-strong); color: var(--muted);
+    font-family: var(--font-mono); font-size: 11px; padding-bottom: 6px;
+  }
+  .jobs-dir { color: var(--ink); }
+  .jobs-n { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); text-align: right; }
+  .jobs-head div:nth-child(n+2) { text-align: right; }
+
+  @media (max-width: 760px) {
+    .led-row { grid-template-columns: 1fr; gap: 4px; }
+    .led-key-mono { padding-top: 0; }
+    .stat-body { grid-template-columns: 1fr; gap: 16px; }
+    .stat-num { font-size: 36px; }
+  }
+
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="identity">ZhangYvJing's</div>
+    <h1><span class="hollow">Daily Brief</span></h1>
+  </header>
+  <section class="feature-picks">
+    <div class="section-head"><span class="section-no">00</span><h2>Film / Book Chapter</h2></div>
+    <div class="feature-stack">
+      <div class="feature-card">
+        <div class="feature-art">
+          <div class="feature-art-title">Her</div>
+          <div class="feature-art-meta">2013 / Spike Jonze</div>
+        </div>
+        <div class="movie-info">
+          <p class="movie-title"><strong>Her (2013)</strong> · Spike Jonze</p>
+          <p class="movie-reason">把抽象的 AI 讨论拉回真实关系与投射</p>
+        </div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-art book-art">
+          <div class="feature-art-title">Thinking in Systems</div>
+          <div class="feature-art-meta">Donella H. Meadows</div>
+        </div>
+        <div class="movie-info">
+          <p class="book-title"><strong>Thinking in Systems</strong> · Donella H. Meadows</p>
+          <p class="book-chapter">Chapter 1: The Basics</p>
+          <p class="book-reason">先看反馈回路与延迟，再谈单变量优化</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section><div class="section-head"><span class="section-no">01</span><h2>Insight</h2></div><div class="insight"><div class="insight-row"><span class="insight-label">今天</span><p class="insight-text">Google Antigravity CLI 的 GitHub issue 报告称，通过 ACP 调用 custom-agent 时每个 token 消耗的配额达到正常情况的四倍。Claude-BugHunter 以 Python 开发，包含 85 项技能、16 个斜杠命令和 681 个已披露报告模式，覆盖 24 个核心漏洞类别。jingyaogong/minimind 主打在两小时内从零训练出 64M 大模型。Firecrawl 用 TypeScript 开发，其统一 API 覆盖 550 多个数据提供商。cathrynlavery/diagram-design 提供 52 种图表类型，可配合 Pi 等工具使用并输出自包含 HTML。</p></div><div class="insight-row"><span class="insight-label">转向</span><p class="insight-text">Google Antigravity CLI 的 GitHub issue 报告 ACP 下 custom-agent 每 token 消耗 4 倍配额，对照正常情况的按 token 配额，代理调用的配额计量行为变成了对 custom-agent/ACP 额外放大。方向是配额透明度质疑变多，从只问 token 数转向追问配置错误、代理协议开销和计费规则。</p></div></div></section>
+  <section>
+    <div class="section-head"><span class="section-no">02</span><h2>Worth Reading</h2></div>
+    <p class="section-subtitle">我的挑选 · 今日值得看</p>
+    <div class="items"><article class="item">
+  <div class="item-no">01</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/">Why I can&#x27;t sell you a €1 email inbox</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    <div class="meta source-line">我的挑选</div>
+    <div class="description">文章指出邮箱成本含反垃圾、投递信誉、合规、支付手续费、客服与滥用处理，低价订阅难覆盖这些持续开销。</div>
+    <div class="meta source-line">pick</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">02</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/google-antigravity/antigravity-cli/issues/1890">Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    <div class="meta source-line">我的挑选</div>
+    <div class="description">该讨论披露经ACP调用自定义代理时每token配额耗用达正常四倍，并争论配置错误、协议开销和额外计费。</div>
+    <div class="meta source-line">pick</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">03</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    <div class="meta source-line">我的挑选</div>
+    <div class="description">它内置85项技能、681个已披露报告模式并覆盖24类核心漏洞，安全研究人员可参考其漏洞挖掘与红队方法。</div>
+    <div class="meta source-line">pick</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">04</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/obra/superpowers">obra/superpowers</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    <div class="meta source-line">我的挑选</div>
+    <div class="description">它把可复用智能体技能组织成体系，提供可落地工作流，助AI融入软件研发，今日新增826个星标。</div>
+    <div class="meta source-line">pick</div>
+  </div>
+</article></div>
+  </section>
+<section>
+    <div class="section-head"><span class="section-no">03</span><h2>Hacker News</h2></div>
+    
+    <div class="items"><article class="item">
+  <div class="item-no">01</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/">Why I can&#x27;t sell you a €1 email inbox</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29T18:35:02+00:00">2026-11-29T18:35:02+00:00</time></span></div>
+    
+    <div class="description">这篇 Hacker News 讨论围绕作者为何无法以 1 欧元价格出售邮箱收件箱展开。文章的核心观点是，电子邮件服务的成本远不止存储，还包括反垃圾邮件、投递信誉维护、合规与法律义务、支付手续费、客户支持和滥用处理等，低价订阅难以覆盖这些持续开销。评论中，参与者讨论邮件托管的经济性与规模效应，比较自建邮箱与商业服务的隐私和可靠性，并争论低价甚至免费邮箱是否可能通过限制配额或附加服务实现。总体来看，讨论强调邮箱产品看似简单，实际运营门槛和长期成本很高。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">02</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/google-antigravity/antigravity-cli/issues/1890">Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29T10:46:31+00:00">2026-11-29T10:46:31+00:00</time></span></div>
+    
+    <div class="description">Hacker News上热议Google Antigravity CLI的一个GitHub issue，用户报告通过ACP使用custom-agent时，每个token消耗的配额达到正常情况的四倍，引发对计费规则和配额透明度的质疑。该讨论获得593分和294条评论，参与者围绕这是否属于配置错误、代理协议带来的额外开销、配额计算方式以及官方是否会回应展开争论，并关注自定义代理是否被额外计费。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">03</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://bencane.com/posts/2026-11-25-failover-often/">If you want failover to work well, use it often</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29T17:02:54+00:00">2026-11-29T17:02:54+00:00</time></span></div>
+    
+    <div class="description">这个 Hacker News 讨论围绕“要让故障转移真正可靠，就应经常使用它”展开，强调备用系统不能只在故障时启用，而要通过定期演练和自动化切换验证实际可用性。讨论关注切换过程中容易暴露的依赖、配置、权限、监控和运维流程问题，认为频繁演练能降低真实故障时的风险，并让团队熟悉步骤。帖子获得 286 分和 74 条评论，说明工程社区对高可用与故障演练话题有较高关注。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">04</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://ailately.com/articles/chip-smuggling-route-to-china">Four federal cases trace $974M in Nvidia chips and servers to China</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29T18:28:11+00:00">2026-11-29T18:28:11+00:00</time></span></div>
+    
+    <div class="description">这则Hacker News讨论围绕四起美国联邦案件展开，这些案件追查了价值约9.74亿美元的英伟达芯片和服务器如何流向中国。帖子获得215分和89条评论，讨论重点涉及出口管制执行、芯片走私路线、AI算力供应链合规以及执法部门如何追踪高端GPU和服务器交易。对于关注中美技术竞争和半导体监管的读者，这一讨论提供了案件线索与社区观点的集中入口。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">05</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://bannedfromgoogle.com/">Banned from Google?</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29T23:02:27+00:00">2026-11-29T23:02:27+00:00</time></span></div>
+    
+    <div class="description">Hacker News上围绕Banned from Google?展开讨论，发起者通过bannedfromgoogle.com收集被Google封禁账号的案例，帖子获得209分和95条评论。评论者主要关注Google风控与封禁机制不透明、申诉渠道有限、个人数据和服务高度依赖单一平台带来的风险，并交流了备份数据、分散使用服务以及自托管替代方案的经验。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">06</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/abedegno/borland-reborn">Borland&#x27;s DOS compilers, rebuilt from their own binaries</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29T12:51:39+00:00">2026-11-29T12:51:39+00:00</time></span></div>
+    
+    <div class="description">这则 Hacker News 讨论介绍了 GitHub 项目 borland-reborn，尝试从 Borland DOS 编译器自身的二进制文件中重建这些旧编译器。帖子获得 193 分和 77 条评论，社区关注逆向工程、二进制复原、旧工具链保存与可复现构建等话题。讨论还涉及重建方法的可行性、历史软件归档价值，以及 DOS 时代编译器和运行时细节对现代开发者的参考意义。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">07</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://arxiv.org/abs/2611.27425">TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29T17:12:02+00:00">2026-11-29T17:12:02+00:00</time></span></div>
+    
+    <div class="description">这篇Hacker News讨论围绕论文TrojanMaxxing展开，该工作提出用权重空间编程对视觉语言模型实施一次性后门植入，并声称能以较低成本控制模型行为。帖子获得190分和68条评论，评论者主要关注攻击的实用性、可复现性、模型供应链风险以及现有防御能否检测此类权重级篡改，也有人讨论公开此类方法对开源模型安全的利弊。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">08</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://www.expressvpn.com/research/2billion-credentials-exposed">Nearly 2B credentials exposed in a publicly accessible database</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29T17:26:09+00:00">2026-11-29T17:26:09+00:00</time></span></div>
+    
+    <div class="description">这篇Hacker News讨论围绕ExpressVPN研究披露的近20亿条凭据暴露在可公开访问数据库中展开，帖子获得188分和92条评论。评论者关注数据来源与去重情况、所谓凭据是否包含旧泄露或重复记录、实际可利用风险、数据库配置错误的责任归属，以及用户和企业应如何核验与补救。讨论也涉及公开披露的尺度、研究方法的透明度，以及此类大规模聚合数据事件对密码管理和安全实践的警示。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">09</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://twitter.com/AndrewCurran_/status/2127127873802911864">Anthropic has made a major breakthrough in theoretical cryptanalysis</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29T19:54:02+00:00">2026-11-29T19:54:02+00:00</time></span></div>
+    
+    <div class="description">Hacker News上围绕Andrew Curran转发的一条推文展开讨论，该推文称Anthropic在理论密码分析方面取得重大突破。帖子获得166分和89条评论，讨论集中在成果的学术价值、可验证性、实际安全影响以及宣传表述是否准确，也有人关注AI辅助数学研究对密码学的长期意义。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">10</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://dynomight.net/thanks-6/">Underrated reasons to be thankful VI</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29T18:03:47+00:00">2026-11-29T18:03:47+00:00</time></span></div>
+    
+    <div class="description">这篇 Hacker News 讨论围绕 Dynomight 的文章《被低估的感恩理由 VI》展开，获得 136 分和 42 条评论。作者列举了一些常被忽视却值得感谢的事物，并解释其背后的机制。评论者补充了个人经验，讨论从技术基础设施、科学进步到日常便利与制度安排，反思人们为何容易低估这些益处，以及感恩视角如何影响对风险和进步的看法。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article></div>
+  </section>
+<section>
+    <div class="section-head"><span class="section-no">04</span><h2>GitHub Trending</h2></div>
+    <p class="section-subtitle">Daily · Top 10</p>
+    <div class="items"><article class="item">
+  <div class="item-no">01</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">Claude-BugHunter 是一个用 Python 开发的开源 Claude Code 技能包，主要面向漏洞挖掘和外部红队工作。项目内置 85 项技能、16 个斜杠命令和 681 个已披露报告模式，覆盖 24 个核心漏洞类别，并提供企业身份与基础设施攻击矩阵。该项目今日新增 1,221 星，适合安全研究人员参考和使用。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">02</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/obra/superpowers">obra/superpowers</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">obra/superpowers 是一个面向智能体技能与软件开发方法论的开源框架，采用 Shell 实现。它将可复用的智能体技能组织成体系，并提供可落地的工作流与实践方法，帮助开发者把 AI 智能体有效融入软件研发过程。项目强调实用性与可执行性，今日新增 826 星，受到社区关注。</div>
+    <div class="meta source-line">Shell</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">03</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">HKUDS/CLI-Anything 是一个用 Python 开发的开源项目，目标是让所有软件都能成为智能体原生可用的工具。它通过命令行接口为 AI Agent 提供统一接入方式，帮助现有软件更便捷地被自动化代理发现、调用和组合，从而降低智能体集成各类应用的成本。项目今日新增 622 星，受到较多关注，并提供 CLI-Hub 入口 clianything.cc 供进一步了解。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">04</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/jingyaogong/minimind">jingyaogong/minimind</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">jingyaogong/minimind 是一个基于 Python 的开源项目，主打在两小时内从零训练出 64M 大模型，帮助开发者以较低成本理解和实践大语言模型训练流程。项目因门槛低、上手快而受到关注，今日新增 353 星，适合学习实验和教学演示。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">05</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/cursor/plugins">cursor/plugins</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">cursor/plugins 是 Cursor 编辑器插件规范与官方插件的开源仓库，采用 TypeScript 编写，汇集插件接口定义和官方实现，帮助开发者理解插件机制并扩展 Cursor 功能。项目今日新增 175 星，受到开发者关注。</div>
+    <div class="meta source-line">TypeScript</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">06</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">Firecrawl 是一个用 TypeScript 开发的开源知识基础设施项目，旨在让 AI 智能体更智能。它通过统一 API 提供搜索、网页抓取以及对 550 多个数据提供商的访问能力，帮助开发者更方便地为智能体接入和整合外部数据。项目今日新增 655 星，受到较多关注。</div>
+    <div class="meta source-line">TypeScript</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">07</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/nginx/nginx">nginx/nginx</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">nginx/nginx 是 NGINX 官方开源代码仓库，主要使用 C 语言开发，汇集了 NGINX 核心服务器及相关组件的源码。该项目适合研究高性能 Web 服务器、反向代理、负载均衡和 HTTP 缓存等实现，也为开发者参与官方开源版本开发与问题反馈提供入口。今日新增 94 星，说明其持续受到关注。</div>
+    <div class="meta source-line">C</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">08</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/openvinotoolkit/openvino">openvinotoolkit/openvino</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">OpenVINO 是英特尔主导的开源 AI 推理优化与部署工具包，主要使用 C++ 开发，支持在 CPU、GPU、NPU 等硬件上高效运行深度学习模型。它提供模型转换、图优化、量化压缩和跨平台运行时等能力，兼容 ONNX、TensorFlow、PyTorch 等框架模型，帮助开发者将训练好的模型部署到云端、边缘和嵌入式设备。该项目在 GitHub 上较为活跃，今日新增约 101 星，适合需要高性能推理和异构加速的开发者使用。</div>
+    <div class="meta source-line">C++</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">09</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/cathrynlavery/diagram-design">cathrynlavery/diagram-design</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">cathrynlavery/diagram-design 是一个面向编辑型图表设计的开源项目，主要使用 HTML 实现。它可配合 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 等工具使用，提供 52 种图表类型。项目输出自包含的 HTML 与 SVG，强调简洁的视觉风格，不使用阴影，并避免 Mermaid 式粗糙生成效果，适合需要高质量图表设计与呈现的场景，今日新增约 530 星。</div>
+    <div class="meta source-line">HTML</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">10</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">这个 GitHub 开源项目是一个面向 AI 智能体的研究技能，可围绕任意主题检索 Reddit、X、YouTube、Hacker News、Polymarket 和网页内容，并将多源信息综合成有依据的摘要。项目使用 Python 编写，今日新增 552 星，适合需要快速了解近期讨论、追踪热点并生成可靠总结的场景。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article></div>
+  </section>
+<section>
+    <div class="section-head"><span class="section-no">05</span><h2>YouTube</h2></div>
+    
+    <div class="items"><article class="item">
+  <div class="item-no">01</div>
+  <div class="item-main">
+    <div class="media-layout">
+      <div><a href="https://www.youtube.com/watch?v=6zJIyE-Wy_8"><img class="thumb" src="https://i.ytimg.com/vi/6zJIyE-Wy_8/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div class="media-body">
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=6zJIyE-Wy_8">The True Cost of AI Coding — Scott Tolinski, Syntax</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+        <div class="description">Scott Tolinski 拆解 AI 编程的隐性维护成本，不只算生成速度。</div>
+        <div class="video-meta"><div class="meta source-line">video</div></div>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">02</div>
+  <div class="item-main">
+    <div class="media-layout">
+      <div><a href="https://www.youtube.com/watch?v=438fSpJ-FjE"><img class="thumb" src="https://i.ytimg.com/vi/438fSpJ-FjE/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div class="media-body">
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=438fSpJ-FjE">Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-29">2026-11-29</time></span></div>
+        <div class="description">Frank Coyle 用本体给 Agent 设护栏，演示结构化知识如何约束智能体行为、减少越权和幻觉。</div>
+        <div class="video-meta"><div class="meta source-line">video</div></div>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">03</div>
+  <div class="item-main">
+    <div class="media-layout">
+      <div><a href="https://www.youtube.com/watch?v=2e0fJekCBxk"><img class="thumb" src="https://i.ytimg.com/vi/2e0fJekCBxk/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div class="media-body">
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=2e0fJekCBxk">We Built An AI Coworker At YC That You Can Use For Free</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-28">2026-11-28</time></span></div>
+        <div class="description">视频里YC团队演示的免费AI同事能接管重复工作，并交代了它在真实任务中的能力边界。</div>
+        <div class="video-meta"><div class="meta source-line">video</div></div>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">04</div>
+  <div class="item-main">
+    <div class="media-layout">
+      <div><a href="https://www.youtube.com/watch?v=-ieJwYq4j-o"><img class="thumb" src="https://i.ytimg.com/vi/-ieJwYq4j-o/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div class="media-body">
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=-ieJwYq4j-o">How To Build A Jet Engine From Scratch</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-24">2026-11-24</time></span></div>
+        <div class="description">视频把从零自制喷气发动机拆成选材、加工、装配和点火测试，能看清每个环节要解决的具体工程问题。</div>
+        <div class="video-meta"><div class="meta source-line">video</div></div>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">05</div>
+  <div class="item-main">
+    <div class="media-layout">
+      <div><a href="https://www.youtube.com/watch?v=sof3vW4mHTs"><img class="thumb" src="https://i.ytimg.com/vi/sof3vW4mHTs/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div class="media-body">
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=sof3vW4mHTs">The making of Anthropic</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-19">2026-11-19</time></span></div>
+        <div class="description">视频里Anthropic的创立者解释宪法式AI如何从OpenAI路线分歧中成形，并成为公司早期核心方法，这段过程有具体决策节点。</div>
+        <div class="video-meta"><div class="meta source-line">video</div></div>
+      </div>
+    </div>
+  </div>
+</article></div>
+  </section>
+<section>
+    <div class="section-head"><span class="section-no">08</span><h2>Papers</h2></div>
+    
+    <div class="items"><article class="item">
+  <div class="item-no">01</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34942v1">Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">本文研究基于自编码器的AI原生物理层通信，将调制、编码与检测联合为收发端端到端训练的编码器解码器对，并量化信道模型训练测试失配对性能的影响。仅在AWGN信道训练的模型在匹配条件下误码率较低，但在存在实际前端损伤的Rayleigh衰落信道中显著退化。为降低适配新信道所需时间与能量，提出低延迟迁移学习流程，从AWGN预训练模型出发，仅微调少量收发层并冻结其余层。进一步将层选择建模为预算约束优化问题，以识别最有效的可调层子集。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">02</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34938v1">Tokenisation is not in APX</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">本文证明除非P=NP，否则不存在多项式时间算法能为分词（tokenisation）给出最优目标任意常数倍以内的解，因此分词问题不属于APX类。该结论适用于直接式和自底向上分词，在压缩目标与一元对数似然目标下，以及二进制或更大字母表上均成立。作者进一步证明，即使在单字母表上，直接式分词仍是APX困难的，因而没有多项式时间近似方案。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">03</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34935v1">Can image generation help visual reasoning? An empirical study</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">本文实证考察图像生成能否辅助视觉推理。作者让模型先描述所需辅助图像，再结合原图与生成图回答视觉问题。在13组视觉语言模型与生成器组合上，生成使平均准确率下降3.7个百分点，十项任务中九项退步。两个统一模型BAGEL和Janus-Pro-7B均在八项任务上准确率下降。在VSTAR中，于相同规划提示加入生成图后准确率下降10.47个百分点。反复编辑图像在不同任务上结果不一。ChartQAPro和MathVista仍低于无生成基线，而ERQA在十次编辑后提升3个百分点。结果表明，当前图像生成作为辅助手段总体上未稳定改善视觉推理。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">04</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34934v1">Attack Policy Selection can Mislead Monitor Evaluators</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">论文研究AI监控器评估中攻击策略选择可能误导评估结果的问题。作者以某已下线OpenAI监控器为案例，发现测得的漏报率对攻击策略生成方法及其优化程度高度敏感：同一强化学习方法在不同优化水平下漏报率从0.5%升至20.8%，而优化提示与转录编辑两类方法在各自最佳优化水平下则从6.4%升至23.0%。所有攻击策略仅针对代理监控器开发，但结果均能迁移到留出的GPT-5.4目标监控器。研究提示，监控器规避评估若忽视攻击策略选择与优化差异，可能给出误导性结论。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">05</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34930v1">A gene informed benchmark for BioScoring of pathology foundation models</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">该论文提出BioScore基准，用于评估病理基础模型在图像编码中表征细胞身份的能力。现有基准多衡量下游分类和检索性能，却难以反映模型所编码的生物学信息。BioScore以同一组织的空间转录组为参考，用稀疏自编码器将图像块嵌入分解为稀疏特征并聚类，再针对52种由标记基因定义的细胞身份，衡量各特征组与组织中该身份表达的特异性对应关系。由于自编码器训练完全无监督，匹配结果说明模型仅凭图像即可表征细胞身份。作者据此评估了8个病理基础模型和3个自然图像模型。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">06</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34928v1">Diverse Alternative Reasoning Traces for Hard Math Problems</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">数学推理的后训练常依赖最终答案通过验证器的接受轨迹，但在难题上独立蒙特卡洛采样很难获得这类轨迹。为此，论文提出多样化替代推理轨迹方法DART，它从被拒绝轨迹出发，将其分解为推理步骤并按位置加权不确定性排序，再借助参考答案引导和元思考为高排名步骤生成刻意不同的替代候选，并完成整条轨迹。在贪心搜索未解决的DeepMath-103K问题上，相同生成轨迹数量下，DART比蒙特卡洛采样多恢复37%的问题，每个恢复问题的估计生成成本几乎相同，而每个接受轨迹的成本降低30%。这表明DART能提升难题推理轨迹挖掘效率并支持后训练。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">07</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34923v1">Mixture-of-Loops Transformer</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">本文提出混合循环Transformer（MoLT），重新审视相邻循环间应传递何种信息这一核心问题。其混合循环注意力将键和值作为可跨深度与循环选择性重用的记忆。MoLT-R在循环残差下保留残差流并读取局部键值以增强表达力；MoLT-KV则从词嵌入重新开始，读取当前循环局部键值及前序循环较早位置的记忆键值以提升效率，并消除同位置跨循环依赖。结合循环强制并行训练，MoLT-KV支持超出训练循环视野的单次遍历混合循环解码。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">08</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2611.34920v1">$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents</a><span class="meta inline-time"><time class="rel-time" datetime="2026-11-30">2026-11-30</time></span></div>
+    
+    <div class="description">本文介绍 μ-Bench，一个面向共享空间语音代理多用户联合任务完成的基准，要求代理在满足相互依赖的用户请求时维护用户权限、隐私和任务约束。该基准采用闭环全双工多用户交互，模拟参与者依据彼此隔离的目标、知识和权限行动，并适应代理语音与工具结果。它覆盖20个领域、100个场景，通过改变群体规模、声学和后续需求形成800个案例，其中408个含工具调用。联合任务成功率要求所有用户目标、隐私边界和终止状态同时成立，纯联合任务成功率进一步禁止未授权工具调用，归因、线程与协调诊断用于定位失败。论文在13个语音代理上开展评估。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article></div>
+  </section>
+  
+  <section><div class="section-head"><span class="section-no">09</span><h2>方向雷达</h2></div><div class='ledger'><div class="led-cap"><span>01</span>钱去哪了</div><div class="led-row"><div class="led-key">AI代办客服</div><div class="led-val"><p>消费者侧Agent替人打电话申诉，企业侧开始开放接口</p><div class="led-tags"><span>Pine AI、Decagon</span></div></div></div><div class="led-row"><div class="led-key">AI知识内容</div><div class="led-val"><p>AI答案泛滥后，长视频深度内容反成稀缺资产</p><div class="led-tags"><span>B站</span></div></div></div><div class="led-cap"><span>02</span>我能做什么开源项目</div><div class="led-row"><div class="led-key led-key-mono"><strong>sqlite-remote-snapshot</strong></div><div class="led-val"><p>小磁盘实例做不了本地快照，远程增量备份是真空档</p><div class="led-tags"><span>MVP 一条命令把 SQLite 库经 SSH 增量快照到远端，带…</span><span>栈 Python/sqlite3_rsync/SSH</span></div></div></div><div class="led-row"><div class="led-key led-key-mono"><strong>datasette-mcp-charts</strong></div><div class="led-val"><p>Datasette 已内置 MCP，缺的是让模型直接出图那一层</p><div class="led-tags"><span>MVP 给任意 Datasette 实例挂 MCP，模型可查表并生…</span><span>栈 Python/Datasette/MCP</span></div></div></div><div class="led-cap"><span>03</span>名人原句</div><blockquote class="led-quote">Among the many already existing effects of AI has been a great de-individualization.<cite>Simon Willison · Simon Willison's Weblog · <a href="https://simonwillison.net/2026/Nov/26/jack-despain-zhou/">原文</a></cite></blockquote><div class="led-cap"><span>04</span>一句话</div><p class="led-line">AI 从屏幕里走出来替人办事，深度内容与数据工具同步升值。</p></div></section><section><div class="section-head"><span class="section-no">10</span><h2>岗位</h2></div><div class='ledger'><div class="stat-top"><div class="stat-num">96</div><div class="stat-meta"><span></span><span>昨日 0</span><span>最大方向 后端/服务端 44.8%</span><span class="stat-dim">同比：数据累计 17/7 天</span></div></div><div class="stat-body"><svg class="donut" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="岗位方向占比"><circle cx="75.0" cy="75.0" r="54" fill="none" stroke="#1c1c1c" stroke-width="18" stroke-dasharray="151.97 187.32" stroke-dashoffset="-0.00" transform="rotate(-90 75.0 75.0)"><title>后端/服务端 43 · 44.8%</title></circle><circle cx="75.0" cy="75.0" r="54" fill="none" stroke="#4a463f" stroke-width="18" stroke-dasharray="60.08 279.21" stroke-dashoffset="-151.97" transform="rotate(-90 75.0 75.0)"><title>前端/全栈 17 · 17.7%</title></circle><circle cx="75.0" cy="75.0" r="54" fill="none" stroke="#6e6c66" stroke-width="18" stroke-dasharray="60.08 279.21" stroke-dashoffset="-212.06" transform="rotate(-90 75.0 75.0)"><title>芯片/半导体 17 · 17.7%</title></circle><circle cx="75.0" cy="75.0" r="54" fill="none" stroke="#8a8378" stroke-width="18" stroke-dasharray="35.34 303.95" stroke-dashoffset="-272.14" transform="rotate(-90 75.0 75.0)"><title>数据 10 · 10.4%</title></circle><circle cx="75.0" cy="75.0" r="54" fill="none" stroke="#a8a29a" stroke-width="18" stroke-dasharray="31.81 307.48" stroke-dashoffset="-307.48" transform="rotate(-90 75.0 75.0)"><title>测试/质量 9 · 9.4%</title></circle></svg><div class="jobs-table"><div class="jobs-row jobs-head"><div>方向</div><div>条数</div><div>占比</div><div>环比</div></div><div class="jobs-row"><div class="jobs-dir">后端/服务端</div><div class="jobs-n">43</div><div class="jobs-n">44.8%</div><div class="jobs-n">—</div></div><div class="jobs-row"><div class="jobs-dir">前端/全栈</div><div class="jobs-n">17</div><div class="jobs-n">17.7%</div><div class="jobs-n">—</div></div><div class="jobs-row"><div class="jobs-dir">芯片/半导体</div><div class="jobs-n">17</div><div class="jobs-n">17.7%</div><div class="jobs-n">—</div></div><div class="jobs-row"><div class="jobs-dir">数据</div><div class="jobs-n">10</div><div class="jobs-n">10.4%</div><div class="jobs-n">—</div></div><div class="jobs-row"><div class="jobs-dir">测试/质量</div><div class="jobs-n">9</div><div class="jobs-n">9.4%</div><div class="jobs-n">—</div></div></div></div><p class="stat-dim">（上次快照 2026-11-27，间隔 2 天）</p></div></section><section><div class="section-head"><span class="section-no">11</span><h2>宏观内参</h2></div><div class='ledger'><div class="led-row"><div class="led-key">宏观/流动性</div><div class="led-val"><p>S&P 考虑将 Nvidia 信用评级下调至 AA-（第四高等级），理由为治理结构与"关键人"风险；美联储 1…</p></div></div><div class="led-row"><div class="led-key">政策/合规</div><div class="led-val"><p>Nvidia 要求制造伙伴暂停向马来西亚、新加坡、泰国、印尼发运服务器，配合美国收紧 AI 芯片流向中国；纽约…</p></div></div><div class="led-row"><div class="led-key">巨头/产业</div><div class="led-val"><p>Intel 单日股价下跌 28.6% 后遭股东起诉 CEO 与 CFO，诉状称 PC 销售下滑"more th…</p></div></div><div class="led-row"><div class="led-key">信源与可靠度</div><div class="led-val"><p>TechCrunch，2026-11-26，转述 Nvidia 对制造伙伴的通知。单一二手信源，尚无公司或 B…</p></div></div></div></section><section><div class="section-head"><span class="section-no">12</span><h2>Issue 日报</h2></div><div class='ledger'><div class="led-row"><div class="led-key led-key-mono">Agno</div><div class="led-val"><p><a href="#">#12026</a> [今天] [Feature Request] Yoob speech tools (text-t…<span class="led-dim"> 0 评</span></p></div></div><div class="led-row"><div class="led-key led-key-mono">Agno</div><div class="led-val"><p><a href="#">#12025</a> [今天] [cookbook] Add an Importly hosted MCP examp…<span class="led-dim"> 0 评</span></p></div></div><div class="led-row"><div class="led-key led-key-mono">Pi</div><div class="led-val"><p><a href="#">#12644</a> [今天] durable: compaction doesn't use the prompt…<span class="led-dim"> 1 评</span></p></div></div><div class="led-row"><div class="led-key led-key-mono">Pi</div><div class="led-val"><p><a href="#">#12616</a> [1d] Proposal: iterate committed model context w…<span class="led-dim"> 2 评</span></p></div></div></div></section>
+  <footer class="brief-footer">
+    <a href="/history/">History</a>
+    <span class="footer-sep">·</span>
+    <a href="/rss.xml">RSS</a>
+  </footer>
+</main>
+<script>
+(function() {
+  function relative(iso) {
+    const then = new Date(iso);
+    if (isNaN(then.getTime())) return iso;
+    const diff = Math.floor((Date.now() - then.getTime()) / 1000);
+    if (diff < 60) return 'just now';
+    if (diff < 3600) return Math.floor(diff / 60) + ' min ago';
+    if (diff < 86400) return Math.floor(diff / 3600) + ' hr ago';
+    if (diff < 2592000) return Math.floor(diff / 86400) + ' d ago';
+    const months = Math.floor(diff / 2592000);
+    if (months < 12) return months + ' mo ago';
+    return Math.floor(months / 12) + ' yr ago';
+  }
+  document.querySelectorAll('.rel-time').forEach(el => {
+    const iso = el.getAttribute('datetime');
+    if (iso) el.textContent = relative(iso);
+  });
+})();
+</script>
+</body>
+</html>
