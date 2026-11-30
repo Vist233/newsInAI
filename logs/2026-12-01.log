@@ -1,0 +1,14 @@
+[07:00:21] === 开始 2026-12-01 ===
+[07:00:37] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-01.json
+[07:01:20] 并发摘要 28 条（4 路）用时 43s
+[07:01:20] HN 10 条，摘要成功 10
+[07:01:20] GH 10 条，摘要成功 10
+[07:01:20] 论文 8 篇，摘要成功 8
+[07:03:59] 视频 5 条
+[07:05:24] 精选 4 条
+[07:05:37] insight 今天 305 字
+[07:05:46] insight 转向 184 字
+[07:06:52] insight 对你 第1次失败 HTTPError
+[07:07:11] insight 对你 104 字
+[07:07:11] 内容写入 content/2026-12-01.json，共 37 条
+[07:07:11] build rc=0 items: 37 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
