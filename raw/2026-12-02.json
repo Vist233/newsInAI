@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "points": 716,
+   "comments": 318,
+   "published": "2026-12-01T17:52:30+00:00",
+   "hn_id": "50718402"
+  },
+  {
+   "title": "Cryptopocalypse",
+   "url": "https://www.argmin.net/p/cryptopocalypse",
+   "points": 415,
+   "comments": 235,
+   "published": "2026-12-01T15:37:49+00:00",
+   "hn_id": "50716305"
+  },
+  {
+   "title": "Michael Caine has died",
+   "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+   "points": 391,
+   "comments": 152,
+   "published": "2026-12-01T17:09:12+00:00",
+   "hn_id": "50717648"
+  },
+  {
+   "title": "Goals don't work. Rely on your values",
+   "url": "https://adam.ci/train/goals-do-not-work/",
+   "points": 384,
+   "comments": 149,
+   "published": "2026-12-01T11:00:09+00:00",
+   "hn_id": "50713342"
+  },
+  {
+   "title": "Ty 1.0: Fast Python type checker and language server",
+   "url": "https://astral.sh/blog/ty-1.0",
+   "points": 345,
+   "comments": 88,
+   "published": "2026-12-01T16:55:20+00:00",
+   "hn_id": "50717444"
+  },
+  {
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "points": 303,
+   "comments": 133,
+   "published": "2026-12-01T16:27:59+00:00",
+   "hn_id": "50717029"
+  },
+  {
+   "title": "C++ needs to catch up",
+   "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+   "points": 296,
+   "comments": 314,
+   "published": "2026-12-01T08:18:00+00:00",
+   "hn_id": "50712143"
+  },
+  {
+   "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+   "url": "https://hugo0.com/micromorts",
+   "points": 277,
+   "comments": 147,
+   "published": "2026-12-01T14:13:59+00:00",
+   "hn_id": "50715275"
+  },
+  {
+   "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+   "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+   "points": 241,
+   "comments": 47,
+   "published": "2026-12-01T17:14:13+00:00",
+   "hn_id": "50717723"
+  },
+  {
+   "title": "Show HN: A GUI for polishing the text your coding agent writes",
+   "url": "https://draftmux.raine.dev/",
+   "points": 194,
+   "comments": 91,
+   "published": "2026-12-01T11:29:50+00:00",
+   "hn_id": "50713581"
+  },
+  {
+   "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+   "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+   "points": 180,
+   "comments": 166,
+   "published": "2026-12-01T02:45:29+00:00",
+   "hn_id": "50710127"
+  },
+  {
+   "title": "ATProto's private data protocol is now in beta",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "points": 153,
+   "comments": 55,
+   "published": "2026-12-01T19:07:37+00:00",
+   "hn_id": "50719485"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "language": "Python",
+   "stars_today": "1,590",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  {
+   "repo": "obra/superpowers",
+   "desc": "An agentic skills framework &amp; software development methodology that works.",
+   "language": "Shell",
+   "stars_today": "1,020",
+   "url": "https://github.com/obra/superpowers"
+  },
+  {
+   "repo": "HKUDS/CLI-Anything",
+   "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "language": "Python",
+   "stars_today": "617",
+   "url": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+   "repo": "jingyaogong/minimind",
+   "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "language": "Python",
+   "stars_today": "696",
+   "url": "https://github.com/jingyaogong/minimind"
+  },
+  {
+   "repo": "cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "language": "TypeScript",
+   "stars_today": "231",
+   "url": "https://github.com/cursor/plugins"
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "language": "TypeScript",
+   "stars_today": "814",
+   "url": "https://github.com/firecrawl/firecrawl"
+  },
+  {
+   "repo": "nginx/nginx",
+   "desc": "The official NGINX Open Source repository.",
+   "language": "C",
+   "stars_today": "145",
+   "url": "https://github.com/nginx/nginx"
+  },
+  {
+   "repo": "openvinotoolkit/openvino",
+   "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+   "language": "C++",
+   "stars_today": "165",
+   "url": "https://github.com/openvinotoolkit/openvino"
+  },
+  {
+   "repo": "cathrynlavery/diagram-design",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "language": "HTML",
+   "stars_today": "893",
+   "url": "https://github.com/cathrynlavery/diagram-design"
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+   "language": "Python",
+   "stars_today": "754",
+   "url": "https://github.com/mvanhorn/last30days-skill"
+  }
+ ],
+ "papers": [
+  {
+   "title": "Title: SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+   "url": "https://arxiv.org/abs/2611.41910",
+   "published": "",
+   "abstract": ""
+  },
+  {
+   "title": "Title: EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+   "url": "https://arxiv.org/abs/2611.41901",
+   "published": "",
+   "abstract": ""
+  },
+  {
+   "title": "Title: Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+   "url": "https://arxiv.org/abs/2611.41871",
+   "published": "",
+   "abstract": ""
+  },
+  {
+   "title": "Title: MExAS: Measuring Exhaustive Agentic Search",
+   "url": "https://arxiv.org/abs/2611.41869",
+   "published": "",
+   "abstract": ""
+  },
+  {
+   "title": "Title: In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+   "url": "https://arxiv.org/abs/2611.41836",
+   "published": "",
+   "abstract": ""
+  },
+  {
+   "title": "Title: Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+   "url": "https://arxiv.org/abs/2611.41827",
+   "published": "",
+   "abstract": ""
+  },
+  {
+   "title": "Title: Shrink by the Tail, Cap by the Mean: Per-Crop Dosing for Few-Shot Denoiser Adaptation",
+   "url": "https://arxiv.org/abs/2611.41823",
+   "published": "",
+   "abstract": ""
+  },
+  {
+   "title": "Title: A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+   "url": "https://arxiv.org/abs/2611.41820",
+   "published": "",
+   "abstract": ""
+  },
+  {
+   "title": "Title: FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+   "url": "https://arxiv.org/abs/2611.41809",
+   "published": "",
+   "abstract": ""
+  },
+  {
+   "title": "Title: Priced, not passed: what accounting agents actually lose in a SPED-native audit environment",
+   "url": "https://arxiv.org/abs/2611.41804",
+   "published": "",
+   "abstract": ""
+  },
+  {
+   "title": "Title: Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs",
+   "url": "https://arxiv.org/abs/2611.41784",
+   "published": "",
+   "abstract": ""
+  },
+  {
+   "title": "Title: The second half of harness design: from agents to Bots",
+   "url": "https://arxiv.org/abs/2611.41723",
+   "published": "",
+   "abstract": ""
+  }
+ ]
+}
