@@ -37,9 +37,9 @@
    "kind": "hacker_news",
    "source_id": "hn",
    "source_name": "Hacker News",
-   "title": "Cryptopocalypse",
-   "url": "https://www.argmin.net/p/cryptopocalypse",
-   "published": "2026-12-01T15:37:49+00:00",
+   "title": "Michael Caine has died",
+   "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+   "published": "2026-12-01T17:09:12+00:00",
    "summary": "",
    "categories": [
     "hn"
@@ -50,9 +50,9 @@
    "kind": "hacker_news",
    "source_id": "hn",
    "source_name": "Hacker News",
-   "title": "Michael Caine has died",
-   "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-   "published": "2026-12-01T17:09:12+00:00",
+   "title": "Cryptopocalypse",
+   "url": "https://www.argmin.net/p/cryptopocalypse",
+   "published": "2026-12-01T15:37:49+00:00",
    "summary": "",
    "categories": [
     "hn"
@@ -102,19 +102,6 @@
    "kind": "hacker_news",
    "source_id": "hn",
    "source_name": "Hacker News",
-   "title": "C++ needs to catch up",
-   "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-   "published": "2026-12-01T08:18:00+00:00",
-   "summary": "",
-   "categories": [
-    "hn"
-   ],
-   "priority": "normal"
-  },
-  {
-   "kind": "hacker_news",
-   "source_id": "hn",
-   "source_name": "Hacker News",
    "title": "Micromorts – visualizing your chances of dying doing everyday activities",
    "url": "https://hugo0.com/micromorts",
    "published": "2026-12-01T14:13:59+00:00",
@@ -128,9 +115,9 @@
    "kind": "hacker_news",
    "source_id": "hn",
    "source_name": "Hacker News",
-   "title": "Backblaze sending the names of files on B2 to an ad tracker again",
-   "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
-   "published": "2026-12-01T17:14:13+00:00",
+   "title": "Warren Buffett has died",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "published": "2026-12-01T23:04:12+00:00",
    "summary": "",
    "categories": [
     "hn"
@@ -141,9 +128,22 @@
    "kind": "hacker_news",
    "source_id": "hn",
    "source_name": "Hacker News",
-   "title": "Show HN: A GUI for polishing the text your coding agent writes",
-   "url": "https://draftmux.raine.dev/",
-   "published": "2026-12-01T11:29:50+00:00",
+   "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+   "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+   "published": "2026-12-01T02:45:29+00:00",
+   "summary": "",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "ATProto's private data protocol is now in beta",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "published": "2026-12-01T19:07:37+00:00",
    "summary": "",
    "categories": [
     "hn"
@@ -471,8 +471,8 @@
    "kind": "news",
    "source_id": "pick",
    "source_name": "我的挑选",
-   "title": "Cryptopocalypse",
-   "url": "https://www.argmin.net/p/cryptopocalypse",
+   "title": "Michael Caine has died",
+   "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
    "published": "2026-12-02",
    "summary": "",
    "categories": [

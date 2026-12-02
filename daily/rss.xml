@@ -5,7 +5,7 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:29:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:14:40 GMT</lastBuildDate>
     <item>
       <title>Amazon Ergo: A fast, cost-effective open-weights model</title>
       <link>https://www.aboutamazon.com/amazon-ergo</link>
@@ -15,19 +15,19 @@
       <description></description>
     </item>
     <item>
-      <title>Cryptopocalypse</title>
-      <link>https://www.argmin.net/p/cryptopocalypse</link>
-      <guid>https://www.argmin.net/p/cryptopocalypse</guid>
-      <category>hacker_news</category>
-      <pubDate>Tue, 01 Dec 2026 15:37:49 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
       <title>Michael Caine has died</title>
       <link>https://deadline.com/2026/12/michael-caine-dead-2-1237237066/</link>
       <guid>https://deadline.com/2026/12/michael-caine-dead-2-1237237066/</guid>
       <category>hacker_news</category>
       <pubDate>Tue, 01 Dec 2026 17:09:12 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Cryptopocalypse</title>
+      <link>https://www.argmin.net/p/cryptopocalypse</link>
+      <guid>https://www.argmin.net/p/cryptopocalypse</guid>
+      <category>hacker_news</category>
+      <pubDate>Tue, 01 Dec 2026 15:37:49 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -55,14 +55,6 @@
       <description></description>
     </item>
     <item>
-      <title>C++ needs to catch up</title>
-      <link>https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast</link>
-      <guid>https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast</guid>
-      <category>hacker_news</category>
-      <pubDate>Tue, 01 Dec 2026 08:18:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
       <title>Micromorts – visualizing your chances of dying doing everyday activities</title>
       <link>https://hugo0.com/micromorts</link>
       <guid>https://hugo0.com/micromorts</guid>
@@ -71,19 +63,27 @@
       <description></description>
     </item>
     <item>
-      <title>Backblaze sending the names of files on B2 to an ad tracker again</title>
-      <link>https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b</link>
-      <guid>https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b</guid>
+      <title>Warren Buffett has died</title>
+      <link>https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html</link>
+      <guid>https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html</guid>
       <category>hacker_news</category>
-      <pubDate>Tue, 01 Dec 2026 17:14:13 GMT</pubDate>
+      <pubDate>Tue, 01 Dec 2026 23:04:12 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Show HN: A GUI for polishing the text your coding agent writes</title>
-      <link>https://draftmux.raine.dev/</link>
-      <guid>https://draftmux.raine.dev/</guid>
+      <title>Cause of FAA systems failure that grounded flights identified, L3Harris says</title>
+      <link>https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html</link>
+      <guid>https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html</guid>
       <category>hacker_news</category>
-      <pubDate>Tue, 01 Dec 2026 11:29:50 GMT</pubDate>
+      <pubDate>Tue, 01 Dec 2026 02:45:29 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>ATProto's private data protocol is now in beta</title>
+      <link>https://atproto.com/blog/the-spaces-public-beta-is-now-live</link>
+      <guid>https://atproto.com/blog/the-spaces-public-beta-is-now-live</guid>
+      <category>hacker_news</category>
+      <pubDate>Tue, 01 Dec 2026 19:07:37 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -279,9 +279,9 @@
       <description></description>
     </item>
     <item>
-      <title>Cryptopocalypse</title>
-      <link>https://www.argmin.net/p/cryptopocalypse</link>
-      <guid>https://www.argmin.net/p/cryptopocalypse</guid>
+      <title>Michael Caine has died</title>
+      <link>https://deadline.com/2026/12/michael-caine-dead-2-1237237066/</link>
+      <guid>https://deadline.com/2026/12/michael-caine-dead-2-1237237066/</guid>
       <category>news</category>
       <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>

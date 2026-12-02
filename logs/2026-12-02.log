@@ -161,3 +161,171 @@
 [07:29:07] insight 对你 0 字
 [07:29:07] 内容写入 content/2026-12-02.json，共 37 条
 [07:29:07] build rc=0 items: 37 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
+[07:29:09] commit rc=0 [main c160950] daily: 2026-12-02 自动更新（29 处降级）
+[07:29:14] push main rc=0    1b04659..c160950  main -> main
+[07:29:57] 站点验证：2026-12-02 已上线
+[07:29:57] === 完成，降级项 29 ===
+[07:29:57] 降级明细: HN 摘要缺失×10, GH 摘要缺失×10, 论文摘要缺失×8, Insight 今日未过校验×1
+[07:45:53] === 开始 2026-12-02 ===
+[07:46:02] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-02.json
+[07:46:12]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:12]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:12]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:12]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:21]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:21]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:22]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:22]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:31]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:31]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:31]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:31]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:40]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:40]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:40]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:41]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:50]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:50]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:50]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:50]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:59]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:46:59]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:47:00]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:47:00]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:47:09]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:47:09]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:47:09]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:47:09]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:47:09] 并发摘要 28 条（4 路）用时 67s
+[07:47:09] HN 10 条，摘要成功 0
+[07:47:09] GH 10 条，摘要成功 0
+[07:47:09] 论文 8 篇，摘要成功 0
+[07:47:19]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:47:31]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:47:48]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:47:57]   自愈失败 [hn] Amazon Ergo: A fast, cost-effective 
+[07:48:07]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:48:20]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:48:35]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:48:45]   自愈失败 [hn] Michael Caine has died
+[07:48:54]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:49:07]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:49:22]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:49:31]   自愈失败 [hn] Cryptopocalypse
+[07:49:41]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:49:53]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:50:08]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:50:17]   自愈失败 [hn] Goals don't work. Rely on your value
+[07:50:27]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:50:39]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:50:55]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:51:04]   自愈失败 [hn] Ty 1.0: Fast Python type checker and
+[07:51:13]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:51:25]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:51:41]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:51:51]   自愈失败 [hn] Claude 5-minute prompt cache vs GPT 
+[07:52:00]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:52:13]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:52:28]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:52:37]   自愈失败 [hn] Micromorts – visualizing your chance
+[07:52:46]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:53:00]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:53:15]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:53:24]   自愈失败 [hn] Warren Buffett has died
+[07:53:35]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:53:47]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:54:03]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:54:12]   自愈失败 [hn] Cause of FAA systems failure that gr
+[07:54:21]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:54:34]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:54:51]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:55:00]   自愈失败 [hn] ATProto's private data protocol is n
+[07:55:09]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:55:23]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:55:38]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:55:48]   自愈失败 [gh] elementalsouls/Claude-BugHunter
+[07:55:58]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:56:10]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:56:27]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:56:36]   自愈失败 [gh] obra/superpowers
+[07:56:45]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:56:59]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:57:14]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:57:23]   自愈失败 [gh] HKUDS/CLI-Anything
+[07:57:33]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:57:46]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:58:02]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:58:11]   自愈失败 [gh] jingyaogong/minimind
+[07:58:20]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:58:33]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:58:49]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:58:58]   自愈失败 [gh] cursor/plugins
+[07:59:07]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:59:19]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:59:35]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:59:44]   自愈失败 [gh] firecrawl/firecrawl
+[07:59:53]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:00:07]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:00:22]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:00:32]   自愈失败 [gh] nginx/nginx
+[08:00:41]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:01:17]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:01:33]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:01:43]   自愈失败 [gh] openvinotoolkit/openvino
+[08:01:52]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:02:05]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:02:21]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:02:30]   自愈失败 [gh] cathrynlavery/diagram-design
+[08:02:39]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:02:52]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:03:07]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:03:16]   自愈失败 [gh] mvanhorn/last30days-skill
+[08:03:26]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:03:38]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:03:54]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:04:03]   自愈失败 [paper] SelfGuard: Self-Supervised Deviation
+[08:04:12]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:04:24]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:04:40]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:04:49]   自愈失败 [paper] EnvOpt: Closed-Loop Environment Opti
+[08:04:58]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:05:11]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:05:26]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:05:35]   自愈失败 [paper] Perception Before Simulation: Sketch
+[08:05:45]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:05:57]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:06:13]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:06:22]   自愈失败 [paper] MExAS: Measuring Exhaustive Agentic 
+[08:06:31]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:06:44]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:06:59]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:07:08]   自愈失败 [paper] In Search of Machine Normativity: To
+[08:07:18]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:07:30]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:07:46]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:07:55]   自愈失败 [paper] Reciprocal World Models: Mutual Refi
+[08:08:04]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:08:17]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:08:32]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:08:41]   自愈失败 [paper] Shrink by the Tail, Cap by the Mean:
+[08:08:51]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:09:03]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:09:19]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:09:29]   自愈失败 [paper] A Self-Hosted, Time-Budgeted Agent f
+[08:09:29] 自愈后仍有 28 条缺摘要（已尽力，不阻断发布）
+[08:12:43] 视频 5 条
+[08:13:12] 精选 4 条
+[08:13:21] insight 今天 第1次失败 HTTPError
+[08:13:32] insight 今天 第2次失败 HTTPError
+[08:13:41] insight 今天 第3次失败 HTTPError
+[08:13:41] insight 今天 0 字
+[08:13:50] insight 转向 第1次失败 HTTPError
+[08:14:00] insight 转向 第2次失败 HTTPError
+[08:14:10] insight 转向 第3次失败 HTTPError
+[08:14:10] insight 转向 0 字
+[08:14:20] insight 对你 第1次失败 HTTPError
+[08:14:29] insight 对你 第2次失败 HTTPError
+[08:14:39] insight 对你 第3次失败 HTTPError
+[08:14:39] insight 对你 0 字
+[08:14:39] 内容写入 content/2026-12-02.json，共 37 条
+[08:14:40] build rc=0 items: 37 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
