@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "NSA advises immediate transition to post-quantum cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "points": 1419,
+   "comments": 800,
+   "published": "2026-12-02T15:52:27+00:00",
+   "hn_id": "50730738"
+  },
+  {
+   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "url": "https://deepmind.google/models/gemma/cellgemma/",
+   "points": 558,
+   "comments": 108,
+   "published": "2026-12-02T08:41:23+00:00",
+   "hn_id": "50726701"
+  },
+  {
+   "title": "What to Make of the NSA Advisory",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "points": 386,
+   "comments": 123,
+   "published": "2026-12-02T19:24:41+00:00",
+   "hn_id": "50734452"
+  },
+  {
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "points": 348,
+   "comments": 178,
+   "published": "2026-12-02T20:28:54+00:00",
+   "hn_id": "50735572"
+  },
+  {
+   "title": "The end of freelance web development",
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "points": 258,
+   "comments": 235,
+   "published": "2026-12-02T18:00:41+00:00",
+   "hn_id": "50732864"
+  },
+  {
+   "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "points": 229,
+   "comments": 662,
+   "published": "2026-12-02T15:41:51+00:00",
+   "hn_id": "50730556"
+  },
+  {
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "points": 224,
+   "comments": 36,
+   "published": "2026-12-02T21:26:00+00:00",
+   "hn_id": "50736464"
+  },
+  {
+   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "points": 183,
+   "comments": 182,
+   "published": "2026-12-02T14:48:05+00:00",
+   "hn_id": "50729675"
+  },
+  {
+   "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+   "url": "https://8e9f.github.io/amber_eye/",
+   "points": 142,
+   "comments": 75,
+   "published": "2026-12-02T18:38:35+00:00",
+   "hn_id": "50733552"
+  },
+  {
+   "title": "Zig gets improved float parser/formatter",
+   "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+   "points": 132,
+   "comments": 30,
+   "published": "2026-12-02T18:42:21+00:00",
+   "hn_id": "50733624"
+  },
+  {
+   "title": "OpenSSH Post-Quantum Cryptography",
+   "url": "https://www.openssh.org/pq.html",
+   "points": 121,
+   "comments": 10,
+   "published": "2026-12-02T19:42:32+00:00",
+   "hn_id": "50734745"
+  },
+  {
+   "title": "Subminute CI",
+   "url": "https://engineering.moab.com/posts/subminute-ci/",
+   "points": 118,
+   "comments": 45,
+   "published": "2026-12-02T17:54:06+00:00",
+   "hn_id": "50732761"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "language": "Python",
+   "stars_today": "1,593",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  {
+   "repo": "obra/superpowers",
+   "desc": "An agentic skills framework &amp; software development methodology that works.",
+   "language": "Shell",
+   "stars_today": "975",
+   "url": "https://github.com/obra/superpowers"
+  },
+  {
+   "repo": "HKUDS/CLI-Anything",
+   "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "language": "Python",
+   "stars_today": "578",
+   "url": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+   "repo": "jingyaogong/minimind",
+   "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "language": "Python",
+   "stars_today": "557",
+   "url": "https://github.com/jingyaogong/minimind"
+  },
+  {
+   "repo": "cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "language": "TypeScript",
+   "stars_today": "232",
+   "url": "https://github.com/cursor/plugins"
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "language": "TypeScript",
+   "stars_today": "842",
+   "url": "https://github.com/firecrawl/firecrawl"
+  },
+  {
+   "repo": "nginx/nginx",
+   "desc": "The official NGINX Open Source repository.",
+   "language": "C",
+   "stars_today": "130",
+   "url": "https://github.com/nginx/nginx"
+  },
+  {
+   "repo": "openvinotoolkit/openvino",
+   "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+   "language": "C++",
+   "stars_today": "157",
+   "url": "https://github.com/openvinotoolkit/openvino"
+  },
+  {
+   "repo": "cathrynlavery/diagram-design",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "language": "HTML",
+   "stars_today": "807",
+   "url": "https://github.com/cathrynlavery/diagram-design"
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+   "language": "Python",
+   "stars_today": "691",
+   "url": "https://github.com/mvanhorn/last30days-skill"
+  }
+ ],
+ "papers": [
+  {
+   "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+   "url": "http://arxiv.org/abs/2612.02456v1",
+   "published": "2026-12-01T18:59:57Z",
+   "abstract": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across representative large language models (LLMs) and agent harnesses and inspect selected trajectories for acquisition failures. Our analysis shows that agents can reach the right resource yet fail to inspect the views or moments needed to answer the question. These findings point to evidence selection and observation coverage as practical targets for improving search agents and motivate examining acquisition behavior alongside answer"
+  },
+  {
+   "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+   "url": "http://arxiv.org/abs/2612.02448v1",
+   "published": "2026-12-01T18:59:31Z",
+   "abstract": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL methods instead weight an entire response by one bounded importance ratio, enabling mixture-of-experts (MoE) training without routing replay, yet token-level SC leaves substantial drift because each token also shifts that sequence ratio. We introduce sequence-level score centering (SeqSC), which cancels this drift for sequence-level RL by subtracting each token's expected weighted score. Replacing post-hoc bounds with optional stopping on a mean-one running ratio keeps those expected weights in closed form at every prefix, making centering exact for any policy and sampler. Applied to three sequen"
+  },
+  {
+   "title": "WASD: Writing Agents Steer Dreams",
+   "url": "http://arxiv.org/abs/2612.02446v1",
+   "published": "2026-12-01T18:59:27Z",
+   "abstract": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (WAM) by selectively rewriting its imagined future. This interface works across WAMs, improving recovery success by 15.3% absolute over the same correction in language. WASD has two variants: WASD-Zero and WASD-Tune. In WASD-Zero, the agent reads and edits predicted futures once before and once during execution, without retraining. On LIBERO-Recover, it raises OpenWAM from 52.2% to 67.0% and Cosmos from 42.7% to 61.4%, matching oracle guidance with over 40 times fewer tokens than an agent harness"
+  },
+  {
+   "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+   "url": "http://arxiv.org/abs/2612.02447v1",
+   "published": "2026-12-01T18:59:27Z",
+   "abstract": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception calls, and misread visual outputs. We propose SpatialPaw, a training-free agentic framework that delegates 3D spatial computation from the VLM to external modules, replacing multi-turn code generation with direct answering from compact text. Given a question, the VLM selects the relevant objects, keyframes, and viewpoint, whose 3D positions and motion are then computed and summarized in a compact text graph. The VLM prefills the video, question, and text graph only once and reuses the resulting KV cache to generate multiple answers in parallel for majority voting, substanti"
+  },
+  {
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "url": "http://arxiv.org/abs/2612.02442v1",
+   "published": "2026-12-01T18:59:11Z",
+   "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI)"
+  },
+  {
+   "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+   "url": "http://arxiv.org/abs/2612.02437v1",
+   "published": "2026-12-01T18:58:55Z",
+   "abstract": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions simulate outcomes with hard-coded rules, which limits their realism. Inspired by wargames, where human umpires judge how each decision plays out, we propose LLM umpires prompted by domain experts. This approach scales, because experts encode their knowledge once in a prompt instead of judging every de"
+  },
+  {
+   "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+   "url": "http://arxiv.org/abs/2612.02436v1",
+   "published": "2026-12-01T18:58:48Z",
+   "abstract": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appending \"Wait\". The extension is credited with raising AIME 2024 accuracy of s1-32B from 50.0% to 56.7%. Prior work has already reported that most of the scaling comes from the cap and that forced extension is unreliable; we do not claim that as new. We measure how large the extension effect is and how much of what single runs show is noise, using about 410,000 generated answers from ten open models and a paired re-analysis of the s1 authors' released outputs. (i) With s1-32B on 150 competition problems and four runs, where each forcing level continues the same trace, four forced Waits change accuracy by +0.67 points (95% CI [-0.67, +2.00]) for 28% more thinking tokens: equivalent to zero with"
+  },
+  {
+   "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+   "url": "http://arxiv.org/abs/2612.02432v1",
+   "published": "2026-12-01T18:58:11Z",
+   "abstract": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs), our two-stage recipe pairs contrastive learning with decoupled distillation. Across 2B-9B, OpenEmbed matches or approaches leading industry models on MMEB-V2, scoring 81.1 on its 36 image tasks (including a state-of-the-art 97.6 on grounding) and 82.4 on 24 visual-document tasks at 9B. OpenEmbed-2B exceeds the strongest prior fully open 2B model (VLM2Vec-V2) by 14 points on images and 11 on visual documents. OpenEmbed-9B also surpasses public be"
+  },
+  {
+   "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+   "url": "http://arxiv.org/abs/2612.02431v1",
+   "published": "2026-12-01T18:58:02Z",
+   "abstract": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, a framework that evolves evaluators for open-ended tasks from human feedback while keeping base-model weights fixed. EvalOpt combines disagreement-based preference mining with depth-first evaluator evolution. It maintains a promising improvement direction across revisions until diagnostics support moving on or a rejection or resource limit is reached, while unsuccessful candidates guide further revisions without replacing the best evaluator retained on validation data. Across 19 domains, EvalOpt"
+  },
+  {
+   "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "url": "http://arxiv.org/abs/2612.02428v1",
+   "published": "2026-12-01T18:57:01Z",
+   "abstract": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as"
+  },
+  {
+   "title": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
+   "url": "http://arxiv.org/abs/2612.02426v1",
+   "published": "2026-12-01T18:56:51Z",
+   "abstract": "Island models distribute evolutionary search across subpopulations, and the connections between islands can affect diversity and convergence. How these connections shape the search for quantum circuits whose parameters must be trained remains unclear. We study island topology in EXAQC, an asynchronous neuroevolution framework that jointly optimizes variational quantum circuit structures and their parameters. We compare fully connected, ring, star, mesh, tree, and random topologies across four UCI datasets, two image classification datasets, and five reinforcement learning environments. The topology determines which islands can supply parents for crossover and which can repopulate an extinct island. By tracing genome ancestry, we find that under full connectivity, descendants of a new global best reach half of the islands in the fewest insertions. Sparser topologies slow this spread, and "
+  },
+  {
+   "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+   "url": "http://arxiv.org/abs/2612.02425v1",
+   "published": "2026-12-01T18:56:32Z",
+   "abstract": "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational dynamics underlying an off-the-shelf, token-based model's reasoning have not been directly observed. We bridge this gap by formalizing token-based reasoning as state transitions over KV-cache prefixes, compressing this high-dimensional space with a KV-cache VAE. Our broader goal is to characterize these reasoning dynamics and better understand the underlying computations driving them. Analyzing the resulting state-space dynamics, we find that standard autoregressive LLMs implicitly perform latent reasoning: their trajectories closely mimic descent over error basins. Specific tokens drive this descent, some rapidl"
+  }
+ ]
+}

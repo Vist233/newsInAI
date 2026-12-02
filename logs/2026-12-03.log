@@ -1,0 +1,163 @@
+[07:00:42] === 开始 2026-12-03 ===
+[07:00:56] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-03.json
+[07:01:06]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:06]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:06]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:07]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:15]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:16]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:16]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:16]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:25]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:25]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:26]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:26]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:34]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:35]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:35]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:35]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:44]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:44]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:45]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:45]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:53]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:53]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:54]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:01:56]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:02:02]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:02:03]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:02:03]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:02:05]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:02:05] 并发摘要 28 条（4 路）用时 69s
+[07:02:05] HN 10 条，摘要成功 0
+[07:02:05] GH 10 条，摘要成功 0
+[07:02:05] 论文 8 篇，摘要成功 0
+[07:02:14]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:02:27]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:02:42]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:02:51]   自愈失败 [hn] NSA advises immediate transition to 
+[07:03:01]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:03:13]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:03:29]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:03:38]   自愈失败 [hn] CellGemma – Model built to help acce
+[07:03:47]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:03:59]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:04:16]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:04:25]   自愈失败 [hn] What to Make of the NSA Advisory
+[07:04:34]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:04:46]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:05:02]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:05:11]   自愈失败 [hn] Anthropic and OpenAI should release 
+[07:05:20]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:05:33]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:05:48]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:05:57]   自愈失败 [hn] The end of freelance web development
+[07:06:06]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:06:19]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:06:34]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:06:43]   自愈失败 [hn] Nvidia Partners with SpaceX to Launc
+[07:06:53]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:07:05]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:07:20]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:07:29]   自愈失败 [hn] Post Quantum WireGuard, WireGuard v2
+[07:07:39]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:07:51]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:08:07]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:08:16]   自愈失败 [hn] GameMaker adopts Godot's AI policy, 
+[07:08:25]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:08:37]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:08:53]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:09:02]   自愈失败 [hn] Amber Eye: a Slay the Spire engine a
+[07:09:11]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:09:23]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:09:39]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:09:48]   自愈失败 [hn] Zig gets improved float parser/forma
+[07:09:57]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:10:10]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:10:25]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:10:34]   自愈失败 [gh] elementalsouls/Claude-BugHunter
+[07:10:43]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:10:56]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:11:11]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:11:20]   自愈失败 [gh] obra/superpowers
+[07:11:29]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:11:42]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:11:57]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:12:06]   自愈失败 [gh] HKUDS/CLI-Anything
+[07:12:16]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:12:28]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:12:43]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:12:52]   自愈失败 [gh] jingyaogong/minimind
+[07:13:02]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:13:14]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:13:29]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:13:38]   自愈失败 [gh] cursor/plugins
+[07:13:48]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:14:00]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:14:16]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:14:25]   自愈失败 [gh] firecrawl/firecrawl
+[07:14:34]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:14:47]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:15:02]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:15:11]   自愈失败 [gh] nginx/nginx
+[07:15:21]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:15:33]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:15:48]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:15:57]   自愈失败 [gh] openvinotoolkit/openvino
+[07:16:07]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:16:19]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:16:35]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:16:44]   自愈失败 [gh] cathrynlavery/diagram-design
+[07:16:53]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:17:05]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:17:21]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:17:30]   自愈失败 [gh] mvanhorn/last30days-skill
+[07:17:39]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:17:52]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:18:07]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:18:16]   自愈失败 [paper] Knowing Where Is Not Enough: Evaluat
+[07:18:26]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:18:38]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:18:53]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:19:02]   自愈失败 [paper] Sequence-Level Score Centering Stabi
+[07:19:12]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:19:24]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:19:39]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:19:49]   自愈失败 [paper] WASD: Writing Agents Steer Dreams
+[07:19:58]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:20:10]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:20:26]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:20:35]   自愈失败 [paper] SpatialPaw: Delegating Spatial Reaso
+[07:20:44]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:20:57]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:21:12]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:21:21]   自愈失败 [paper] Freehand: The Bitter Lesson Comes to
+[07:21:30]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:21:43]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:21:58]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:22:07]   自愈失败 [paper] Evaluating Open-Ended Decision-Makin
+[07:22:16]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:22:29]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:22:44]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:22:53]   自愈失败 [paper] When Budget Forcing Fails: Forced "W
+[07:23:02]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:23:15]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:23:30]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[07:23:39]   自愈失败 [paper] OpenEmbed: A Family of Frontier Mult
+[07:23:39] 自愈后仍有 28 条缺摘要（已尽力，不阻断发布）
+[07:25:41] 视频 5 条
+[07:26:10] 精选 4 条
+[07:26:19] insight 今天 第1次失败 HTTPError
+[07:26:29] insight 今天 第2次失败 HTTPError
+[07:26:38] insight 今天 第3次失败 HTTPError
+[07:26:38] insight 今天 0 字
+[07:26:48] insight 转向 第1次失败 HTTPError
+[07:26:57] insight 转向 第2次失败 HTTPError
+[07:27:06] insight 转向 第3次失败 HTTPError
+[07:27:06] insight 转向 0 字
+[07:27:16] insight 对你 第1次失败 HTTPError
+[07:27:25] insight 对你 第2次失败 HTTPError
+[07:27:35] insight 对你 第3次失败 HTTPError
+[07:27:35] insight 对你 0 字
+[07:27:35] 内容写入 content/2026-12-03.json，共 37 条
+[07:27:35] build rc=0 items: 37 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
