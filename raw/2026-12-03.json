@@ -3,96 +3,96 @@
   {
    "title": "NSA advises immediate transition to post-quantum cryptography",
    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-   "points": 1419,
-   "comments": 800,
+   "points": 1476,
+   "comments": 826,
    "published": "2026-12-02T15:52:27+00:00",
    "hn_id": "50730738"
   },
   {
    "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
    "url": "https://deepmind.google/models/gemma/cellgemma/",
-   "points": 558,
-   "comments": 108,
+   "points": 559,
+   "comments": 111,
    "published": "2026-12-02T08:41:23+00:00",
    "hn_id": "50726701"
   },
   {
    "title": "What to Make of the NSA Advisory",
    "url": "https://words.filippo.io/nsa-advisory/",
-   "points": 386,
-   "comments": 123,
+   "points": 438,
+   "comments": 133,
    "published": "2026-12-02T19:24:41+00:00",
    "hn_id": "50734452"
   },
   {
    "title": "Anthropic and OpenAI should release their secret internal models",
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "points": 348,
-   "comments": 178,
+   "points": 417,
+   "comments": 238,
    "published": "2026-12-02T20:28:54+00:00",
    "hn_id": "50735572"
   },
   {
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "points": 310,
+   "comments": 61,
+   "published": "2026-12-02T21:26:00+00:00",
+   "hn_id": "50736464"
+  },
+  {
    "title": "The end of freelance web development",
    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "points": 258,
-   "comments": 235,
+   "points": 288,
+   "comments": 247,
    "published": "2026-12-02T18:00:41+00:00",
    "hn_id": "50732864"
   },
   {
    "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-   "points": 229,
-   "comments": 662,
+   "points": 259,
+   "comments": 736,
    "published": "2026-12-02T15:41:51+00:00",
    "hn_id": "50730556"
   },
   {
-   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "points": 224,
-   "comments": 36,
-   "published": "2026-12-02T21:26:00+00:00",
-   "hn_id": "50736464"
-  },
-  {
    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "points": 183,
-   "comments": 182,
+   "points": 190,
+   "comments": 194,
    "published": "2026-12-02T14:48:05+00:00",
    "hn_id": "50729675"
   },
   {
+   "title": "OpenSSH Post-Quantum Cryptography",
+   "url": "https://www.openssh.org/pq.html",
+   "points": 158,
+   "comments": 14,
+   "published": "2026-12-02T19:42:32+00:00",
+   "hn_id": "50734745"
+  },
+  {
    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
    "url": "https://8e9f.github.io/amber_eye/",
-   "points": 142,
-   "comments": 75,
+   "points": 153,
+   "comments": 79,
    "published": "2026-12-02T18:38:35+00:00",
    "hn_id": "50733552"
   },
   {
    "title": "Zig gets improved float parser/formatter",
    "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-   "points": 132,
-   "comments": 30,
+   "points": 143,
+   "comments": 33,
    "published": "2026-12-02T18:42:21+00:00",
    "hn_id": "50733624"
   },
   {
-   "title": "OpenSSH Post-Quantum Cryptography",
-   "url": "https://www.openssh.org/pq.html",
-   "points": 121,
-   "comments": 10,
-   "published": "2026-12-02T19:42:32+00:00",
-   "hn_id": "50734745"
-  },
-  {
    "title": "Subminute CI",
    "url": "https://engineering.moab.com/posts/subminute-ci/",
-   "points": 118,
-   "comments": 45,
+   "points": 123,
+   "comments": 46,
    "published": "2026-12-02T17:54:06+00:00",
    "hn_id": "50732761"
   }

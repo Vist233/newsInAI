@@ -76,6 +76,19 @@
    "kind": "hacker_news",
    "source_id": "hn",
    "source_name": "Hacker News",
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "published": "2026-12-02T21:26:00+00:00",
+   "summary": "",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
    "title": "The end of freelance web development",
    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
    "published": "2026-12-02T18:00:41+00:00",
@@ -102,19 +115,6 @@
    "kind": "hacker_news",
    "source_id": "hn",
    "source_name": "Hacker News",
-   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "published": "2026-12-02T21:26:00+00:00",
-   "summary": "",
-   "categories": [
-    "hn"
-   ],
-   "priority": "normal"
-  },
-  {
-   "kind": "hacker_news",
-   "source_id": "hn",
-   "source_name": "Hacker News",
    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
    "published": "2026-12-02T14:48:05+00:00",
@@ -128,9 +128,9 @@
    "kind": "hacker_news",
    "source_id": "hn",
    "source_name": "Hacker News",
-   "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-   "url": "https://8e9f.github.io/amber_eye/",
-   "published": "2026-12-02T18:38:35+00:00",
+   "title": "OpenSSH Post-Quantum Cryptography",
+   "url": "https://www.openssh.org/pq.html",
+   "published": "2026-12-02T19:42:32+00:00",
    "summary": "",
    "categories": [
     "hn"
@@ -141,9 +141,9 @@
    "kind": "hacker_news",
    "source_id": "hn",
    "source_name": "Hacker News",
-   "title": "Zig gets improved float parser/formatter",
-   "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-   "published": "2026-12-02T18:42:21+00:00",
+   "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+   "url": "https://8e9f.github.io/amber_eye/",
+   "published": "2026-12-02T18:38:35+00:00",
    "summary": "",
    "categories": [
     "hn"

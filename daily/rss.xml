@@ -5,7 +5,7 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 23:27:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:12:18 GMT</lastBuildDate>
     <item>
       <title>NSA advises immediate transition to post-quantum cryptography</title>
       <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
@@ -39,6 +39,14 @@
       <description></description>
     </item>
     <item>
+      <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
+      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
+      <guid>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</guid>
+      <category>hacker_news</category>
+      <pubDate>Wed, 02 Dec 2026 21:26:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
       <title>The end of freelance web development</title>
       <link>https://marcarea.com/weblog/2026/11/04/ai-and-me</link>
       <guid>https://marcarea.com/weblog/2026/11/04/ai-and-me</guid>
@@ -55,14 +63,6 @@
       <description></description>
     </item>
     <item>
-      <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
-      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
-      <guid>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</guid>
-      <category>hacker_news</category>
-      <pubDate>Wed, 02 Dec 2026 21:26:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
       <title>GameMaker adopts Godot's AI policy, hoping to establish consistency</title>
       <link>https://gamemaker.io/en/blog/gamemaker-ai-contributions</link>
       <guid>https://gamemaker.io/en/blog/gamemaker-ai-contributions</guid>
@@ -71,19 +71,19 @@
       <description></description>
     </item>
     <item>
+      <title>OpenSSH Post-Quantum Cryptography</title>
+      <link>https://www.openssh.org/pq.html</link>
+      <guid>https://www.openssh.org/pq.html</guid>
+      <category>hacker_news</category>
+      <pubDate>Wed, 02 Dec 2026 19:42:32 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
       <title>Amber Eye: a Slay the Spire engine approaching top-level play</title>
       <link>https://8e9f.github.io/amber_eye/</link>
       <guid>https://8e9f.github.io/amber_eye/</guid>
       <category>hacker_news</category>
       <pubDate>Wed, 02 Dec 2026 18:38:35 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Zig gets improved float parser/formatter</title>
-      <link>https://codeberg.org/ziglang/zig/pulls/37793</link>
-      <guid>https://codeberg.org/ziglang/zig/pulls/37793</guid>
-      <category>hacker_news</category>
-      <pubDate>Wed, 02 Dec 2026 18:42:21 GMT</pubDate>
       <description></description>
     </item>
     <item>
