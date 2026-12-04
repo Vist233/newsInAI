@@ -1,0 +1,92 @@
+[07:00:32] === 开始 2026-12-04 ===
+[07:00:54] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-04.json
+[07:07:42]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:14:28]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:21:15]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:28:06]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:45:11] === 开始 2026-12-04 ===
+[07:45:19] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-04.json
+[07:52:05]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:58:54]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:58:54]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[08:05:43]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[08:05:43]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[08:12:31]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[08:18:17] === 开始 2026-12-04 ===
+[08:18:26] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-04.json
+[08:18:36]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:18:36]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:18:37]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:18:46]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:18:46]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:18:46]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:18:56]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:18:56]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:18:56]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:18:56]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:05]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:05]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:05]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:06]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:15]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:15]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:15]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:24]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:24]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:25]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:25]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:33]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:33]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:34]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:34]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:34] 并发摘要 28 条（4 路）用时 69s
+[08:19:34] HN 10 条，摘要成功 0
+[08:19:34] GH 10 条，摘要成功 0
+[08:19:34] 论文 8 篇，摘要成功 0
+[08:19:44]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:19:56]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:20:12]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:20:20]   自愈失败 [hn] Prelude 9B open European model
+[08:20:30]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:20:42]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:20:57]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:21:07]   自愈失败 [hn] Cloudflare will be fully post-quantu
+[08:21:16]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:21:28]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:21:44]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:21:53]   自愈失败 [hn] Rex is now available to everyone
+[08:22:02]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:22:15]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:22:30]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:22:39]   自愈失败 [hn] How Far Behind Are Open-Weight Model
+[08:22:49]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:23:01]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:23:17]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:23:25]   自愈失败 [hn] MiniMax-M4, an open-weight, natively
+[08:23:35]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:23:47]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:24:02]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:24:11]   自愈失败 [hn] Laravel for COBOL
+[08:24:20]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:24:32]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:24:47]   摘要失败 HTTPError: HTTP Error 400: Bad Request
+[08:24:56]   自愈失败 [hn] NixOS 26.11
+[08:25:28] === 开始 2026-12-04 ===
+[08:25:34] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-04.json
+[08:30:45] === 开始 2026-12-04 ===
+[08:31:02] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-04.json
+[08:31:49]   摘要不合规（221 字），重试
+[08:33:04] 并发摘要 28 条（4 路）用时 122s
+[08:33:04] HN 10 条，摘要成功 10
+[08:33:04] GH 10 条，摘要成功 10
+[08:33:04] 论文 8 篇，摘要成功 8
+[08:35:08] 视频 4 条
+[08:36:40] 精选 4 条
+[08:36:59] insight 今天 346 字
+[08:37:33] insight 转向 148 字
+[08:38:21] insight 对你 长度 166 不在 15-120，重试
+[08:38:29] insight 对你 第2次失败 HTTPError
+[08:38:36] insight 对你 第3次失败 HTTPError
+[08:38:36] insight 对你 0 字
+[08:38:36] 内容写入 content/2026-12-04.json，共 36 条
+[08:38:36] build rc=0 items: 36 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']

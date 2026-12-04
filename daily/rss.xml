@@ -5,246 +5,253 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:12:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:38:36 GMT</lastBuildDate>
     <item>
-      <title>NSA advises immediate transition to post-quantum cryptography</title>
-      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
-      <guid>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</guid>
-      <category>hacker_news</category>
-      <pubDate>Wed, 02 Dec 2026 15:52:27 GMT</pubDate>
-      <description></description>
+      <title>2026-12-04 Daily Brief</title>
+      <link>https://news.zhangyvjing.com/reports/2026-12-04.html</link>
+      <guid>https://news.zhangyvjing.com/reports/2026-12-04.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:38:36 GMT</pubDate>
+      <description>今天：Cloudflare 在博客中宣布 Project Quantum Leap，目标是在 2027 年全面切换到后量子加密，覆盖 TLS 密钥交换、证书签名与内部服务等环节。 Tailscale v1.106 发布，引入后量子密钥交换，涉及协议实现、性能开销、现有网络环境兼容性和迁移安全权衡。 elementalsouls/Claude-BugHunter 以 Python 提供 Claude Code 技能包，包含 85 个技能、16 个斜杠命令、681 个已公开报告模式和 24 类核心漏洞。 jingyaogong/minimind 开源一个 Python 项目，从零训练 64M 参数大语言模型，并宣称两小时完成训练。 cathrynlavery/diagram-design 面向 转向：Grounded Policy Learning 点出了当前计算机使用智能体的模仿学习做法：演示里几乎每个动作都生效，智能体因此仅凭指令和历史动作猜下一步、不真正依据屏幕，要替换的正是这类动作选择。方向是从凭指令与历史动作外推，转到每一步由当前截图状态 grounding 动作，后一类策略变多。</description>
     </item>
     <item>
-      <title>CellGemma – Model built to help accelerate discovery of new cancer therapies</title>
-      <link>https://deepmind.google/models/gemma/cellgemma/</link>
-      <guid>https://deepmind.google/models/gemma/cellgemma/</guid>
+      <title>Prelude 9B open European model</title>
+      <link>https://openeurollm.eu/blog/prelude-announcement</link>
+      <guid>https://openeurollm.eu/blog/prelude-announcement</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 02 Dec 2026 08:41:23 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 17:32:51 GMT</pubDate>
+      <description>Hacker News 上关于 Prelude 9B 的讨论聚焦这款开放欧洲模型的技术细节与意义。参与者关注其 9B 参数规模、训练数据与语料来源、许可和可复现性，也比较其基准表现、多语言能力和实际部署成本。评论还延伸到欧洲开源大模型生态、算力与监管环境，以及它能否在透明度和实用性上形成竞争力。该帖获得 779 分和 188 条评论，反映出社区对开放模型路线和区域 AI 自主性的持续兴趣。</description>
     </item>
     <item>
-      <title>What to Make of the NSA Advisory</title>
-      <link>https://words.filippo.io/nsa-advisory/</link>
-      <guid>https://words.filippo.io/nsa-advisory/</guid>
+      <title>Cloudflare will be fully post-quantum in 2027</title>
+      <link>https://blog.cloudflare.com/project-quantum-leap/</link>
+      <guid>https://blog.cloudflare.com/project-quantum-leap/</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 02 Dec 2026 19:24:41 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 12:26:38 GMT</pubDate>
+      <description>Cloudflare在博客中宣布Project Quantum Leap，目标是在2027年全面切换到后量子加密，覆盖TLS密钥交换、证书签名与内部服务等环节。Hacker News上的讨论获得733分和403条评论，参与者重点争论量子威胁的时间线、迁移成本与性能开销、旧客户端兼容性、证书和供应链更新难度，以及企业是否应提前部署混合方案。多数评论认为大型平台先行有助于推动标准与生态成熟，但也提醒全面后量子化仍需多年协调和验证。</description>
     </item>
     <item>
-      <title>Anthropic and OpenAI should release their secret internal models</title>
-      <link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
-      <guid>https://www.dwarkesh.com/p/no-internal-external-gap</guid>
+      <title>Rex is now available to everyone</title>
+      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
+      <guid>https://www.superlogical.com/updates/rex-available-to-everyone</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 02 Dec 2026 20:28:54 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 17:20:53 GMT</pubDate>
+      <description>Hacker News上关于Superlogical宣布Rex向所有人开放的讨论获得592分和221条评论。参与者关注Rex从受限发布转向普遍可用后的实际表现，讨论其能否帮助团队完成需求分析、代码生成、测试和审查，也涉及定价模式、与现有开发工具和AI编程助手的差异、集成成本以及数据安全与隐私风险。部分评论分享试用体验并提出对可靠性和长期维护的疑问，整体反映出对AI辅助软件开发工具前景的兴趣与审慎。</description>
     </item>
     <item>
-      <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
-      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
-      <guid>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</guid>
+      <title>How Far Behind Are Open-Weight Models?</title>
+      <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
+      <guid>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 02 Dec 2026 21:26:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:22:57 GMT</pubDate>
+      <description>这篇 Hacker News 讨论围绕 Sebastian Raschka 关于开放权重模型落后程度的文章展开，关注开放权重模型与闭源前沿模型之间的能力差距。讨论涉及基准测试能否反映真实水平、成本与推理效率、微调与部署自由度，以及安全与监管取舍。评论区观点分歧明显，有人强调开放权重模型正在快速追赶，也有人认为顶尖闭源模型在复杂任务上仍领先。该帖获得 477 分和 407 条评论，反映出社区对开放模型生态和评测方法的高度关注。</description>
     </item>
     <item>
-      <title>The end of freelance web development</title>
-      <link>https://marcarea.com/weblog/2026/11/04/ai-and-me</link>
-      <guid>https://marcarea.com/weblog/2026/11/04/ai-and-me</guid>
+      <title>MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</title>
+      <link>https://github.com/MiniMax-AI/MiniMax-M4</link>
+      <guid>https://github.com/MiniMax-AI/MiniMax-M4</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 02 Dec 2026 18:00:41 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 15:52:34 GMT</pubDate>
+      <description>Hacker News 上关于 MiniMax-M4 的讨论获得 388 分和 140 条评论，关注度较高。该模型定位为开放权重、原生多模态的混合专家模型，社区讨论主要围绕其多模态能力、MoE 架构带来的性能与成本权衡、开放权重对研究和部署的意义，以及它与现有开源和闭源模型的对比。评论中也涉及实际推理效率、训练资源需求和生态可用性等工程问题，整体反映出开发者对可本地部署和可复现多模态大模型的持续兴趣。</description>
     </item>
     <item>
-      <title>Nvidia Partners with SpaceX to Launch Datacenters into Space</title>
-      <link>https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880</link>
-      <guid>https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880</guid>
+      <title>Laravel for COBOL</title>
+      <link>https://github.com/pihedy/laravel-cobol</link>
+      <guid>https://github.com/pihedy/laravel-cobol</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 02 Dec 2026 15:41:51 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:37:44 GMT</pubDate>
+      <description>Hacker News 上关于 Laravel for COBOL 的讨论获得 359 分和 117 条评论。该项目尝试把 Laravel 风格的开发体验引入 COBOL，让现代 Web 框架习惯与老旧企业语言结合。评论者主要争论其实际价值与可行性，有人认为它有助于遗留系统维护和渐进式现代化，也有人质疑抽象层、工具链成熟度以及 COBOL 生态兼容性，整体更像一次有趣但值得认真看待的技术实验。</description>
     </item>
     <item>
-      <title>GameMaker adopts Godot's AI policy, hoping to establish consistency</title>
-      <link>https://gamemaker.io/en/blog/gamemaker-ai-contributions</link>
-      <guid>https://gamemaker.io/en/blog/gamemaker-ai-contributions</guid>
+      <title>NixOS 26.11</title>
+      <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
+      <guid>https://nixos.org/blog/announcements/2026/nixos-2611/</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 02 Dec 2026 14:48:05 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 19:24:34 GMT</pubDate>
+      <description>Hacker News 上围绕 NixOS 26.11 发布公告展开讨论，帖子获得 335 分和 144 条评论。社区关注新版本在系统组件、包管理与配置方式上的变化，交流升级兼容性、迁移成本、日常使用体验，以及 NixOS 可复现构建和声明式配置的优势与局限。也有人讨论版本发布节奏、文档和生态支持，为考虑升级或尝试 NixOS 的开发者提供参考。</description>
     </item>
     <item>
-      <title>OpenSSH Post-Quantum Cryptography</title>
-      <link>https://www.openssh.org/pq.html</link>
-      <guid>https://www.openssh.org/pq.html</guid>
+      <title>Post-quantum key exchange in Tailscale v1.106</title>
+      <link>https://tailscale.com/blog/pqc-key-exchange</link>
+      <guid>https://tailscale.com/blog/pqc-key-exchange</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 02 Dec 2026 19:42:32 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 18:29:02 GMT</pubDate>
+      <description>Hacker News 上热议 Tailscale v1.106 引入后量子密钥交换。该帖获得 263 分和 45 条评论，讨论集中在协议实现、性能开销、与现有网络环境的兼容性以及部署和迁移中的安全权衡。社区既关注量子威胁下的长期防护价值，也关心实际落地成本和工程细节。</description>
     </item>
     <item>
-      <title>Amber Eye: a Slay the Spire engine approaching top-level play</title>
-      <link>https://8e9f.github.io/amber_eye/</link>
-      <guid>https://8e9f.github.io/amber_eye/</guid>
+      <title>Redmond WA Police secretly implemented AI mass surveillance</title>
+      <link>https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/</link>
+      <guid>https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 02 Dec 2026 18:38:35 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 20:58:47 GMT</pubDate>
+      <description>Hacker News 上一条关于华盛顿州雷德蒙德警方被指秘密实施 AI 大规模监控的报道引发讨论。帖子获得 211 分和 186 条评论，参与者围绕警方使用 AI 的透明度、公众知情权、隐私风险、算法误判与问责机制展开争论，并讨论地方政府采购监控技术时是否应公开披露和接受监督。</description>
+    </item>
+    <item>
+      <title>Transferring Human Thoughts into Qwen</title>
+      <link>https://ruxytrace.com/research/thought-transfer/</link>
+      <guid>https://ruxytrace.com/research/thought-transfer/</guid>
+      <category>hacker_news</category>
+      <pubDate>Thu, 03 Dec 2026 13:20:42 GMT</pubDate>
+      <description>这篇来自 Hacker News 的技术讨论以《Transferring Human Thoughts into Qwen》为题，介绍了一个将人类思维转移到 Qwen 模型的研究设想。帖子获得 203 分和 105 条评论，讨论集中在方法可行性、数据与隐私、模型对齐以及意识与主体性等争议点。评论者既关注技术实现路径，也质疑实验设计和伦理边界，整体呈现对思想转移类研究的高度兴趣与审慎态度。</description>
     </item>
     <item>
       <title>elementalsouls/Claude-BugHunter</title>
       <link>https://github.com/elementalsouls/Claude-BugHunter</link>
       <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>elementalsouls/Claude-BugHunter 是一个用 Python 编写的开源项目，面向漏洞挖掘与外部红队工作，提供 Claude Code 技能包。它包含 85 个技能、16 个斜杠命令，并整理了 681 个已公开报告模式，覆盖 24 类核心漏洞，还提供企业身份与基础设施攻击矩阵。项目今日新增 1,422 星，适合安全研究人员和红队人员参考使用。</description>
     </item>
     <item>
       <title>obra/superpowers</title>
       <link>https://github.com/obra/superpowers</link>
       <guid>https://github.com/obra/superpowers</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>obra/superpowers 是一个采用 Shell 编写的开源项目，提供面向智能体的技能框架与软件开发方法论，旨在让代理式工作流程真正落地并稳定运行。项目将可复用技能、开发规范和实践流程组织起来，帮助开发者更高效地构建、协作与交付软件。今日新增 904 星，说明其近期受到较多关注。</description>
     </item>
     <item>
       <title>HKUDS/CLI-Anything</title>
       <link>https://github.com/HKUDS/CLI-Anything</link>
       <guid>https://github.com/HKUDS/CLI-Anything</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>HKUDS推出的开源项目CLI Anything以Python实现，目标是让所有软件都能成为智能体原生应用，即Making ALL Software Agent-Native。项目今日新增585星，并提供CLI Hub入口https://clianything.cc/，便于开发者统一接入和调用各类软件能力，推动命令行工具与AI智能体生态融合，降低智能体操作软件的门槛。</description>
     </item>
     <item>
       <title>jingyaogong/minimind</title>
       <link>https://github.com/jingyaogong/minimind</link>
       <guid>https://github.com/jingyaogong/minimind</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>MiniMind 是 GitHub 上由 jingyaogong 开源的 Python 项目，主打从零开始训练 64M 参数大语言模型，并宣称两小时即可完成训练。项目旨在降低大模型训练与复现门槛，方便开发者学习完整流程并进行实践，今日新增 513 星，受到较多关注。</description>
     </item>
     <item>
       <title>cursor/plugins</title>
       <link>https://github.com/cursor/plugins</link>
       <guid>https://github.com/cursor/plugins</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>cursor/plugins 是 Cursor 官方在 GitHub 开源的项目，主要提供插件规范以及官方插件实现，项目使用 TypeScript 开发。它帮助开发者了解并遵循统一的插件接口与开发方式，便于构建、集成和扩展 Cursor 相关功能。该项目今日新增约 290 星，受到较多关注，适合希望参与 Cursor 插件生态或查阅官方示例的开发者参考。</description>
     </item>
     <item>
       <title>firecrawl/firecrawl</title>
       <link>https://github.com/firecrawl/firecrawl</link>
       <guid>https://github.com/firecrawl/firecrawl</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>firecrawl/firecrawl 是一个用 TypeScript 编写的 GitHub 开源项目，今日新增 966 星。它定位为面向智能体的知识基础设施，旨在让智能体更聪明，能够将智能体连接到网络，并接入名为 Alexandria 的综合知识库。项目希望通过统一获取和整合网页及其他来源的信息，为智能体提供更丰富的知识支持，从而提升其理解与执行任务的能力。</description>
     </item>
     <item>
       <title>nginx/nginx</title>
       <link>https://github.com/nginx/nginx</link>
       <guid>https://github.com/nginx/nginx</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>nginx/nginx 是 NGINX 官方开源的源代码仓库，使用 C 语言编写，汇集了这款高性能 Web 服务器、反向代理、负载均衡器和缓存组件的核心实现。项目适合研究其架构、参与开发或自行编译部署，并提供构建说明、问题跟踪和社区协作入口。该仓库今日新增 119 星，持续受到开发者关注。</description>
     </item>
     <item>
       <title>openvinotoolkit/openvino</title>
       <link>https://github.com/openvinotoolkit/openvino</link>
       <guid>https://github.com/openvinotoolkit/openvino</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>OpenVINO 是 GitHub 上由 openvinotoolkit 维护的开源项目，主要使用 C++ 开发，提供面向 AI 推理优化与部署的工具包。它帮助开发者将训练好的模型高效部署到多种硬件平台，提升推理性能并降低延迟，适用于计算机视觉、生成式 AI 等场景。项目今日新增 126 星，显示出社区关注度持续上升。</description>
     </item>
     <item>
       <title>cathrynlavery/diagram-design</title>
       <link>https://github.com/cathrynlavery/diagram-design</link>
       <guid>https://github.com/cathrynlavery/diagram-design</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>这个 GitHub 开源项目面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 等编程工具，提供编辑风格的图表设计资源，内置 54 种图表类型。项目以 HTML 为主要语言，图表采用自包含的 HTML 与 SVG 实现，不使用阴影效果，并避免低质量 Mermaid 图表带来的粗糙观感。今日新增 759 颗星，适合需要快速生成统一、清晰且可直接使用图表的开发者。</description>
     </item>
     <item>
       <title>mvanhorn/last30days-skill</title>
       <link>https://github.com/mvanhorn/last30days-skill</link>
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>mvanhorn/last30days-skill 是一个用 Python 开发的开源 AI 智能体技能，定位为面向社交内容的智能搜索工具。它能围绕任意主题检索 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上来源，帮助智能体快速汇总近期讨论与趋势。项目今日新增 689 星，适合需要跨平台调研和社交舆情分析的用户。</description>
     </item>
     <item>
-      <title>Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents</title>
-      <link>http://arxiv.org/abs/2612.02456v1</link>
-      <guid>http://arxiv.org/abs/2612.02456v1</guid>
+      <title>EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying</title>
+      <link>http://arxiv.org/abs/2612.04361v1</link>
+      <guid>http://arxiv.org/abs/2612.04361v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>提出EgoCo双人形机器人协同搬运长物体，可在陌生窄道导航、协调并稳定支撑。它不依赖外部跟踪/预设引导，用机载LiDAR、本体感知和机间通信围绕共享物体协调。规划器经特权模仿与强化学习从第一视角选路点，无需地图；协调用运动学共识强化学习生成兼容指令并修正滑移/跟踪误差；底层控制器保持平衡/负载稳定。</description>
     </item>
     <item>
-      <title>Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning</title>
-      <link>http://arxiv.org/abs/2612.02448v1</link>
-      <guid>http://arxiv.org/abs/2612.02448v1</guid>
+      <title>Grounded Policy Learning for Computer Use Agents</title>
+      <link>http://arxiv.org/abs/2612.04357v1</link>
+      <guid>http://arxiv.org/abs/2612.04357v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>多模态大模型催生计算机使用智能体，这类智能体能感知截图并长时间操作真实桌面应用。然而，它们常采取对任务合理却未真正基于当前屏幕的动作。作者将这一行为归因于对人类演示的模仿学习，其中几乎每个动作都会生效，智能体可能仅凭指令和历史动作预测下一步而忽略屏幕。为此，论文提出 Grounded Policy Learning，一种简单有效的强化学习框架，奖励与当前屏幕匹配的动作而非仅对任务合理的动作，并通过构造需要依赖屏幕信息的训练机制，防止智能体不读屏就获得奖励。</description>
     </item>
     <item>
-      <title>WASD: Writing Agents Steer Dreams</title>
-      <link>http://arxiv.org/abs/2612.02446v1</link>
-      <guid>http://arxiv.org/abs/2612.02446v1</guid>
+      <title>FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks</title>
+      <link>http://arxiv.org/abs/2612.04353v1</link>
+      <guid>http://arxiv.org/abs/2612.04353v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本文针对大型前馈神经网络中现有Lipschitz常数估计方法要么耗时过长要么过于松弛的问题，提出FLIP方法，以实现快速且准确的全局Lipschitz估计。该方法将经典半定规划框架改写为显式递归形式，并给出界反向传播这一关键理论结果，即半定规划目标的上界和下界可沿递归计算图反向传播且仅依赖部分变量。基于此，作者将原半定规划分解为一系列小规模子问题，每个子问题在部分变量上最小化上下界的组合，从而降低计算复杂度并提升估计精度。</description>
     </item>
     <item>
-      <title>SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents</title>
-      <link>http://arxiv.org/abs/2612.02447v1</link>
-      <guid>http://arxiv.org/abs/2612.02447v1</guid>
+      <title>Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts</title>
+      <link>http://arxiv.org/abs/2612.04348v1</link>
+      <guid>http://arxiv.org/abs/2612.04348v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本文提出双条件架构DCA，这是一种混合模块化神经网络方法，用于在已有预测基础上改进多时段需求预测。该架构通过双重条件、体量调整和相对外部预测信号的偏差控制来修正预测值。研究在九个异构数据集、三种时间划分和十二期预测跨度上评估三种神经网络配置，初始预测信号由OWA选择获得，并采用全局相对准确率等指标衡量累计预测需求体量与观测体量的一致性。实验旨在提升多时段需求预测的时间精度与累计体量估计表现。</description>
     </item>
     <item>
-      <title>Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
-      <link>http://arxiv.org/abs/2612.02442v1</link>
-      <guid>http://arxiv.org/abs/2612.02442v1</guid>
+      <title>SpatialDarwin: Harness Evolution for Spatial Reasoning</title>
+      <link>http://arxiv.org/abs/2612.04338v1</link>
+      <guid>http://arxiv.org/abs/2612.04338v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本文提出 SpatialDarwin，研究自主进化空间推理框架能否弥补视觉语言模型在空间推理上的程序性缺口。在冻结策略下，由视觉语言模型编码智能体分别在仅提示、提示加工具、提示加工具加代码三种条件下进化框架。结果显示各条件均提升留出集表现，不同独立运行收敛到多视图流程，进化工具也呼应 SIFT 匹配和光流等经典视觉方法。从最小种子框架出发，进化框架展现出可迁移的空间推理策略。</description>
     </item>
     <item>
-      <title>Evaluating Open-Ended Decision-Making with LLM-as-Environment</title>
-      <link>http://arxiv.org/abs/2612.02437v1</link>
-      <guid>http://arxiv.org/abs/2612.02437v1</guid>
+      <title>Inferring cognitive profiles with cognition-conditioned deep inverse planning</title>
+      <link>http://arxiv.org/abs/2612.04336v1</link>
+      <guid>http://arxiv.org/abs/2612.04336v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>有界理性认为人类在认知资源有限时仍会尽力思考和行动，例如通过将复杂问题分解为更简单的子任务并串联求解。然而，任务的有界理性解取决于个体认知档案，即决定何种结果具有奖励性或何种加工更费力的个体因素，这使得在自然任务中分析行为十分困难，因为需要在大量候选档案下计算最优解。为此，作者提出认知条件深度逆向规划方法，训练一个以认知参数为输入的分层策略，从而给出可计算的动作似然。通过反转该前向模型，可恢复人们的子任务策略并推断其认知档案。</description>
     </item>
     <item>
-      <title>When Budget Forcing Fails: Forced "Wait" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise</title>
-      <link>http://arxiv.org/abs/2612.02436v1</link>
-      <guid>http://arxiv.org/abs/2612.02436v1</guid>
+      <title>AfterMath: Predicting 3D World Motion from Human and Robot Actions</title>
+      <link>http://arxiv.org/abs/2612.04328v1</link>
+      <guid>http://arxiv.org/abs/2612.04328v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本文提出AfterMath方法，用于根据人类或机器人动作预测三维世界运动。给定初始图像、对应三维点图以及一系列意图动作，模型预测场景中点的未来轨迹，从而刻画物理世界对动作的响应。AfterMath复用预训练视频扩散骨干，在单次前向传播中完成轨迹预测，无需迭代去噪。在单块RTX PRO 6000 Blackwell上，模型一秒内预测21帧未来运动，峰值GPU显存占用为8.7 GB。方法以人手和机器人臂的三维表面几何表示动作，为不同具身提供统一几何输入，并联合预测点位移、速度和加速度，结合运动感知监督与一致性约束来提升预测质量。</description>
     </item>
     <item>
-      <title>OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights</title>
-      <link>http://arxiv.org/abs/2612.02432v1</link>
-      <guid>http://arxiv.org/abs/2612.02432v1</guid>
+      <title>Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks</title>
+      <link>http://arxiv.org/abs/2612.04327v1</link>
+      <guid>http://arxiv.org/abs/2612.04327v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>该论文研究非线性机器人系统在度量时序逻辑规范下的安全与时间约束控制问题。针对现有控制屏障函数方法难以处理严格时序要求且控制器与证书需从数据中学习的问题，作者提出Actor-Critic神经控制屏障函数框架，联合学习反馈策略与神经控制屏障函数证书，以满足一类包含有界Until算子的规范。该类规范要求在截止时间前实现性能条件，并在此之前持续保持状态约束。该方法为从数据中学习同时满足安全性和时序要求的控制器提供了新途径。</description>
     </item>
     <item>
-      <title>Closing the Agentic Loop — Kent C. Dodds</title>
-      <link>https://www.youtube.com/watch?v=Zo4hSRXD1Ww</link>
-      <guid>https://www.youtube.com/watch?v=Zo4hSRXD1Ww</guid>
+      <title>Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM</title>
+      <link>https://www.youtube.com/watch?v=hUCn9ZnXujQ</link>
+      <guid>https://www.youtube.com/watch?v=hUCn9ZnXujQ</guid>
       <category>youtube</category>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>IBM 的 Tejas Kumar 从空循环搭编码代理框架，讲清工具调用和循环控制。</description>
     </item>
     <item>
-      <title>Your Automation Is Overthinking It — Chibi Vikram &amp; Kevin Bernstein, UiPath</title>
-      <link>https://www.youtube.com/watch?v=L7hEflQAQeg</link>
-      <guid>https://www.youtube.com/watch?v=L7hEflQAQeg</guid>
+      <title>What Will You Build When AI Is 10x Faster? — Natalie Serrino, Gimlet Labs</title>
+      <link>https://www.youtube.com/watch?v=5cLSqc4i3WY</link>
+      <guid>https://www.youtube.com/watch?v=5cLSqc4i3WY</guid>
       <category>youtube</category>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>视频把‘AI快10倍’拆成具体工程瓶颈，并推演哪些架构会先被重写，能帮你提前调整技术路线。</description>
     </item>
     <item>
       <title>He Helped Build Grok. Now He’s Betting Against the Labs.</title>
@@ -252,7 +259,7 @@
       <guid>https://www.youtube.com/watch?v=78uR65ljtUU</guid>
       <category>youtube</category>
       <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <description>这位曾参与构建Grok的讲者解释他为何转而押注反对大型AI实验室，能听到对前沿模型路线的具体反对逻辑。</description>
     </item>
     <item>
       <title>How To Build The Future: Supabase</title>
@@ -260,47 +267,39 @@
       <guid>https://www.youtube.com/watch?v=B73FE9Pypt0</guid>
       <category>youtube</category>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <description>Paul Copplestone 解释 Supabase 为何围绕 Postgres 构建开源 Firebase 替代品，这段技术选型能帮开发者判断后端平台的产品边界。</description>
     </item>
     <item>
-      <title>The making of Anthropic</title>
-      <link>https://www.youtube.com/watch?v=sof3vW4mHTs</link>
-      <guid>https://www.youtube.com/watch?v=sof3vW4mHTs</guid>
-      <category>youtube</category>
-      <pubDate>Wed, 18 Nov 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>NSA advises immediate transition to post-quantum cryptography</title>
-      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
-      <guid>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</guid>
+      <title>Prelude 9B open European model</title>
+      <link>https://openeurollm.eu/blog/prelude-announcement</link>
+      <guid>https://openeurollm.eu/blog/prelude-announcement</guid>
       <category>news</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>讨论拆解该9B模型的参数、语料来源、许可与可复现性，并比较基准、多语言和部署成本及其透明度与实用性竞争力。</description>
     </item>
     <item>
-      <title>CellGemma – Model built to help accelerate discovery of new cancer therapies</title>
-      <link>https://deepmind.google/models/gemma/cellgemma/</link>
-      <guid>https://deepmind.google/models/gemma/cellgemma/</guid>
+      <title>Cloudflare will be fully post-quantum in 2027</title>
+      <link>https://blog.cloudflare.com/project-quantum-leap/</link>
+      <guid>https://blog.cloudflare.com/project-quantum-leap/</guid>
       <category>news</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>该计划2027年将TLS密钥交换和证书签名后量子化，讨论聚焦迁移成本、兼容性与生态成熟需多年协调。</description>
     </item>
     <item>
       <title>elementalsouls/Claude-BugHunter</title>
       <link>https://github.com/elementalsouls/Claude-BugHunter</link>
       <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
       <category>news</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>它整合85个Claude Code技能、16个斜杠命令与681个公开报告模式，覆盖24类漏洞并附企业身份和基础设施攻击矩阵，可供红队对照复用。</description>
     </item>
     <item>
-      <title>obra/superpowers</title>
-      <link>https://github.com/obra/superpowers</link>
-      <guid>https://github.com/obra/superpowers</guid>
+      <title>firecrawl/firecrawl</title>
+      <link>https://github.com/firecrawl/firecrawl</link>
+      <guid>https://github.com/firecrawl/firecrawl</guid>
       <category>news</category>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>该项目用TypeScript将智能体接入网络和Alexandria知识库，统一整合网页等来源信息以提升理解与执行任务能力，今日新增966星。</description>
     </item>
   </channel>
 </rss>

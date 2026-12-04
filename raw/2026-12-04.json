@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "Prelude 9B open European model",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "points": 779,
+   "comments": 188,
+   "published": "2026-12-03T17:32:51+00:00",
+   "hn_id": "50749376"
+  },
+  {
+   "title": "Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "points": 733,
+   "comments": 403,
+   "published": "2026-12-03T12:26:38+00:00",
+   "hn_id": "50744609"
+  },
+  {
+   "title": "Rex is now available to everyone",
+   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "points": 592,
+   "comments": 221,
+   "published": "2026-12-03T17:20:53+00:00",
+   "hn_id": "50749139"
+  },
+  {
+   "title": "How Far Behind Are Open-Weight Models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "points": 477,
+   "comments": 407,
+   "published": "2026-12-03T16:22:57+00:00",
+   "hn_id": "50748168"
+  },
+  {
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "points": 388,
+   "comments": 140,
+   "published": "2026-12-03T15:52:34+00:00",
+   "hn_id": "50747624"
+  },
+  {
+   "title": "Laravel for COBOL",
+   "url": "https://github.com/pihedy/laravel-cobol",
+   "points": 359,
+   "comments": 117,
+   "published": "2026-12-03T16:37:44+00:00",
+   "hn_id": "50748433"
+  },
+  {
+   "title": "NixOS 26.11",
+   "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+   "points": 335,
+   "comments": 144,
+   "published": "2026-12-03T19:24:34+00:00",
+   "hn_id": "50751083"
+  },
+  {
+   "title": "Post-quantum key exchange in Tailscale v1.106",
+   "url": "https://tailscale.com/blog/pqc-key-exchange",
+   "points": 263,
+   "comments": 45,
+   "published": "2026-12-03T18:29:02+00:00",
+   "hn_id": "50750276"
+  },
+  {
+   "title": "Redmond WA Police secretly implemented AI mass surveillance",
+   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+   "points": 211,
+   "comments": 186,
+   "published": "2026-12-03T20:58:47+00:00",
+   "hn_id": "50752383"
+  },
+  {
+   "title": "Transferring Human Thoughts into Qwen",
+   "url": "https://ruxytrace.com/research/thought-transfer/",
+   "points": 203,
+   "comments": 105,
+   "published": "2026-12-03T13:20:42+00:00",
+   "hn_id": "50745210"
+  },
+  {
+   "title": "All software sucks (2007)",
+   "url": "https://harmful.cat-v.org/software/",
+   "points": 179,
+   "comments": 211,
+   "published": "2026-12-03T13:16:56+00:00",
+   "hn_id": "50745164"
+  },
+  {
+   "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+   "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+   "points": 171,
+   "comments": 103,
+   "published": "2026-12-03T21:41:18+00:00",
+   "hn_id": "50752861"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "language": "Python",
+   "stars_today": "1,422",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  {
+   "repo": "obra/superpowers",
+   "desc": "An agentic skills framework &amp; software development methodology that works.",
+   "language": "Shell",
+   "stars_today": "904",
+   "url": "https://github.com/obra/superpowers"
+  },
+  {
+   "repo": "HKUDS/CLI-Anything",
+   "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "language": "Python",
+   "stars_today": "585",
+   "url": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+   "repo": "jingyaogong/minimind",
+   "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "language": "Python",
+   "stars_today": "513",
+   "url": "https://github.com/jingyaogong/minimind"
+  },
+  {
+   "repo": "cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "language": "TypeScript",
+   "stars_today": "290",
+   "url": "https://github.com/cursor/plugins"
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "language": "TypeScript",
+   "stars_today": "966",
+   "url": "https://github.com/firecrawl/firecrawl"
+  },
+  {
+   "repo": "nginx/nginx",
+   "desc": "The official NGINX Open Source repository.",
+   "language": "C",
+   "stars_today": "119",
+   "url": "https://github.com/nginx/nginx"
+  },
+  {
+   "repo": "openvinotoolkit/openvino",
+   "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+   "language": "C++",
+   "stars_today": "126",
+   "url": "https://github.com/openvinotoolkit/openvino"
+  },
+  {
+   "repo": "cathrynlavery/diagram-design",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "language": "HTML",
+   "stars_today": "759",
+   "url": "https://github.com/cathrynlavery/diagram-design"
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+   "language": "Python",
+   "stars_today": "689",
+   "url": "https://github.com/mvanhorn/last30days-skill"
+  }
+ ],
+ "papers": [
+  {
+   "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+   "url": "http://arxiv.org/abs/2612.04361v1",
+   "published": "2026-12-02T18:59:55Z",
+   "abstract": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot communication. A situation-centric planner selects object waypoints from egocentric perception through privileged imitation and reinforcement learning, without requiring a prior map or route. For coordination, Kinematic-Consensus RL combines object-motion proposals and uses rigid-body kinematics to derive compatible robot commands, with learned corrections for slippage and tracking errors. A low-level controller trained for carrying executes these commands while maintaining balance and steady load s"
+  },
+  {
+   "title": "Grounded Policy Learning for Computer Use Agents",
+   "url": "http://arxiv.org/abs/2612.04357v1",
+   "published": "2026-12-02T18:59:45Z",
+   "abstract": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previous actions without reading the current screen. To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task. Specifically, to prevent the agent from earning this reward without reading the screen, GPL first constr"
+  },
+  {
+   "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+   "url": "http://arxiv.org/abs/2612.04353v1",
+   "published": "2026-12-02T18:59:21Z",
+   "abstract": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate Lipschitz estimation for large feedforward neural networks. We first reformulate the well-known semidefinite program (SDP) framework into an explicit recursive form, and introduce a key theoretical result, bound backpropagation: the SDP objective has upper and lower bounds that can be propagated backward along the recursive computation graph and depend only on partial variables. Leveraging this property, we decompose the original SDP into a sequence of small subproblems, each minimizing a combination of upper and lower bounds over partial variables. We prove that each subproblem is"
+  },
+  {
+   "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+   "url": "http://arxiv.org/abs/2612.04348v1",
+   "published": "2026-12-02T18:59:02Z",
+   "abstract": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning, volumetric adjustment, and deviation control relative to an external predictive signal. The evaluation involved nine heterogeneous datasets, three temporal partitions, and a twelve-period forecasting horizon, considering three neural configurations: DNN- LSTM-DCA, TCN-Transformer-DCA, and TSMixer-TimeXer-DCA. The initial predictive signal was obtained using Overall Weighted Average (OWA) selection. Performance was assessed using Global Relative Accuracy (GRA), an indicator of agreement between cumulative forecasted and observed demand volumes, together with WA"
+  },
+  {
+   "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+   "url": "http://arxiv.org/abs/2612.04338v1",
+   "published": "2026-12-02T18:55:16Z",
+   "abstract": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does. In SpatialDarwin, a VLM coding agent evolves the spatial reasoning harness around a frozen policy under three conditions: prompt-alone, prompt-and-tools, and prompt + tools + code. Evolution improves held-out performance in every condition. Across independent runs, the harnesses converge on well-known multi-view procedures and evolved tools echo classical vision, including SIFT matching and optical flow. Starting from a minimal seed harness, our evolved harnesses"
+  },
+  {
+   "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+   "url": "http://arxiv.org/abs/2612.04336v1",
+   "published": "2026-12-02T18:54:53Z",
+   "abstract": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends on a person's cognitive profile, the individual factors that determine what they find rewarding or cognitively effortful. This makes it hard to use bounded rationality to analyze human behavior in naturalistic tasks, as it requires computing optimal solutions under many different candidate profiles. Our method, cognition-conditioned deep inverse planning (CCDIP), addresses this by training a single hierarchical policy that takes cognitive parameters as input and yields tractable action likelihoods. By inverting this forward model, we can then recover people's subtasking strategies and cognitiv"
+  },
+  {
+   "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+   "url": "http://arxiv.org/abs/2612.04328v1",
+   "published": "2026-12-02T18:50:23Z",
+   "abstract": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we predict how points in the scene will move. We present AfterMath, which repurposes a pretrained video diffusion backbone to forecast these trajectories in a single forward pass, without iterative denoising. On a single RTX PRO 6000 Blackwell, AfterMath forecasts 21 future frames in one second, with peak GPU memory usage of 8.7 GB. We represent actions through the 3D surface geometry of human hands and robot arms, providing a common geometric input across embodiments. To predict the motion of objects over time, we jointly predict point displacement, velocity, and acceleration, with motion-aware supervision and consist"
+  },
+  {
+   "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+   "url": "http://arxiv.org/abs/2612.04327v1",
+   "published": "2026-12-02T18:49:55Z",
+   "abstract": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the stringent timing requirements in metric temporal logic. The problem is especially difficult when both the controller and the certificate for satisfying the formula must be learned from data. In this paper, we propose an Actor-Critic Neural Control Barrier Function (AC-CBF) framework for jointly learning feedback policies and neural CBF certificates that satisfy a subclass of metric temporal logic tasks. We focus on specifications involving the bounded Until operator, where state constraints must be maintained until performance conditions are achieved before a prescribed deadlines, for example, the system must stay"
+  },
+  {
+   "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+   "url": "http://arxiv.org/abs/2612.04324v1",
+   "published": "2026-12-02T18:48:04Z",
+   "abstract": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or the reverse. We formalise this as semantic coverage imbalance and make it measurable. Our Coverage-Balance Estimator projects both modalities onto one shared dictionary of dynamic semantic atoms and combines a mass gap with a content gap. We instantiate the balance estimator using a lever-inspired formulation in which own-side salience supplies the arm and cross-modal support supplies the force, yielding a statistic that is provably symmetric, approximately scale-invariant, exactly invariant to token duplication, and equal to one only when the two coverage profiles coincide, a property that scalar capacity gaps lack. We then close the loop: a bounded guarded controller supp"
+  },
+  {
+   "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+   "url": "http://arxiv.org/abs/2612.04323v1",
+   "published": "2026-12-02T18:48:01Z",
+   "abstract": "Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principled interventions that address the root cause. We introduce Trait Selection Decomposition (TSD), a formal framework that describes these training pressures quantitatively. Quantitative measurements offer common ground for comparing and testing the qualitative arguments that currently dominate the discussion on how trait rates change. We empirically verify TSD across RL pipelines and models up to $\\sim$50B parameters, finding it successfully describes measured changes in trait rates. Based on TSD, we predict that increasing RL diversity at fixed compute strengthens the training pressure toward strategies that transfer well across environments, such as reward-seeking, even th"
+  },
+  {
+   "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+   "url": "http://arxiv.org/abs/2612.04322v1",
+   "published": "2026-12-02T18:47:52Z",
+   "abstract": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose reference answers can be verified by executing their calculations, together with constructed wrong answers. Five LLM judges score answer support and question determinacy. We find that what a judge sees can change the construct it measures. When the stated answer is visible, a question intended to measure whether the context determines a unique answer also discriminates correct from wrong answers; for the larger tested judges, its normalized wrong-answer discrimination reaches 94-99% of the support question's. Rewording the instruction reduces this effect little, whereas hiding the answer eliminates pairwise discrimination by construction while preserving substantial variat"
+  },
+  {
+   "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+   "url": "http://arxiv.org/abs/2612.04321v1",
+   "published": "2026-12-02T18:47:33Z",
+   "abstract": "Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear attention mixes every token into fixed-size recurrent states without per-token entries. We identify two limitations of the existing remedies: (i) replay reprocesses everything read after the record, and (ii) cheaper remedies subtract a difference saved when the record is read and miss the record's effect on later tokens. We propose Unwrite, which addresses both limitations by maintaining the record-free state alongside the model as it reads the text. Specifically, Unwrite runs the model on a copy of its state that skips the record and stores the difference between the two states at low rank. This copy reads every later token in the same forward pass as the model and thus capture"
+  }
+ ]
+}

@@ -328,3 +328,8 @@
 [08:12:18] insight 对你 0 字
 [08:12:18] 内容写入 content/2026-12-03.json，共 37 条
 [08:12:18] build rc=0 items: 37 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
+[08:12:20] commit rc=0 [main f6e7594] daily: 2026-12-03 自动更新（29 处降级）
+[08:12:25] push main rc=0    2adce02..f6e7594  main -> main
+[08:12:46] 站点验证：2026-12-03 已上线
+[08:12:46] === 完成，降级项 29 ===
+[08:12:46] 降级明细: HN 摘要缺失×10, GH 摘要缺失×10, 论文摘要缺失×8, Insight 今日未过校验×1
