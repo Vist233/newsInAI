@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "Tell HN: Ten years ago I asked HN for help",
+   "url": "https://news.ycombinator.com/item?id=50805617",
+   "points": 1379,
+   "comments": 234,
+   "published": "2026-12-08T08:17:34+00:00",
+   "hn_id": "50805617"
+  },
+  {
+   "title": "Security Update Regarding HashiCorp CI Systems",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "points": 737,
+   "comments": 323,
+   "published": "2026-12-08T12:57:15+00:00",
+   "hn_id": "50807594"
+  },
+  {
+   "title": "Nano Banana 3",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "points": 727,
+   "comments": 366,
+   "published": "2026-12-08T17:03:55+00:00",
+   "hn_id": "50810966"
+  },
+  {
+   "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "points": 721,
+   "comments": 682,
+   "published": "2026-12-07T23:34:06+00:00",
+   "hn_id": "50802204"
+  },
+  {
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "points": 564,
+   "comments": 428,
+   "published": "2026-12-08T14:48:53+00:00",
+   "hn_id": "50809071"
+  },
+  {
+   "title": "The EU is sneaking Chat Control through the backdoor",
+   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+   "points": 533,
+   "comments": 239,
+   "published": "2026-12-08T16:59:41+00:00",
+   "hn_id": "50810882"
+  },
+  {
+   "title": "Ask HN: I'm burned out",
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "points": 516,
+   "comments": 285,
+   "published": "2026-12-08T14:25:02+00:00",
+   "hn_id": "50808749"
+  },
+  {
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "points": 243,
+   "comments": 93,
+   "published": "2026-12-08T17:00:16+00:00",
+   "hn_id": "50810899"
+  },
+  {
+   "title": "Vega",
+   "url": "https://www.nianticspatial.com/blog/vega",
+   "points": 209,
+   "comments": 42,
+   "published": "2026-12-08T19:19:10+00:00",
+   "hn_id": "50813095"
+  },
+  {
+   "title": "Frank Miller has died",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+   "points": 196,
+   "comments": 81,
+   "published": "2026-12-08T17:15:28+00:00",
+   "hn_id": "50811152"
+  },
+  {
+   "title": "Local LLM development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "points": 190,
+   "comments": 224,
+   "published": "2026-12-08T11:43:29+00:00",
+   "hn_id": "50806994"
+  },
+  {
+   "title": "After the Lead Detonation in Iowa",
+   "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+   "points": 175,
+   "comments": 62,
+   "published": "2026-12-08T20:58:32+00:00",
+   "hn_id": "50814491"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "desc": "Chrome DevTools for coding agents",
+   "language": "TypeScript",
+   "stars_today": "400",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+   "repo": "helm/helm",
+   "desc": "The Kubernetes Package Manager",
+   "language": "Go",
+   "stars_today": "60",
+   "url": "https://github.com/helm/helm"
+  },
+  {
+   "repo": "RinDig/icm-architect",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "language": "Python",
+   "stars_today": "1,704",
+   "url": "https://github.com/RinDig/icm-architect"
+  },
+  {
+   "repo": "ruvnet/ruflo",
+   "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+   "language": "TypeScript",
+   "stars_today": "222",
+   "url": "https://github.com/ruvnet/ruflo"
+  },
+  {
+   "repo": "prettier/prettier",
+   "desc": "Prettier is an opinionated code formatter.",
+   "language": "JavaScript",
+   "stars_today": "17",
+   "url": "https://github.com/prettier/prettier"
+  },
+  {
+   "repo": "fluxcd/flux2",
+   "desc": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+   "language": "Go",
+   "stars_today": "58",
+   "url": "https://github.com/fluxcd/flux2"
+  },
+  {
+   "repo": "rohitg00/ai-engineering-from-scratch",
+   "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "language": "Python",
+   "stars_today": "219",
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+  },
+  {
+   "repo": "thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "language": "TypeScript",
+   "stars_today": "1,182",
+   "url": "https://github.com/thesysdev/openui"
+  },
+  {
+   "repo": "elastic/elasticsearch",
+   "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+   "language": "Java",
+   "stars_today": "71",
+   "url": "https://github.com/elastic/elasticsearch"
+  },
+  {
+   "repo": "nodejs/node",
+   "desc": "Node.js JavaScript runtime ✨🐢🚀✨",
+   "language": "JavaScript",
+   "stars_today": "79",
+   "url": "https://github.com/nodejs/node"
+  }
+ ],
+ "papers": [
+  {
+   "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+   "url": "http://arxiv.org/abs/2612.11716v1",
+   "published": "2026-12-07T18:59:56Z",
+   "abstract": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex error by 20% over DiffPoseTalk at similar diversity, and by 4% over ARTalk while generating 1.8$\\tim"
+  },
+  {
+   "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+   "url": "http://arxiv.org/abs/2612.11717v1",
+   "published": "2026-12-07T18:59:56Z",
+   "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly per-scene optimization limits low-latency applications. To bridge this gap, we introduce PointSplatV2, a query-based feed-forward framework for reconstructing 4D Gaussians. Given multi-view temporal observat"
+  },
+  {
+   "title": "Action Decision Models for Computer Use",
+   "url": "http://arxiv.org/abs/2612.11711v1",
+   "published": "2026-12-07T18:59:22Z",
+   "abstract": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\\%$ with local browsers and $7.2%\\%$ under stealth browsers, including about $10%\\%$ on WebVoyager. Qwen3.5-9B SFT with ADM reaches $60.1%\\%$ success on OSWorld-Verified. A compact 4M-parameter head matches the 4B decoder's web success with about $40%\\%$ fewer system FLOPs. Reusing the preferences for actor learning improves success by $5.7%\\%$ through offline preference training and by up to $8\\%$ over outcom"
+  },
+  {
+   "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+   "url": "http://arxiv.org/abs/2612.11710v1",
+   "published": "2026-12-07T18:59:22Z",
+   "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of s"
+  },
+  {
+   "title": "Data-Aware Inductive Miner (Extended Version)",
+   "url": "http://arxiv.org/abs/2612.11704v1",
+   "published": "2026-12-07T18:58:19Z",
+   "abstract": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data never influences which structure is discovered. We extend the Inductive Miner to discover Data Petri Nets (DPNs) from event logs that record data. We introduce data-aware process trees, which add two kinds of guards to process trees: execution guards, describing how each activity computes the values it writes from the values it reads, and control-flow guards, stating when each branch of a choice or"
+  },
+  {
+   "title": "When Do Library Optimizations Speed Up Applications? A Historical Study with Retrobench",
+   "url": "http://arxiv.org/abs/2612.11692v1",
+   "published": "2026-12-07T18:54:45Z",
+   "abstract": "Microbenchmarks of individual operations often provide the only timings available to a library maintainer before release. A change elsewhere in the library can slow an application without affecting those measurements or drawing attention in the release notes. Even when a project benchmarks an entire application, an upgrade can speed up one caller and slow another. Each additional workload takes time to run on every commit and must be maintained as the library evolves. Retrobench supports continuous and historical benchmarking. It archives tested builds so that maintainers can run new workloads on earlier revisions. We studied 4,567 recorded revisions of 26 middleware libraries under more than 800 workload conditions. A change to Badger's write-ahead log, described in terms of disk usage, reduced the time to apply 16 Bitcoin blocks by 74.8%. Two read-only workloads on the same index chang"
+  },
+  {
+   "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+   "url": "http://arxiv.org/abs/2612.11691v1",
+   "published": "2026-12-07T18:54:29Z",
+   "abstract": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions of its training problem, against a randomized twin whose label is correct. One quantity organizes the results: the probability $p$ with which the student already gives a label. We prove that imitation pulls a label with weight $1-p$, hardest where the student never gives it, while every learner that selects among the student's own samples pulls with a weight that vanishes at $p=0$. Distillation t"
+  },
+  {
+   "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+   "url": "http://arxiv.org/abs/2612.11688v1",
+   "published": "2026-12-07T18:54:03Z",
+   "abstract": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy's execution match by 10.0 points for Claude Sonnet 5.5 and 2.9 for GPT-5.4 (all conditions), and by 40.0 and 14.0 points on incomplete top-5 retrievals. Much of the excess comes from queries that read unshown tables or use original identifier values. We propose GEX (grounded execution match), computed from saved SQL, which keeps a match if the query reads only shown or evidence-named tables, still"
+  },
+  {
+   "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+   "url": "http://arxiv.org/abs/2612.11687v1",
+   "published": "2026-12-07T18:53:35Z",
+   "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted question wherever a deciding fact remains unresolved. A clinical workspace shows coders the navigation path as a reviewable reasoning trace and lets surgeons answer questions with one tap; the graph works with any compatible LLM without fine-tuning. On 1,965 real operative notes from Jefferson Healt"
+  },
+  {
+   "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+   "url": "http://arxiv.org/abs/2612.11681v1",
+   "published": "2026-12-07T18:52:31Z",
+   "abstract": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby limiting the adaptability and stealthiness of the generated triggers. Our empirical analysis shows that these limitations lead to substantial degradation in attack performance under multi-target and defense-aware scenarios. In this paper, we propose BadGNN, a unified backdoor attack framework for both node and graph classification that operates exclusively through learnable node-feature perturbations, leaving topology intact. The core of BadGNN is a novel multi-class conditional (MCC) trigger generator that combines class-conditional auxiliary graph augmentation"
+  },
+  {
+   "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+   "url": "http://arxiv.org/abs/2612.11677v1",
+   "published": "2026-12-07T18:51:25Z",
+   "abstract": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we formulate the AI Efficient Market Hypothesis (AIEMH): at any snapshot in time, simple ensembling methods that respect a given per-query inference budget should yield little improvement over the single-model cost--performance frontier at that budget. We investigate what assuming the AIEMH implies about the underlying models on or near the frontier, and show across three common families of ensembles---voting, routing, and verified selection---that a no-arbitrage condition forces concrete forms of model monoculture. Specifically, a lack of arbitrage opportunities using voting ensembles implies th"
+  },
+  {
+   "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+   "url": "http://arxiv.org/abs/2612.11676v1",
+   "published": "2026-12-07T18:50:59Z",
+   "abstract": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup definitions across horizons without substantially reducing predictive accuracy? We compare horizon-specific trees with a common-partition tree at matched per-tree size. The common tree minimizes a censoring-adjusted Brier loss and assigns each leaf a nonincreasing survival profile. Across ten right-censored datasets, held-out prediction differences are small on most datasets. The difference in minimum training loss between horizon-specific and common-partition trees varies across datasets, while imposing monotonicity adds negligible loss. Simulations further show that the predictive effect of requiring a common partition is not determined solely by whether the underlying parti"
+  }
+ ]
+}

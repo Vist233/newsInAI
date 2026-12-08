@@ -72,3 +72,8 @@
 [13:06:38] insight 对你 115 字
 [13:06:38] 内容写入 content/2026-12-08.json，共 36 条
 [13:06:38] build rc=0 items: 36 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
+[13:06:40] commit rc=0 [main ccb8b36] daily: 2026-12-08 自动更新（1 处降级）
+[13:06:46] push main rc=0    125d1ba..ccb8b36  main -> main
+[13:07:10] 站点验证：2026-12-08 已上线
+[13:07:10] === 完成，降级项 1 ===
+[13:07:10] 降级明细: HN 摘要缺失×1
