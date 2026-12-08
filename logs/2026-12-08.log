@@ -1,0 +1,74 @@
+[07:00:08] === 开始 2026-12-08 ===
+[07:00:17] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-08.json
+[07:07:01]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:13:52]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:20:34]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:27:20]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:45:32] === 开始 2026-12-08 ===
+[07:45:50] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-08.json
+[07:52:37]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:52:37]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:59:19]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[08:06:09]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[08:12:59]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[08:19:45]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[08:26:27]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[12:00:18] === 开始 2026-12-08 ===
+[12:00:40] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-08.json
+[12:07:29]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[12:07:29]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[12:14:20]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[12:21:07]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[12:21:07]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[12:27:53]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[12:34:40]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[12:41:31]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[12:45:26] === 开始 2026-12-08 ===
+[12:45:37] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-08.json
+[12:52:25]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[12:54:48]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:54:55]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:02]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:02]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:09]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:09]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:16]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:16]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:17]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:23]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:24]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:24]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:24] 并发摘要 28 条（4 路）用时 587s
+[12:55:24] HN 10 条，摘要成功 0
+[12:55:24] GH 10 条，摘要成功 0
+[12:55:24] 论文 8 篇，摘要成功 0
+[12:55:31]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:41]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:55:54]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:56:03]   自愈失败 [hn] Thank You HN: Six Years of Mathemati
+[12:56:10]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:56:20]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:56:33]   摘要失败 ConnectionResetError: [Errno 104] Connection reset by peer
+[12:59:00] === 开始 2026-12-08 ===
+[12:59:13] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-08.json
+[12:59:33]   摘要不合规（144 字），重试
+[12:59:36]   摘要不合规（12 字），重试
+[13:00:10] 并发摘要 28 条（4 路）用时 57s
+[13:00:10] HN 10 条，摘要成功 9
+[13:00:10] GH 10 条，摘要成功 10
+[13:00:10] 论文 8 篇，摘要成功 8
+[13:00:15]   摘要不合规（166 字），重试
+[13:00:18]   摘要不合规（12 字），重试
+[13:00:28]   摘要不合规（150 字），重试
+[13:00:30]   摘要不合规（12 字），重试
+[13:00:54]   摘要不合规（172 字），重试
+[13:00:58]   摘要不合规（17 字），重试
+[13:01:07]   自愈失败 [hn] Ask HN: Is AI "Skill" Irrelevant?
+[13:01:07] 自愈后仍有 1 条缺摘要（已尽力，不阻断发布）
+[13:03:42] 视频 4 条
+[13:05:48] 精选 4 条
+[13:06:11] insight 今天 219 字
+[13:06:29] insight 转向 163 字
+[13:06:38] insight 对你 115 字
+[13:06:38] 内容写入 content/2026-12-08.json，共 36 条
+[13:06:38] build rc=0 items: 36 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']

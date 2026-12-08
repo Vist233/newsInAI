@@ -90,3 +90,7 @@
 [08:38:36] insight 对你 0 字
 [08:38:36] 内容写入 content/2026-12-04.json，共 36 条
 [08:38:36] build rc=0 items: 36 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
+[08:38:39] commit rc=0 [main 125d1ba] daily: 2026-12-04 自动更新
+[08:38:44] push main rc=0    f6e7594..125d1ba  main -> main
+[08:39:26] 站点验证：2026-12-04 已上线
+[08:39:26] === 完成，降级项 0 ===

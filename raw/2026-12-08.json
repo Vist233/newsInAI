@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "Thank You HN: Six Years of Mathematics",
+   "url": "https://news.ycombinator.com/item?id=50798828",
+   "points": 786,
+   "comments": 87,
+   "published": "2026-12-07T18:46:09+00:00",
+   "hn_id": "50798828"
+  },
+  {
+   "title": "Critical Vulnerability Chain in TeamViewer Clients",
+   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "points": 536,
+   "comments": 146,
+   "published": "2026-12-07T11:35:17+00:00",
+   "hn_id": "50793983"
+  },
+  {
+   "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+   "points": 526,
+   "comments": 173,
+   "published": "2026-12-07T10:46:20+00:00",
+   "hn_id": "50793627"
+  },
+  {
+   "title": "They are vibecoding in the field",
+   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+   "points": 489,
+   "comments": 278,
+   "published": "2026-12-07T17:00:54+00:00",
+   "hn_id": "50797510"
+  },
+  {
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "points": 488,
+   "comments": 116,
+   "published": "2026-12-07T21:06:26+00:00",
+   "hn_id": "50800677"
+  },
+  {
+   "title": "Ask HN: Is learning a waste of time?",
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "points": 463,
+   "comments": 437,
+   "published": "2026-12-07T17:37:36+00:00",
+   "hn_id": "50797973"
+  },
+  {
+   "title": "Small acts of kindness matter more than you think (2023)",
+   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+   "points": 320,
+   "comments": 192,
+   "published": "2026-12-07T16:44:34+00:00",
+   "hn_id": "50797321"
+  },
+  {
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "points": 298,
+   "comments": 99,
+   "published": "2026-12-07T19:49:54+00:00",
+   "hn_id": "50799662"
+  },
+  {
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "points": 241,
+   "comments": 223,
+   "published": "2026-12-07T15:39:06+00:00",
+   "hn_id": "50796504"
+  },
+  {
+   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+   "url": "https://defyallchallenges.com/",
+   "points": 223,
+   "comments": 53,
+   "published": "2026-12-07T19:11:24+00:00",
+   "hn_id": "50799160"
+  },
+  {
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+   "points": 203,
+   "comments": 59,
+   "published": "2026-12-07T21:20:41+00:00",
+   "hn_id": "50800830"
+  },
+  {
+   "title": "GitHub needs collective moderation primitives",
+   "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+   "points": 194,
+   "comments": 102,
+   "published": "2026-12-07T16:54:26+00:00",
+   "hn_id": "50797440"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "RinDig/icm-architect",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "language": "Python",
+   "stars_today": "1,293",
+   "url": "https://github.com/RinDig/icm-architect"
+  },
+  {
+   "repo": "Niko1221/Strata",
+   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "language": "C++",
+   "stars_today": "2,852",
+   "url": "https://github.com/Niko1221/Strata"
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "desc": "Bitcoin Core integration/staging tree",
+   "language": "C++",
+   "stars_today": "573",
+   "url": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+   "repo": "thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "language": "TypeScript",
+   "stars_today": "1,306",
+   "url": "https://github.com/thesysdev/openui"
+  },
+  {
+   "repo": "Infisical/infisical",
+   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "language": "TypeScript",
+   "stars_today": "582",
+   "url": "https://github.com/Infisical/infisical"
+  },
+  {
+   "repo": "jesdga95/basalt",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "language": "C++",
+   "stars_today": "523",
+   "url": "https://github.com/jesdga95/basalt"
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "language": "Rust",
+   "stars_today": "1,026",
+   "url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "language": "Python",
+   "stars_today": "483",
+   "url": "https://github.com/unslothai/unsloth"
+  },
+  {
+   "repo": "jundot/omlx",
+   "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "language": "Python",
+   "stars_today": "305",
+   "url": "https://github.com/jundot/omlx"
+  },
+  {
+   "repo": "lukasz-madon/awesome-remote-job",
+   "desc": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+   "language": "",
+   "stars_today": "1,780",
+   "url": "https://github.com/lukasz-madon/awesome-remote-job"
+  }
+ ],
+ "papers": [
+  {
+   "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
+   "url": "http://arxiv.org/abs/2612.09235v1",
+   "published": "2026-12-05T23:14:17Z",
+   "abstract": "Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires repeated local information exchange among neighboring agents, which can impose substantial communication overhead and implementation cost. This paper introduces DHiDRL, a distributed hierarchical MADRL framework for safe and communication-efficient region consensus, in which each agent independently implements a two-level decision-making architecture using only local observations. The upper-level policy selects sparse, time-varying communication links subject to a windowed algebraic-connectivity constraint, while the lower-level policy controls agent motion subject to a collision-avoidance constraint. We further prove that satisfaction of each agent's local connectivity condition implies the "
+  },
+  {
+   "title": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
+   "url": "http://arxiv.org/abs/2612.09233v1",
+   "published": "2026-12-05T23:12:39Z",
+   "abstract": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer framework that jointly models sentiment, emotion, misinformation, and stance using a shared ClimateBERT encoder with PCGrad gradient surgery. We first integrate six public benchmark sources into a unified 189,821-record corpus and obtain a mean macro-F1 of 0.783, including 0.961 for stance and 0.841 for misinformation. We then construct a contemporary multi-platform corpus containing 108,579 raw social-media posts from X/Twitter, Mastodon, and Bluesky (30,000/34,683/43,896), organized around five named 2026 extreme events and a general-discourse pool, together with an independent 8,957-document web/news retrieval co"
+  },
+  {
+   "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+   "url": "http://arxiv.org/abs/2612.09231v1",
+   "published": "2026-12-05T22:58:43Z",
+   "abstract": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, that convert them into discrete tokens, which enables multimodal masked modeling for joint training. Out of the box, OmniDiMM can directly perform standard tasks such as novel-view image synthesis and 3D generation from images, where it matches or outperforms existing specialized methods. As an any-to"
+  },
+  {
+   "title": "FieldMedic: On-box LLM Doctor for Linux Machines",
+   "url": "http://arxiv.org/abs/2612.09227v1",
+   "published": "2026-12-05T22:50:46Z",
+   "abstract": "Repairing machines in large fleets remains a challenge as hardware and software fail in various ways. Modern automated repair still relies largely on hand-written rules managed by central systems, requiring a new rule for each type of failure. Language-model agents attempt to address this challenge by diagnosing and repairing Linux machines directly, but often make confident mistakes and hallucinate. Moreover, they may take risky actions when given powerful tools, such as killing a process doing important work within the container. We designed FieldMedic, a machine programming system that runs on the machine it repairs. A fast model investigates with read-only tools and proposes commands to resolve the failure. A safety layer that shares no code with the agent examines each command and uses a deterministic risk assessor to rate it based on the machine's state. Low-risk commands run direc"
+  },
+  {
+   "title": "Imperio Argentina no es un nombre de PER. An analysis of spans in Spanish NER datasets",
+   "url": "http://arxiv.org/abs/2612.09226v1",
+   "published": "2026-12-05T22:48:34Z",
+   "abstract": "Named entity recognition (NER) systems are usually compared by a single F1 score on a fixed test set. That score says little about what the test set asks of a system: how many test spans were already seen in training, whether they carry consistent labels, and whether new spans resemble training spans. We profile the spans of five Spanish NER datasets (CoNLL-2002, CAPITEL, MultiCoNER I, WikiANN and PharmaCoNER) along these dimensions, using a package that we release and that works on any BIO-encoded dataset. In the two newswire datasets (CAPITEL and CoNLL-2002), about two thirds of the test spans occur in training, almost always with their own label; most spans are single, title-cased tokens; and the two datasets have almost the same profile. These results highlight that Spanish lacks a benchmark for NER that explores adversarial cases and that covers harder examples systematically so tha"
+  },
+  {
+   "title": "Toward Automated UI-Attack Vetting of WebXR Apps",
+   "url": "http://arxiv.org/abs/2612.09224v1",
+   "published": "2026-12-05T22:42:52Z",
+   "abstract": "WebXR lets users interact with immersive 3D environments through the browsers of their head-mounted displays. These environments rely on UI properties such as transparency and object overlap to create realistic immersive experiences. Recent work shows that adversaries can exploit these properties to intercept or forge user input, causing harm such as data theft and financial loss without the user's knowledge. Prior work also detects these attacks at runtime, but only after a user has encountered one. We propose XRVet, an automated pipeline that vets WebXR applications for UI attacks before they reach users. XRVet runs the application with an emulated headset, explores it without knowledge of any attack, and reuses runtime detection policies as offline test oracles. It reports a violation only if replaying the actions that caused it reproduces it. We evaluate XRVet on an open-source WebXR"
+  },
+  {
+   "title": "An EHR foundation model for clinical decision-making in intensive care",
+   "url": "http://arxiv.org/abs/2612.09222v1",
+   "published": "2026-12-05T22:37:43Z",
+   "abstract": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to modelling the densely recorded clinical events and rapidly evolving patient conditions in intensive care. Here we present DeepEHR, a longitudinal intensive care foundation model pretrained through self-supervised learning on HarmoICU. This harmonised dataset comprises 420,830 intensive care stays and more than 348 million clinical events from eight publicly available databases. DeepEHR employs a dual-branch architecture that groups clinical events by event type and time window, respectively. The event-type branch captures individual event-type trajectories and relationships across event types, while the time-wind"
+  },
+  {
+   "title": "TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets",
+   "url": "http://arxiv.org/abs/2612.09221v1",
+   "published": "2026-12-05T22:34:58Z",
+   "abstract": "Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video durations. Existing sparse attention methods reduce these costs by selectively computing important attention interactions, but their sparsity parameters do not directly translate into predictable runtime speedups, and their budgeting policies may overlook substantial differences in attention characteristics across model components. We present TASC, a speedup-guided adaptive attention budgeting framework that translates user-specified speedup targets into attention computation budgets using a calibrated runtime model and dynamically adjusts sparsity through online calibration. TASC further exploits variations in attention concentration to distribute computation across groups of similar query "
+  },
+  {
+   "title": "Rarity is Specificity: A Zipf Scaling Law of Context for Rare Words in Large Language Models",
+   "url": "http://arxiv.org/abs/2612.09209v1",
+   "published": "2026-12-05T22:04:01Z",
+   "abstract": "Rare words carry more context than frequent ones, but how much more, and how language models use it, has not been measured cleanly. Using bias-free collision estimators calibrated to read zero on shuffled text, we find a model-free Zipf law of context: a word's topical specificity grows as a power of its frequency rank, roughly r^0.25, across four English corpora and German Wikipedia (exponent 0.22 vs. 0.23), while next-word predictability stays flat. Language models encode this law. In Phi-3.5 and Qwen3-4B, a rare word on its own strongly predicts its surrounding passage, yet is cheap to replace in running text, where context already supplies the topic; rare words also influence hidden states over longer distances, and occupy more isolated regions of embedding space beyond what frequency explains, across four model families. Following the curve past rare words does not lead to abstract "
+  },
+  {
+   "title": "MERLIN: A Benchmark for Adversarial Decision-Making under Imperfect Information",
+   "url": "http://arxiv.org/abs/2612.09207v1",
+   "published": "2026-12-05T22:02:04Z",
+   "abstract": "In this initial report, we introduce MERLIN, a reinforcement learning benchmark based on an adversarial, asymmetric, imperfect-information Anti-Submarine Warfare (ASW) wargame created by the British military. We describe the game and our implementation. Moreover, we train two baseline reinforcement learning agents using a PPO method and an Ataraxos-inspired method. We present and discuss the baseline results. The MERLIN environment and training code are available at https://github.com/FelixRydell/MERLIN"
+  },
+  {
+   "title": "Cache Prefetching for ML-Relevant DSP Kernels: A Trace-Driven Characterization",
+   "url": "http://arxiv.org/abs/2612.09203v1",
+   "published": "2026-12-05T21:56:54Z",
+   "abstract": "Similar prefetching performance need not require similar prefetch activity in CPU-executed computational kernels relevant to machine learning (ML). In a fixed, trace-driven matrix-multiplication pilot, L1D IPCP and Berti achieve 0.99799 and 0.99678 instructions per cycle (IPC), respectively -- a difference of approximately 0.12% -- while Berti generates 60.11% fewer L1D prefetch requests. Their useful-to-filled prefetch ratios are 75.39% and 99.78%, respectively; both improve IPC by approximately 47% over no prefetching. On convolution, Berti achieves a 10.89% IPC gain versus IPCP's 10.80%, with 98.88% fewer L1D prefetch requests. We contextualize this observation with 13 frozen digital-signal-processing (DSP) instruction traces containing exactly 1,274,683,876 dynamic records and 52 position-stratified characterization windows. Full-trace adjacent source-address same-line fractions rang"
+  },
+  {
+   "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
+   "url": "http://arxiv.org/abs/2612.09200v1",
+   "published": "2026-12-05T21:51:16Z",
+   "abstract": "Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal utility: whether it moves the answer (influence) and whether the moved answer should be trusted (reliability). We call this Marginal-Utility Gating (MUG) and test it on two opposite medical QA benchmarks: MedQA, where retrieval does not help a strong model, and PubMedQA, where gold context adds 17-21 points. Gates based on the model's verbalized confidence or self-consistency fall short of the best fixed policy on at least one benchmark. Admitting context only when it changes the answer, then filtering it and re-answering, is equivalent to the best fixed policy on both (within +/-0.05), while keeping 1.5-8.4% of the final-answer context for a Claude-family answerer (total input"
+  }
+ ]
+}

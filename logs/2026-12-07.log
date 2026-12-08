@@ -1,0 +1,12 @@
+[07:00:59] === 开始 2026-12-07 ===
+[07:01:10] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-07.json
+[07:08:01]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:14:53]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:21:45]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:28:36]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:45:59] === 开始 2026-12-07 ===
+[07:46:06] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-07.json
+[07:52:57]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[07:59:48]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[08:06:40]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
+[08:13:32]   摘要失败 URLError: <urlopen error [Errno 110] Connection timed out>
