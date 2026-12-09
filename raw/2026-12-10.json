@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "points": 558,
+   "comments": 170,
+   "published": "2026-12-09T18:16:47+00:00",
+   "hn_id": "50826306"
+  },
+  {
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "url": "https://weightspacelabs.ai/theta/",
+   "points": 447,
+   "comments": 155,
+   "published": "2026-12-09T14:59:58+00:00",
+   "hn_id": "50823377"
+  },
+  {
+   "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "points": 389,
+   "comments": 183,
+   "published": "2026-12-09T18:43:50+00:00",
+   "hn_id": "50826766"
+  },
+  {
+   "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+   "points": 337,
+   "comments": 111,
+   "published": "2026-12-09T17:01:47+00:00",
+   "hn_id": "50825254"
+  },
+  {
+   "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+   "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+   "points": 257,
+   "comments": 78,
+   "published": "2026-12-09T19:55:07+00:00",
+   "hn_id": "50827884"
+  },
+  {
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "points": 236,
+   "comments": 87,
+   "published": "2026-12-09T18:24:12+00:00",
+   "hn_id": "50826435"
+  },
+  {
+   "title": "Ask HN: What are the best resources/examples for writing well?",
+   "url": "https://news.ycombinator.com/item?id=50820868",
+   "points": 219,
+   "comments": 163,
+   "published": "2026-12-09T10:29:58+00:00",
+   "hn_id": "50820868"
+  },
+  {
+   "title": "France bill would jail Monero and crypto-mixer users for five years",
+   "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+   "points": 210,
+   "comments": 186,
+   "published": "2026-12-09T18:48:27+00:00",
+   "hn_id": "50826852"
+  },
+  {
+   "title": "SwiftCrossUI",
+   "url": "https://swiftcrossui.dev",
+   "points": 148,
+   "comments": 43,
+   "published": "2026-12-09T13:57:57+00:00",
+   "hn_id": "50822639"
+  },
+  {
+   "title": "Proofs for Free",
+   "url": "https://elm-lang.org/news/proofs-for-free",
+   "points": 136,
+   "comments": 40,
+   "published": "2026-12-09T18:22:51+00:00",
+   "hn_id": "50826406"
+  },
+  {
+   "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+   "url": "https://arxiv.org/abs/2612.13694",
+   "points": 128,
+   "comments": 112,
+   "published": "2026-12-09T12:34:13+00:00",
+   "hn_id": "50821821"
+  },
+  {
+   "title": "After Oakland installed classroom air purifiers, kids missed less school",
+   "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+   "points": 101,
+   "comments": 43,
+   "published": "2026-12-09T21:16:45+00:00",
+   "hn_id": "50828982"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "language": "Rust",
+   "stars_today": "1,585",
+   "url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "language": "Python",
+   "stars_today": "602",
+   "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "language": "Python",
+   "stars_today": "344",
+   "url": "https://github.com/unslothai/unsloth"
+  },
+  {
+   "repo": "hindsightai/hindsight",
+   "desc": "Hindsight: Agent Memory That Learns",
+   "language": "Python",
+   "stars_today": "1,563",
+   "url": "https://github.com/hindsightai/hindsight"
+  },
+  {
+   "repo": "ruvnet/ruflo",
+   "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+   "language": "TypeScript",
+   "stars_today": "470",
+   "url": "https://github.com/ruvnet/ruflo"
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "language": "JavaScript",
+   "stars_today": "175",
+   "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+   "repo": "PurpleDoubleD/locally-uncensored",
+   "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "language": "TypeScript",
+   "stars_today": "463",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+   "language": "Python",
+   "stars_today": "387",
+   "url": "https://github.com/langbot-app/LangBot"
+  },
+  {
+   "repo": "ethanplusai/sellbird",
+   "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+   "language": "Python",
+   "stars_today": "241",
+   "url": "https://github.com/ethanplusai/sellbird"
+  },
+  {
+   "repo": "rancher/rancher",
+   "desc": "Complete container management platform",
+   "language": "Go",
+   "stars_today": "168",
+   "url": "https://github.com/rancher/rancher"
+  }
+ ],
+ "papers": [
+  {
+   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+   "url": "http://arxiv.org/abs/2612.13684v1",
+   "published": "2026-12-08T18:56:50Z",
+   "abstract": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, let"
+  },
+  {
+   "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+   "url": "http://arxiv.org/abs/2612.13678v1",
+   "published": "2026-12-08T18:55:21Z",
+   "abstract": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Hetero"
+  },
+  {
+   "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+   "url": "http://arxiv.org/abs/2612.13675v1",
+   "published": "2026-12-08T18:54:25Z",
+   "abstract": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes fr"
+  },
+  {
+   "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+   "url": "http://arxiv.org/abs/2612.13673v1",
+   "published": "2026-12-08T18:53:15Z",
+   "abstract": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? In negotiation, under a strong reasoning judge, our rubric's scores cut held-out prediction error by 39.3% in the final quartile of the interaction. A generic natur"
+  },
+  {
+   "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+   "url": "http://arxiv.org/abs/2612.13667v1",
+   "published": "2026-12-08T18:46:57Z",
+   "abstract": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against the models' own answers. From each model's final layer, we extract one hidden state after the premise, the hypothesis, and at the last token of the prompt. A linear probe is trained on 4,000 balanced training examples to predict the label. On the test set, hypothesis-end balanced accuracy is 91.2% for Llama-3.1-8B-Instruct and 88.3% for Qwen2.5-7B-Instruct. Both results exceed the performance of the models' behavioral answers. Llama itself predicts No for every test item (50.0% balanced accuracy"
+  },
+  {
+   "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+   "url": "http://arxiv.org/abs/2612.13660v1",
+   "published": "2026-12-08T18:41:26Z",
+   "abstract": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To establish it, we begin with an inherent Kronecker structure that stratifies neural networks into nested stages, along which Cancellation Tension gates effective capacity regardless of width. To connect these stages to mild data assumptions that hold broadly in practice, we introduce two bridges between model and data: the Cross-Hessian and discrete holonomy. Together, they show how SGD pinches Cancellation Tension early in training and cross-entropy loss releases it stage by stage. Remarkably, this "
+  },
+  {
+   "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+   "url": "http://arxiv.org/abs/2612.13658v1",
+   "published": "2026-12-08T18:40:24Z",
+   "abstract": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder automated information extraction. To address this, we developed a schema-based, LLM-driven WM extraction framework featuring a harmonized tract vocabulary derived from atlases, pipelines (e.g., TractSeg), and biomedical ontologies (Uberon, SNOMED CT). Evaluated on a manually annotated dataset of PubMed articles on dementia, our framework significantly improved tract extraction F1 scores by up to 18% across four of five LLMs (all q &lt; 0.001). This demonstrates that vocabulary-guided LLM extractio"
+  },
+  {
+   "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+   "url": "http://arxiv.org/abs/2612.13657v1",
+   "published": "2026-12-08T18:38:55Z",
+   "abstract": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately optimizing the region itself, despite all three coming from the same simulation and statistics. We introduce a region-aware framework that conditions a shared backbone on the signal region definition, so that signal detection, parameter inference, and region ranking come from a single model. This is amortized over both candidate regions and candidate parameters, so a single trained model serves any in-distribution candidate region without retraining. Its backbone also provides a starting point t"
+  },
+  {
+   "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+   "url": "http://arxiv.org/abs/2612.13650v1",
+   "published": "2026-12-08T18:35:04Z",
+   "abstract": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log loss in all 8 development and holdout windows, yet a comparison one day after each window rejected it every time. Inverse probability of censoring weighting and label imputation remove most of this bias, but each fails under conditions found in real data, and their residual error matters more as traffic grows. Using only information available at each decision, a rule that declares a winner only when both corrections agree beyond a bias margin chose wrongly in 2.5% of Criteo comparisons with 7-day labels, and only between nearly tied models, against 25.0% for direct comparison. In a 21-week e-co"
+  },
+  {
+   "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+   "url": "http://arxiv.org/abs/2612.13645v1",
+   "published": "2026-12-08T18:28:55Z",
+   "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\". Our work establ"
+  },
+  {
+   "title": "The $G$--Equivariant Gromov--Wasserstein distance",
+   "url": "http://arxiv.org/abs/2612.13644v1",
+   "published": "2026-12-08T18:28:40Z",
+   "abstract": "For $p\\in[1,\\infty]$, we introduce the $G$--Equivariant Gromov--Wasserstein distance on metric measure spaces with a continuous $G$--action of a fixed topological group $G$ and a $G$--invariant probability measure, by restricting the Gromov--Wasserstein problem to couplings invariant under the diagonal $G$--action. We establish attainment and metricity up to $G$--isomorphism, study its geometric and topological properties and its behavior under changes of the acting group, develop lower bounds sensitive to symmetry, and give finite optimization formulations. Experiments on planar curves with different $C_2$--actions illustrate the lower bounds and finite optimization formulations."
+  },
+  {
+   "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+   "url": "http://arxiv.org/abs/2612.13637v1",
+   "published": "2026-12-08T18:24:07Z",
+   "abstract": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operational compliance remain under-evaluated by current benchmarks. To bridge this gap, we introduce FORGE-Bench, a benchmark for evaluating the industrial functional fidelity of video generation models. FORGE-Bench spans five industrial domains and evaluates six complementary dimensions: industrial logic and fact alignment, geometric integrity, physical plausibility, temporal consistency, reference and motion fidelity, and application usefulness. It comprises 500 carefully constructed text-image pairs and evaluates ten video generation models on the same tasks. Our evaluation uses evidence-grounded, a"
+  }
+ ]
+}

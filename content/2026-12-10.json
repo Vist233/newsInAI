@@ -1,0 +1,496 @@
+{
+ "date": "2026-12-10",
+ "summary": "今天：HashiCorp 披露 HCP Terraform 遭未授权访问，并引用其 2026 年 12 月 9 日更新的 HashiCorp CI 系统安全公告。法国一项法案拟将使用 Monero 及加密货币混币器入刑，最高可判五年监禁。mksglu/context-mode 以沙箱和 SQLite FTS5 全文检索管理工具输出，把进入编码智能体上下文窗口的字节数减少约 99%。AISI 发布新博客称 Kimi K3.1 Pro 在其新网络靶场中的表现与 Claude Mythos 5 相当。unslothai/unsloth 提供本地界面运行和训练大语言模型及扩散模型，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4 和 FLUX 等格式与模型。\n转向：Kimi K3.1 Pro 在 AISI 新网络靶场与 Claude Mythos 5 表现相当这一条目，把评测讨论从模型间分数比较拉到网络攻防能力、基准设计与模型可比性上。方向是从通用基准分数转向任务化靶场与可比性审查，真实攻防能力的评测口径变多、单一分数口径变少。\n对你：在 Sakura Code / Pi 的 Terminal-Bench 回放配置里接入 mksglu/context-mode，用其沙箱 + SQLite FTS5 管理工具输出，",
+ "movie": {
+  "title": "Her",
+  "year": 2013,
+  "director": "Spike Jonze",
+  "reason": "把抽象的 AI 讨论拉回真实关系与投射",
+  "tags": [
+   "film"
+  ]
+ },
+ "book": {
+  "title": "A Philosophy of Software Design",
+  "author": "John Ousterhout",
+  "chapter": "Chapter 2: The Nature of Complexity",
+  "reason": "把复杂度当成要管理的对象，而不是代码行数",
+  "tags": [
+   "book"
+  ]
+ },
+ "items": [
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "published": "2026-12-09T18:16:47+00:00",
+   "summary": "这篇 Hacker News 讨论围绕 Soghoian 的文章展开，文章认为互联网需要新的安全锁，也就是新的加密与认证机制，但这些标准不能由 NSA 主导或挑选，否则可能引入后门并破坏公众信任。评论区讨论加密标准的制定权、政府干预、开源实现与独立审查的重要性，以及如何避免情报机构影响技术选择。该讨论获得 558 分和 170 条评论，反映出社区对密码学治理和互联网安全公共信任的高度关注。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "url": "https://weightspacelabs.ai/theta/",
+   "published": "2026-12-09T14:59:58+00:00",
+   "summary": "这篇 Hacker News 讨论介绍 WeightSpace Labs 的 Theta，它尝试直接在神经网络权重上训练基础模型，而不是从文本或图像中学习。评论者关注其方法是否真正捕捉跨模型权重的结构，还是只是参数压缩与预测，并讨论训练数据来源、泛化能力、计算成本、评测可复现性、隐私与安全风险，以及它对模型生成、合并和迁移学习的潜在影响。该帖获得447分和155条评论，整体既有人看好权重空间建模，也有人质疑其实用性与证据。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "published": "2026-12-09T18:43:50+00:00",
+   "summary": "Hacker News上关于Anthropic CEO批准通过种子下载盗版书籍用于AI训练的讨论获得389分和183条评论。社区聚焦AI训练数据的版权合法性、企业高管决策责任、合理使用边界以及科技公司数据获取伦理。许多评论质疑该做法对创作者权益的影响，并讨论行业竞争压力是否促使公司冒险使用盗版内容，同时关注法律风险与透明度问题。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+   "published": "2026-12-09T17:01:47+00:00",
+   "summary": "Hacker News 上的讨论关注 HashiCorp 披露 HCP Terraform 遭未授权访问的安全事件，并引用其 2026 年 12 月 9 日更新的 HashiCorp CI 系统安全公告。帖子获得 337 分和 111 条评论，评论者主要讨论事件影响范围、凭据与 CI 流程风险、企业用户应如何排查和轮换密钥，以及官方披露和后续响应是否足够透明及时。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+   "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+   "published": "2026-12-09T19:55:07+00:00",
+   "summary": "Hacker News 讨论围绕 LibreOffice 下载量和捐款激增展开，认为欧洲对美国科技的不安正推动数字主权与开源软件采用。评论者一方面肯定公共部门转向开放格式、降低对微软依赖的意义，另一方面也讨论 LibreOffice 的兼容性、界面体验、企业迁移成本和长期资金来源。有人分享实际迁移经验，强调培训与支持生态比单纯换软件更重要；也有人质疑捐款热潮能否持续，并呼吁用采购和标准化把短期关注转化为长期可持续的开源基础设施。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "published": "2026-12-09T18:24:12+00:00",
+   "summary": "Hacker News 上围绕 AISI 新博客展开讨论，该博客称 Kimi K3.1 Pro 在其新网络靶场中的表现与 Claude Mythos 5 相当。帖子获得 236 分和 87 条评论，社区关注这类评测能否反映真实网络攻防能力、基准设计与模型间可比性，以及相关安全评估和潜在风险。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Ask HN: What are the best resources/examples for writing well?",
+   "url": "https://news.ycombinator.com/item?id=50820868",
+   "published": "2026-12-09T10:29:58+00:00",
+   "summary": "这是 Hacker News 上关于“写好文章的最佳资源和范例”的 Ask HN 讨论，获得 219 分和 163 条评论。参与者围绕清晰表达、技术写作、非虚构写作和日常沟通推荐书籍、文章、课程及作者范例，并交流如何通过模仿优秀文本、反复修改和获取反馈来提升写作能力。讨论既适合希望改善技术文档和博客的开发者，也适合想提高一般写作水平的读者参考。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "France bill would jail Monero and crypto-mixer users for five years",
+   "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+   "published": "2026-12-09T18:48:27+00:00",
+   "summary": "法国一项法案拟将使用Monero及加密货币混币器入刑，最高可判五年监禁，在Hacker News上引发热议，获得210分和186条评论。讨论主要围绕隐私权与执法边界、匿名币技术是否应被限制、普通用户与开发者的责任、合规风险以及对开源隐私生态的潜在影响展开。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "SwiftCrossUI",
+   "url": "https://swiftcrossui.dev",
+   "published": "2026-12-09T13:57:57+00:00",
+   "summary": "该 Hacker News 讨论介绍 SwiftCrossUI 项目，链接为 swiftcrossui.dev，聚焦用 Swift 构建跨平台用户界面的尝试。帖子获得 148 分和 43 条评论，社区关注点包括它与 SwiftUI 的关系、支持平台、API 设计、控件完善度、工具链成熟度以及实际项目中的可用性。讨论也延伸到 Swift 在苹果生态之外做 GUI 开发的前景、性能表现和维护成本，整体反映出开发者对轻量跨平台 Swift UI 方案的浓厚兴趣。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Proofs for Free",
+   "url": "https://elm-lang.org/news/proofs-for-free",
+   "published": "2026-12-09T18:22:51+00:00",
+   "summary": "Hacker News 用户围绕 Elm 官方文章《Proofs for Free》展开讨论，关注类型系统如何在编译期免费提供正确性保证，例如穷尽模式匹配、不可变数据和减少运行时错误。评论也辩论这些保证能否称为真正的证明，它们与测试和形式验证的边界，以及 Elm 类型系统与生态的取舍。该帖获得 136 分和 40 条评论。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "published": "2026-12-10",
+   "summary": "magnitudedev/magnitude 是一个用 Rust 开发的开源推理引擎，核心思路是把模型拆分并分布到 GPU、内存和 SSD 上，从而让普通 Mac 和 PC 也能运行较大模型。它兼容 Apple Silicon、NVIDIA、AMD、Intel 以及纯 CPU 环境，今日新增约 1585 星，适合关注本地推理和跨硬件部署的开发者尝试。",
+   "categories": [
+    "Rust"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "published": "2026-12-10",
+   "summary": "Decepticon 是 BitterSecurity 在 GitHub 上开源的红队自动化项目，采用 Python 编写，定位为面向红队场景的自主黑客智能体。它尝试让智能体自动完成攻击性安全测试中的部分流程，以提升红队工作的自动化程度和执行效率，适合关注攻防研究、自动化渗透测试与安全工具开发的人员了解。项目今日新增 602 星，说明近期获得较多关注。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "published": "2026-12-10",
+   "summary": "unslothai/unsloth 是一个用 Python 开发的开源项目，提供本地界面用于运行和训练大语言模型及扩散模型。它支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等多种模型格式与模型，方便用户在本地完成推理和微调，今日新增 344 星，适合关注本地大模型训练与部署的开发者使用。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "published": "2026-12-10",
+   "summary": "Hindsight 是一个用 Python 开发的开源项目，聚焦让 AI Agent 具备可学习的记忆能力。它为智能体提供历史经验保存、相关信息检索和持续改进机制，使 Agent 能在多轮任务中更有效地利用过去信息，提升上下文理解与长期表现。项目今日新增 1,563 星，显示出开发者对 Agent 记忆方向的关注。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "ruvnet/ruflo",
+   "url": "https://github.com/ruvnet/ruflo",
+   "published": "2026-12-10",
+   "summary": "ruvnet/ruflo 是一个用 TypeScript 开发的开源智能体框架，今日新增约 470 星。它面向智能多智能体集群部署、自主工作流协调和对话式 AI 系统构建，提供自适应记忆、自学习智能、联邦协作和向量 RAG 集成，并原生支持 Claude Code、Codex、Hermes 等多种工具，适合需要灵活编排与持续学习能力的 AI 应用开发场景。",
+   "categories": [
+    "TypeScript"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "published": "2026-12-10",
+   "summary": "mksglu/context-mode 是一个用 JavaScript 编写的免费本地插件，核心思路是把工具输出挡在编码智能体的上下文窗口之外。它借助沙箱和 SQLite FTS5 全文检索来管理这些输出，使进入上下文的字节数减少约百分之九十九，从而降低成本并提升响应效率。项目兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等十余种智能体，且不收集任何遥测数据，今日新增约一百七十五颗星。",
+   "categories": [
+    "JavaScript"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "published": "2026-12-10",
+   "summary": "PurpleDoubleD/locally-uncensored 是一个基于 TypeScript 开发的一体化本地 AI 桌面工作室，集成聊天、图像与视频生成以及编码智能体，免费开源，支持 Windows 和 Linux。它无需 Docker、终端或云端即可运行，今日新增 463 星，适合希望在本地完成多种 AI 创作与开发任务的用户。",
+   "categories": [
+    "TypeScript"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "published": "2026-12-10",
+   "summary": "LangBot 是一个用 Python 开发的生产级多平台智能机器人开发平台，今日新增 387 星。项目面向 Agent 构建、知识库编排和插件系统，可快速开发与部署智能 IM 机器人，支持 Discord、Slack、LINE、Telegram、微信（企业微信、企微智能机器人、公众号）、飞书、钉钉、QQ 和 Matrix 等平台。它可集成 ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw、hermes agent 与 deerflow，帮助开发者在多平台场景中构建可扩展的智能机器人应用。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "ethanplusai/sellbird",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "published": "2026-12-10",
+   "summary": "ethanplusai/sellbird 是一个基于 Python 的开源外联平台，原名 Harvey，可运行在用户的 Claude 或 ChatGPT 套餐上。它能寻找公司和决策者、验证邮箱、撰写个性化冷邮件、发送邮件并处理回复，适合希望低成本搭建销售外联流程的团队。项目今日新增 241 颗星，受到较多关注。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "rancher/rancher",
+   "url": "https://github.com/rancher/rancher",
+   "published": "2026-12-10",
+   "summary": "Rancher 是一个用 Go 语言开发的开源完整容器管理平台，主要帮助用户统一管理 Kubernetes 集群，简化容器化应用的部署、运维与监控。它提供友好的管理界面和集中式控制能力，适用于多集群和多云环境。项目今日新增 168 星，社区关注度较高。",
+   "categories": [
+    "Go"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+   "url": "http://arxiv.org/abs/2612.13684v1",
+   "published": "2026-12-10",
+   "summary": "AmphionLive 是一个开源全双工语音交互代理，并公开数据、模型和实时代理框架。它采用交互模型范式，将快速常开的语音前端与异步后端大语言模型代理结合，既支持直接对话和工具调用，也允许用户听取任务进展、打断或引导正在进行的工作。其数据与模型可处理语音和键入或粘贴文本交错输入，包括代码、精确标识符及通话中的纠正。EmiliaDuplex 提供 5.58 万小时生成式多语种双声道对话，据称是首个面向异步委派交互模型的公开语料。AmphionLive-1.0 包含 1.7B、4B 和 9B 模型，通过轻量单节点 LoRA 训练将公开文本大模型适配为 Thinker-Talker 前端，每 80 毫秒进行轮次转换和打断决策。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+   "url": "http://arxiv.org/abs/2612.13678v1",
+   "published": "2026-12-10",
+   "summary": "Program2Video提出以视觉程序作为可控视频生成的统一控制词汇。针对文本与图像提示难以精确指定布局、运动和时序，以及点轨迹或三维代理在多物体协同运动时难以编写和编辑的问题，该方法将身份、位置、运动、时序、堆叠顺序和相机运动等要素统一编码，并便于用户与大语言模型代理修改。用户用领域特定语言编写紧凑程序，编译器计算运动并栅格化为可预览编辑的控制视频，再调用视频模型生成结果。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+   "url": "http://arxiv.org/abs/2612.13675v1",
+   "published": "2026-12-10",
+   "summary": "针对基于基础模型的智能体在复杂交互任务中环境交互有限的问题，现有辅助环境预测方法常让智能体重建下一文本观察，目标包含冗余反馈且只覆盖长时程任务的一次转移。本文提出有序状态变化预测方法OSCP，在每个策略更新迭代中复用当前策略采集的轨迹，从成功轨迹中抽取与任务相关的状态变化并按时间排序，形成辅助预测目标。在多个交互步上，交互历史与预测指令构成辅助查询，模型据此预测有序状态变化，从而获得更充分且结构化的监督信号，提升强化学习样本效率与长时程任务表现。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+   "url": "http://arxiv.org/abs/2612.13673v1",
+   "published": "2026-12-10",
+   "summary": "本文研究如何评估AI智能体在战略对话中的说服与谈判行为，提出以真实决策结果检验过程评分的方法。作者指出，大语言模型评审与人类评分者的一致性只能说明评分方式相似，不能证明评分反映实际结果。为此，论文采用理论驱动的评分量表，检验评审在回复层面和对话轨迹层面的得分能否在各互动阶段预测最终决策。在谈判场景中，使用强推理评审时，该量表使互动最后四分之一的留出预测误差降低39.3%。研究为基于结果评估战略对话中的AI说服与谈判提供了新思路。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+   "url": "http://arxiv.org/abs/2612.13667v1",
+   "published": "2026-12-10",
+   "summary": "论文考察语言模型在行为回答错误时，其隐藏状态是否仍包含因果问题的正确答案。作者在Corr2Cause基准上测试两个指令微调模型，比较线性探针从隐藏状态恢复的信息与模型自身回答。他们从最终层提取前提后、假设后及提示最后位置的隐藏状态，并用4000个平衡训练样本训练线性探针。测试集上，假设末尾的平衡准确率在Llama-3.1-8B-Instruct上为91.2%，在Qwen2.5-7B-Instruct上为88.3%，均高于模型行为表现。Llama对所有测试项均预测No，平衡准确率仅为50.0%。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+   "url": "http://arxiv.org/abs/2612.13660v1",
+   "published": "2026-12-10",
+   "summary": "该论文提出相干拟合来解释深度学习为何能记忆随机标签又在结构化数据上泛化。作者发现一种棘轮机制：抵消张力迫使模型在记忆之前先从简单共享特征推进到更精细特征，而随机标签缺乏共享特征会直接进入记忆。借助网络固有的Kronecker结构，模型被分层为嵌套阶段，抵消张力在这些阶段中门控有效容量。论文还用交叉Hessian和离散和乐连接模型与数据，说明SGD在训练早期收紧抵消张力，交叉熵损失则逐阶段释放它，从而避免过拟合并实现泛化。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+   "url": "http://arxiv.org/abs/2612.13658v1",
+   "published": "2026-12-10",
+   "summary": "该研究针对白质纤维束文献快速增长且报告缺乏标准化、阻碍自动信息提取的问题，构建了面向白质纤维束文献自动化元分析的标准化模式。该框架由大语言模型驱动，并采用从脑图谱、TractSeg等流程以及Uberon和SNOMED CT等生物医学本体整合而来的统一纤维束词表。研究在痴呆相关PubMed论文的人工标注数据集上评估，结果显示该框架在五个大语言模型中的四个上显著提升纤维束提取F1值，最高提高18%，所有q值小于0.001。结果表明，词表引导的大语言模型提取能够支持白质纤维束文献的标准化自动元分析。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+   "url": "http://arxiv.org/abs/2612.13657v1",
+   "published": "2026-12-10",
+   "summary": "本文提出一种区域条件化的模拟推断框架，用于对撞机中的多任务联合分析。该框架让共享骨干网络以信号区定义为条件，从而由单一模型同时完成信号检测、物理参数推断和候选区域排序。模型在候选区域与候选参数上实现摊销，训练一次即可服务于分布内的任意候选区域而无需重新训练。其骨干网络还可为相关下游任务提供初始化起点，减少重复建模，并统一利用同一模拟与统计信息。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "AI Engineer",
+   "title": "AFK Engineering (Part 3): Gemini Audio & Live API — Thor Schaeff, Google DeepMind",
+   "url": "https://www.youtube.com/watch?v=G1vNAkHrKIQ",
+   "published": "2026-12-09",
+   "summary": "谷歌DeepMind的Thor Schaeff在视频里拆解Gemini Audio与Live API的实时音频链路，并讲清延迟控制和接口设计的具体取舍。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/G1vNAkHrKIQ/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "AI Engineer",
+   "title": "AFK Engineering (Part 2): Gemini Managed Agents — Philipp Schmid, Google DeepMind",
+   "url": "https://www.youtube.com/watch?v=8y9S9nh60zQ",
+   "published": "2026-12-09",
+   "summary": "Google DeepMind 的 Philipp Schmid 在第二部分拆解 Gemini 托管代理的工程方法，能看清具体实现取舍。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/8y9S9nh60zQ/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "Y Combinator",
+   "title": "How Ollama Stays Lean While Serving 10 Million Developers",
+   "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+   "published": "2026-12-08",
+   "summary": "视频用Ollama服务1000万开发者的案例，讲清小团队如何靠精简工程取舍控制服务成本。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/kVrbqGu1NQM/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "Y Combinator",
+   "title": "Robotics Hype vs. Reality | YC Paper Club",
+   "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
+   "published": "2026-12-07",
+   "summary": "YC Paper Club拆解机器人演示与量产部署差距，能帮你看清哪些项目只是视频效果。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/JPt21ArQ8Ec/hqdefault.jpg"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "published": "2026-12-10",
+   "summary": "文章认为新加密认证标准若由NSA主导挑选，可能引入后门并损害公众信任；讨论强调制定权、开源实现与独立审查。",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "url": "https://weightspacelabs.ai/theta/",
+   "published": "2026-12-10",
+   "summary": "它绕开文本图像，直接在网络权重上训练模型；争论在能否捕捉跨模型结构而非仅压缩参数，并涉泛化、成本与安全风险。",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "published": "2026-12-10",
+   "summary": "它用Rust把模型拆分到GPU、内存和SSD，使普通Mac/PC能跑较大模型，并兼容多类硬件及纯CPU。",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "published": "2026-12-10",
+   "summary": "它用Python为AI Agent提供经验保存、检索与持续改进机制，让多轮任务利用历史信息，今日新增1563个星标。",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  }
+ ]
+}
