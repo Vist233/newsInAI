@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "points": 2808,
+   "comments": 769,
+   "published": "2026-12-10T12:11:35+00:00",
+   "hn_id": "50837118"
+  },
+  {
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "points": 1036,
+   "comments": 636,
+   "published": "2026-12-10T10:10:33+00:00",
+   "hn_id": "50836021"
+  },
+  {
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "points": 596,
+   "comments": 82,
+   "published": "2026-12-10T12:50:21+00:00",
+   "hn_id": "50837516"
+  },
+  {
+   "title": "Worst Car Rental Ever",
+   "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+   "points": 476,
+   "comments": 231,
+   "published": "2026-12-10T19:44:36+00:00",
+   "hn_id": "50843242"
+  },
+  {
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "points": 347,
+   "comments": 204,
+   "published": "2026-12-10T17:17:34+00:00",
+   "hn_id": "50841026"
+  },
+  {
+   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+   "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+   "points": 315,
+   "comments": 185,
+   "published": "2026-12-10T19:11:45+00:00",
+   "hn_id": "50842707"
+  },
+  {
+   "title": "Private equity is making pet care worse, vets and owners say",
+   "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+   "points": 287,
+   "comments": 240,
+   "published": "2026-12-10T18:25:25+00:00",
+   "hn_id": "50842022"
+  },
+  {
+   "title": "GitLab pushes a prompt injection to every instance",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "points": 270,
+   "comments": 135,
+   "published": "2026-12-10T20:13:06+00:00",
+   "hn_id": "50843712"
+  },
+  {
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "points": 249,
+   "comments": 39,
+   "published": "2026-12-10T14:04:16+00:00",
+   "hn_id": "50838361"
+  },
+  {
+   "title": "Attention really is all you need",
+   "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+   "points": 185,
+   "comments": 77,
+   "published": "2026-12-10T20:01:47+00:00",
+   "hn_id": "50843521"
+  },
+  {
+   "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+   "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+   "points": 181,
+   "comments": 94,
+   "published": "2026-12-10T20:38:34+00:00",
+   "hn_id": "50844068"
+  },
+  {
+   "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+   "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+   "points": 149,
+   "comments": 129,
+   "published": "2026-12-10T19:17:07+00:00",
+   "hn_id": "50842801"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "langbot-app/LangBot",
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "language": "Python",
+   "stars_today": "845",
+   "url": "https://github.com/langbot-app/LangBot"
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "language": "Rust",
+   "stars_today": "1,750",
+   "url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "language": "JavaScript",
+   "stars_today": "438",
+   "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+   "repo": "forcedotcom/sf-skills",
+   "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "language": "Python",
+   "stars_today": "4",
+   "url": "https://github.com/forcedotcom/sf-skills"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "language": "Python",
+   "stars_today": "376",
+   "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+   "repo": "hindsightai/hindsight",
+   "desc": "Hindsight: Agent Memory That Learns",
+   "language": "Python",
+   "stars_today": "2,236",
+   "url": "https://github.com/hindsightai/hindsight"
+  },
+  {
+   "repo": "XiaomingX/ai-money-maker-handbook",
+   "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+   "language": "CSS",
+   "stars_today": "1,193",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+  },
+  {
+   "repo": "zed-industries/gpui",
+   "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "language": "Rust",
+   "stars_today": "918",
+   "url": "https://github.com/zed-industries/gpui"
+  },
+  {
+   "repo": "koala73/worldmonitor",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "language": "TypeScript",
+   "stars_today": "357",
+   "url": "https://github.com/koala73/worldmonitor"
+  },
+  {
+   "repo": "MiniMax-AI/minimax-code",
+   "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+   "language": "TypeScript",
+   "stars_today": "200",
+   "url": "https://github.com/MiniMax-AI/minimax-code"
+  }
+ ],
+ "papers": [
+  {
+   "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+   "url": "http://arxiv.org/abs/2612.15491v1",
+   "published": "2026-12-09T18:59:52Z",
+   "abstract": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-language description encouraging undesirable behaviors. This removes the need for task-specific RL training while providing a simple and interpretable way to control contrastive rewards. On mathematical reasoning tasks, we show that steering the negative teacher toward incorrect or non-rigorous reasoning substantially improves the reward's training effectiveness, whereas positive steering using privilege"
+  },
+  {
+   "title": "On the science of autonomous research and discovery I",
+   "url": "http://arxiv.org/abs/2612.15488v1",
+   "published": "2026-12-09T18:59:03Z",
+   "abstract": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details of the task and agent, monitor the idea diversity of solutions, and tune the task structure from fully sequential to fully parallelizable. We (empirically and theoretically) find that continual learning monotonically increases up to a certain time and compute scale, after which it saturates and swi"
+  },
+  {
+   "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+   "url": "http://arxiv.org/abs/2612.15487v1",
+   "published": "2026-12-09T18:58:34Z",
+   "abstract": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspect, and can overlook small misalignments. In refinement, it predicts numerical values, such as object poses and light powers, by trial and error, which is slow and imprecise. Both, however, are well-studied problems in 3D vision. We present AHa-3D, a harness that brings 3D vision into the agentic loop as tools and leaves the judgments to the agent. For feedback, we leverage 3D-based priority queues"
+  },
+  {
+   "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+   "url": "http://arxiv.org/abs/2612.15475v1",
+   "published": "2026-12-09T18:54:52Z",
+   "abstract": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based on the following four-stage process: 1) Testing active-parameter pruned open-weight models to gather ground truth regarding power draw and latency; 2) Mapping closed- and open-weight models to find the closest proxy architectures; 3) Projecting based on benchmarked power, throughput, and performance characteristics; and 4) Distributing the weighted proxies to estimate the range of energy per input and output unit. The goal of this approach is to more accurately estimate the energy demands of the most widely used AI models, enabling user"
+  },
+  {
+   "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+   "url": "http://arxiv.org/abs/2612.15470v1",
+   "published": "2026-12-09T18:51:44Z",
+   "abstract": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Inside a constant Markov state of live RGB views and verified phys"
+  },
+  {
+   "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+   "url": "http://arxiv.org/abs/2612.15467v1",
+   "published": "2026-12-09T18:50:22Z",
+   "abstract": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of accuracy-latency trade-offs, creating an opportunity to accommodate requests with diverse compute budgets. Exploiting this flexibility requires improving both model quality at target recurrence depths and system efficiency when serving requests with heterogeneous compute budgets. This paper presents MixLoop, a system for mixed-depth serving of looped language models (LoopLMs) that efficiently serves requests with heterogeneous, user-specified compute budgets. At its core is a depth-specific "
+  },
+  {
+   "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+   "url": "http://arxiv.org/abs/2612.15466v1",
+   "published": "2026-12-09T18:50:10Z",
+   "abstract": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly intelligent system may discover ways of hijacking the verifier that we have never seen and may not anticipate. We propose the $D^2$ Test (Demonstration and Diversification), which detects potential hacks by measuring their transferability across diverse tasks. It is motivated by two observations: reusing an exploit may require less intelligence than discovering it, and exploits of a shared verifier may transfer across unrelated problems. Using mathematics as a test bed, we ask we"
+  },
+  {
+   "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+   "url": "http://arxiv.org/abs/2612.15449v1",
+   "published": "2026-12-09T18:43:20Z",
+   "abstract": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions. First, a reconfigurable chunk interconnect supports variable vector dimensions with multiple connection configurations, reducing transmission-gate count by 79.2% versus all-to-all connection for 16 CAM chunks with 4 max connection per row. Second, a top-1 selection circuit operates directly on time-domain distances, using triggered level-sensitive latches that require fewer transistors than edge-triggered latches and provide a tunable latching window. Third, a counter-controlled latching window enables fixed-radius search, retrieving all neighbors within a progra"
+  },
+  {
+   "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+   "url": "http://arxiv.org/abs/2612.15448v1",
+   "published": "2026-12-09T18:42:44Z",
+   "abstract": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remain largely limited to specific search mechanisms. A key challenge in learning generalizable search strategies for CMOPs is that complex interactions between objectives and constraints require dynamically balancing feasibility, convergence, and diversity across different problems and search stages. To address this challenge, we propose \\textbf{UniCMO}, a pretrained \\textbf{Uni}fied \\textbf{C}onstrained \\textbf{M}ulti-Objective \\textbf{O}ptimizer that learns to generate candidate populations conditioned on current and historical search states. UniCMO learns dimension-general, constraint-aware sea"
+  },
+  {
+   "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+   "url": "http://arxiv.org/abs/2612.15445v1",
+   "published": "2026-12-09T18:40:59Z",
+   "abstract": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient reliable, not noisy feedback is quite expensive. We introduce PESTO, or \"Paper-Extracted Surrogate Task Optimization\", an approach for improving a model's ability to provide research guidance by learning from focused research tasks from scientific papers. We decompose papers into connected decisions such as identifying literature gaps, proposing methods, designing experiments, and interpreting results, and turn them into shorter-horizon pr"
+  },
+  {
+   "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
+   "url": "http://arxiv.org/abs/2612.15434v1",
+   "published": "2026-12-09T18:33:26Z",
+   "abstract": "Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on one task suite, in one run and one execution order. We compared code mode (programmatic tool calling) against native tool calling across six models from five providers, plus four other open-source harnesses, on two task suites (8,520 planned cells), under a pre-registered protocol. Every request was metered at a gateway that records each provider's usage and cache accounting. On the second suite, code mode was cheaper per task for DeepSeek (-21.8%) and gpt-6-luna (-16.6%); both intervals exclude zero, both survive Holm correction, and a counterbalanced re-run reproduced them. Neither saving appears on batch 1. We use the study to quantify six pitfalls. (1) Token volume is not cost: pricing tokens without cache accounting reverses the sign of the code-mode"
+  },
+  {
+   "title": "Can Language Models Learn from Failures Alone at Test Time?",
+   "url": "http://arxiv.org/abs/2612.15433v1",
+   "published": "2026-12-09T18:33:24Z",
+   "abstract": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward. This paper asks: how far can test-time training go when learning only from failures, without such fine-grained feedback? We adapt a range of existing optimization methods to this regime and propose Controlled Redistribution (CoRed), which treats failure-only TTT as controlled reshaping of the model's token-level predictive distribution. Across countdown games, math, and code tasks, CoRed improves both solvability and sample efficiency. On challenging math problems, CoRed enables Qwen3-4B-Instruct to solve more than as many problems as the frozen base model within "
+  }
+ ]
+}

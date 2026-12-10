@@ -5,253 +5,253 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:07:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:05:57 GMT</lastBuildDate>
     <item>
-      <title>2026-12-10 Daily Brief</title>
-      <link>https://news.zhangyvjing.com/reports/2026-12-10.html</link>
-      <guid>https://news.zhangyvjing.com/reports/2026-12-10.html</guid>
-      <pubDate>Wed, 09 Dec 2026 23:07:07 GMT</pubDate>
-      <description>今天：HashiCorp 披露 HCP Terraform 遭未授权访问，并引用其 2026 年 12 月 9 日更新的 HashiCorp CI 系统安全公告。法国一项法案拟将使用 Monero 及加密货币混币器入刑，最高可判五年监禁。mksglu/context-mode 以沙箱和 SQLite FTS5 全文检索管理工具输出，把进入编码智能体上下文窗口的字节数减少约 99%。AISI 发布新博客称 Kimi K3.1 Pro 在其新网络靶场中的表现与 Claude Mythos 5 相当。unslothai/unsloth 提供本地界面运行和训练大语言模型及扩散模型，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4 和 FLUX 等格式与模型。 转向：Kimi K3.1 Pro 在 AISI 新网络靶场与 Claude Mythos 5 表现相当这一条目，把评测讨论从模型间分数比较拉到网络攻防能力、基准设计与模型可比性上。方向是从通用基准分数转向任务化靶场与可比性审查，真实攻防能力的评测口径变多、单一分数口径变少。 对你：在 Sakura Code / Pi 的 Terminal-Bench 回放配置里接入 mksglu/context-mode，用其沙箱 + SQLite FTS5 管理工具输出，</description>
+      <title>2026-12-11 Daily Brief</title>
+      <link>https://news.zhangyvjing.com/reports/2026-12-11.html</link>
+      <guid>https://news.zhangyvjing.com/reports/2026-12-11.html</guid>
+      <pubDate>Thu, 10 Dec 2026 23:05:57 GMT</pubDate>
+      <description>今天：GitHub Sponsors 对一笔1000美元的捐赠收取1000美元费用，作者称这笔捐赠实际到账为零。 DeepSeek 据报寻求在上海IPO，目标估值为2500亿美元。 Google 发布 Gemini Transcribe 1。 mksglu/context-mode 用沙盒和 SQLite FTS5 搜索管理工具结果，使上下文中的字节数减少约99%。 Cloudflare 因比利时法院要求公共 DNS 解析器 1.1.1.1 配合屏蔽盗版站点，选择在比利时撤出该服务。 转向：GitLab 向所有实例推送提示注入的讨论，对照 mksglu/context-mode 把工具输出隔离在编码代理上下文窗口之外、用沙盒和 SQLite FTS5 按需检索的做法，工具结果进入上下文的处理从直接暴露转向隔离。工具输出隔离与按需检索变多，上下文管理从默认把结果塞进窗口转向默认不进窗口。 对你：把 Pi 的工具调用输出改走 mksglu/context-mode 的沙盒 + SQLite FTS5 搜索路径，跑同一组工具调用命令做接入前后 A/B，记录上下文字节数并以约 99% 降幅作为回归指标。</description>
     </item>
     <item>
-      <title>The internet needs new locks. Don't let NSA pick them</title>
-      <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
-      <guid>https://soghoian.net/blog/internet-needs-new-locks/</guid>
+      <title>GitHub Sponsors took a $1k fee on a $1k donation</title>
+      <link>https://hyperknot.com/blog/github-sponsors-fee-bug/</link>
+      <guid>https://hyperknot.com/blog/github-sponsors-fee-bug/</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 09 Dec 2026 18:16:47 GMT</pubDate>
-      <description>这篇 Hacker News 讨论围绕 Soghoian 的文章展开，文章认为互联网需要新的安全锁，也就是新的加密与认证机制，但这些标准不能由 NSA 主导或挑选，否则可能引入后门并破坏公众信任。评论区讨论加密标准的制定权、政府干预、开源实现与独立审查的重要性，以及如何避免情报机构影响技术选择。该讨论获得 558 分和 170 条评论，反映出社区对密码学治理和互联网安全公共信任的高度关注。</description>
+      <pubDate>Thu, 10 Dec 2026 12:11:35 GMT</pubDate>
+      <description>Hacker News 上围绕 GitHub Sponsors 向一笔 1000 美元捐赠收取 1000 美元费用的帖子引发热议，该讨论指向一篇博客，作者称平台疑似因费用处理缺陷导致这笔捐赠实际到账为零。帖子获得 2808 分和 769 条评论，社区重点讨论平台抽成透明度、支付处理机制、开发者赞助体验以及错误扣费后的赔付责任。</description>
     </item>
     <item>
-      <title>Theta – A foundation model trained on neural network weights directly</title>
-      <link>https://weightspacelabs.ai/theta/</link>
-      <guid>https://weightspacelabs.ai/theta/</guid>
+      <title>Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</title>
+      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+      <guid>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 09 Dec 2026 14:59:58 GMT</pubDate>
-      <description>这篇 Hacker News 讨论介绍 WeightSpace Labs 的 Theta，它尝试直接在神经网络权重上训练基础模型，而不是从文本或图像中学习。评论者关注其方法是否真正捕捉跨模型权重的结构，还是只是参数压缩与预测，并讨论训练数据来源、泛化能力、计算成本、评测可复现性、隐私与安全风险，以及它对模型生成、合并和迁移学习的潜在影响。该帖获得447分和155条评论，整体既有人看好权重空间建模，也有人质疑其实用性与证据。</description>
+      <pubDate>Thu, 10 Dec 2026 10:10:33 GMT</pubDate>
+      <description>这篇 Hacker News 讨论围绕 Cloudflare 因比利时法院要求其公共 DNS 解析器 1.1.1.1 配合屏蔽盗版站点而选择在当地撤出服务展开。评论关注司法管辖对全球 DNS 基础设施的溢出影响、DNS 过滤是否有效、隐私与言论自由风险，以及用户转向其他解析器或 VPN 的可行性，并争论 Cloudflare 是规避审查还是被迫自保。</description>
     </item>
     <item>
-      <title>Anthropic CEO Approved Torrenting Pirated Books for AI Training</title>
-      <link>https://twitter.com/i/trending/2130681329087906197</link>
-      <guid>https://twitter.com/i/trending/2130681329087906197</guid>
+      <title>Qwen-SVG</title>
+      <link>https://github.com/QwenLM/Qwen-SVG</link>
+      <guid>https://github.com/QwenLM/Qwen-SVG</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 09 Dec 2026 18:43:50 GMT</pubDate>
-      <description>Hacker News上关于Anthropic CEO批准通过种子下载盗版书籍用于AI训练的讨论获得389分和183条评论。社区聚焦AI训练数据的版权合法性、企业高管决策责任、合理使用边界以及科技公司数据获取伦理。许多评论质疑该做法对创作者权益的影响，并讨论行业竞争压力是否促使公司冒险使用盗版内容，同时关注法律风险与透明度问题。</description>
+      <pubDate>Thu, 10 Dec 2026 12:50:21 GMT</pubDate>
+      <description>Hacker News 上关于 Qwen 团队开源项目 Qwen-SVG 的讨论获得 596 分和 82 条评论。社区主要关注该模型从文本生成可编辑 SVG 图形的效果，讨论其输出质量、代码可读性和在实际设计流程中的可用性，并比较它与现有图像生成模型及闭源方案的差异。评论也提到开源模型降低矢量图生成门槛的潜力，同时提醒复杂图形一致性、评测方式和部署成本仍需检验。整体氛围积极但审慎，强调应结合更多案例判断泛化能力。</description>
     </item>
     <item>
-      <title>HashiCorp has identified unauthorized access to HCP Terraform</title>
-      <link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844</link>
-      <guid>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844</guid>
+      <title>Worst Car Rental Ever</title>
+      <link>http://blog.rongarret.info/2026/12/worst-car-rental-ever.html</link>
+      <guid>http://blog.rongarret.info/2026/12/worst-car-rental-ever.html</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 09 Dec 2026 17:01:47 GMT</pubDate>
-      <description>Hacker News 上的讨论关注 HashiCorp 披露 HCP Terraform 遭未授权访问的安全事件，并引用其 2026 年 12 月 9 日更新的 HashiCorp CI 系统安全公告。帖子获得 337 分和 111 条评论，评论者主要讨论事件影响范围、凭据与 CI 流程风险、企业用户应如何排查和轮换密钥，以及官方披露和后续响应是否足够透明及时。</description>
+      <pubDate>Thu, 10 Dec 2026 19:44:36 GMT</pubDate>
+      <description>这篇 Hacker News 讨论围绕一篇题为《Worst Car Rental Ever》的文章展开，作者讲述了一次极其糟糕的租车经历，涉及预订、取车和客服等环节的混乱。帖子获得 476 分和 231 条评论，社区成员分享类似遭遇，并讨论租车公司的流程设计、自动化系统缺陷、消费者权益以及企业处理问题的方式。讨论也延伸到技术系统失灵时普通用户如何维权，以及服务行业在效率与人工支持之间如何取舍。</description>
     </item>
     <item>
-      <title>LibreOffice downloads and donations surge as Europe grows wary of US tech</title>
-      <link>https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394</link>
-      <guid>https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394</guid>
+      <title>Gemini Transcribe 1</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
+      <guid>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 09 Dec 2026 19:55:07 GMT</pubDate>
-      <description>Hacker News 讨论围绕 LibreOffice 下载量和捐款激增展开，认为欧洲对美国科技的不安正推动数字主权与开源软件采用。评论者一方面肯定公共部门转向开放格式、降低对微软依赖的意义，另一方面也讨论 LibreOffice 的兼容性、界面体验、企业迁移成本和长期资金来源。有人分享实际迁移经验，强调培训与支持生态比单纯换软件更重要；也有人质疑捐款热潮能否持续，并呼吁用采购和标准化把短期关注转化为长期可持续的开源基础设施。</description>
+      <pubDate>Thu, 10 Dec 2026 17:17:34 GMT</pubDate>
+      <description>Hacker News 上围绕 Google 发布的 Gemini Transcribe 1 展开讨论，帖子获得 347 分和 204 条评论。参与者关注该模型在语音转写准确性、多语言支持、长音频处理、延迟与成本方面的表现，并比较其与现有转写服务及开源方案的差异。评论还讨论 API 可用性、隐私合规和实际工作流集成，以及基准测试能否反映真实场景。整体来看，讨论既肯定 Gemini 模型的能力，也对其可靠性、定价和部署限制提出疑问。</description>
     </item>
     <item>
-      <title>Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</title>
-      <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
-      <guid>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</guid>
+      <title>DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO</title>
+      <link>https://maccus.fr/en/deepseek-ipo-250-billion/</link>
+      <guid>https://maccus.fr/en/deepseek-ipo-250-billion/</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 09 Dec 2026 18:24:12 GMT</pubDate>
-      <description>Hacker News 上围绕 AISI 新博客展开讨论，该博客称 Kimi K3.1 Pro 在其新网络靶场中的表现与 Claude Mythos 5 相当。帖子获得 236 分和 87 条评论，社区关注这类评测能否反映真实网络攻防能力、基准设计与模型间可比性，以及相关安全评估和潜在风险。</description>
+      <pubDate>Thu, 10 Dec 2026 19:11:45 GMT</pubDate>
+      <description>这段 Hacker News 讨论聚焦于 DeepSeek 据报寻求在上海 IPO 并争取 2500 亿美元估值。帖子获得 315 分和 185 条评论，说明社区对 DeepSeek 的商业化前景、超高估值是否合理、上市时机、开源模型公司如何盈利，以及中美科技竞争和监管环境等问题兴趣浓厚。评论中既有对上海资本市场能否支撑该估值的疑问，也有对 DeepSeek 技术实力与增长空间的讨论。</description>
     </item>
     <item>
-      <title>Ask HN: What are the best resources/examples for writing well?</title>
-      <link>https://news.ycombinator.com/item?id=50820868</link>
-      <guid>https://news.ycombinator.com/item?id=50820868</guid>
+      <title>Private equity is making pet care worse, vets and owners say</title>
+      <link>https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care</link>
+      <guid>https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 09 Dec 2026 10:29:58 GMT</pubDate>
-      <description>这是 Hacker News 上关于“写好文章的最佳资源和范例”的 Ask HN 讨论，获得 219 分和 163 条评论。参与者围绕清晰表达、技术写作、非虚构写作和日常沟通推荐书籍、文章、课程及作者范例，并交流如何通过模仿优秀文本、反复修改和获取反馈来提升写作能力。讨论既适合希望改善技术文档和博客的开发者，也适合想提高一般写作水平的读者参考。</description>
+      <pubDate>Thu, 10 Dec 2026 18:25:25 GMT</pubDate>
+      <description>Hacker News上讨论了一篇伯克利赛德报道，称私募股权收购兽医诊所后，宠物医疗质量变差。该帖获得287分和240条评论。评论者从盈利压力、过度诊疗、价格上涨、兽医自主权下降和行业整合等角度展开争论，有人认为资本提高了效率，也有人担心短期利润目标损害动物福利和医患信任。</description>
     </item>
     <item>
-      <title>France bill would jail Monero and crypto-mixer users for five years</title>
-      <link>https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s</link>
-      <guid>https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s</guid>
+      <title>GitLab pushes a prompt injection to every instance</title>
+      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
+      <guid>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 09 Dec 2026 18:48:27 GMT</pubDate>
-      <description>法国一项法案拟将使用Monero及加密货币混币器入刑，最高可判五年监禁，在Hacker News上引发热议，获得210分和186条评论。讨论主要围绕隐私权与执法边界、匿名币技术是否应被限制、普通用户与开发者的责任、合规风险以及对开源隐私生态的潜在影响展开。</description>
+      <pubDate>Thu, 10 Dec 2026 20:13:06 GMT</pubDate>
+      <description>Hacker News 上围绕 GitLab 向所有实例推送提示注入展开讨论。文章称该操作可能借 AI 助手对项目内容的处理方式，让恶意指令随更新进入各实例，引发对软件供应链、AI 工具权限边界和代码托管平台信任模型的担忧。评论关注实际影响范围、检测与缓解措施、是否应默认启用相关 AI 功能，以及平台应如何审计自动推送内容。该帖获得 270 分和 135 条评论。</description>
     </item>
     <item>
-      <title>SwiftCrossUI</title>
-      <link>https://swiftcrossui.dev</link>
-      <guid>https://swiftcrossui.dev</guid>
+      <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 09 Dec 2026 13:57:57 GMT</pubDate>
-      <description>该 Hacker News 讨论介绍 SwiftCrossUI 项目，链接为 swiftcrossui.dev，聚焦用 Swift 构建跨平台用户界面的尝试。帖子获得 148 分和 43 条评论，社区关注点包括它与 SwiftUI 的关系、支持平台、API 设计、控件完善度、工具链成熟度以及实际项目中的可用性。讨论也延伸到 Swift 在苹果生态之外做 GUI 开发的前景、性能表现和维护成本，整体反映出开发者对轻量跨平台 Swift UI 方案的浓厚兴趣。</description>
+      <pubDate>Thu, 10 Dec 2026 14:04:16 GMT</pubDate>
+      <description>Hacker News 上围绕 DeepMind 的 AlphaFold Kinome 展开讨论，主题是用 AlphaFold 绘制激酶家族内部连接，理解细胞信号网络和内部布线。评论关注结构预测对激酶构象、相互作用和药物发现的价值，也指出静态结构、复合物预测与功能验证的局限，强调实验数据和开放合作仍不可替代。该帖获得249分和39条评论。</description>
     </item>
     <item>
-      <title>Proofs for Free</title>
-      <link>https://elm-lang.org/news/proofs-for-free</link>
-      <guid>https://elm-lang.org/news/proofs-for-free</guid>
+      <title>Attention really is all you need</title>
+      <link>https://nickalexander.org/attention-really-is-all-you-need.html</link>
+      <guid>https://nickalexander.org/attention-really-is-all-you-need.html</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 09 Dec 2026 18:22:51 GMT</pubDate>
-      <description>Hacker News 用户围绕 Elm 官方文章《Proofs for Free》展开讨论，关注类型系统如何在编译期免费提供正确性保证，例如穷尽模式匹配、不可变数据和减少运行时错误。评论也辩论这些保证能否称为真正的证明，它们与测试和形式验证的边界，以及 Elm 类型系统与生态的取舍。该帖获得 136 分和 40 条评论。</description>
-    </item>
-    <item>
-      <title>magnitudedev/magnitude</title>
-      <link>https://github.com/magnitudedev/magnitude</link>
-      <guid>https://github.com/magnitudedev/magnitude</guid>
-      <category>github_trending</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>magnitudedev/magnitude 是一个用 Rust 开发的开源推理引擎，核心思路是把模型拆分并分布到 GPU、内存和 SSD 上，从而让普通 Mac 和 PC 也能运行较大模型。它兼容 Apple Silicon、NVIDIA、AMD、Intel 以及纯 CPU 环境，今日新增约 1585 星，适合关注本地推理和跨硬件部署的开发者尝试。</description>
-    </item>
-    <item>
-      <title>BitterSecurity/Decepticon</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <guid>https://github.com/BitterSecurity/Decepticon</guid>
-      <category>github_trending</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Decepticon 是 BitterSecurity 在 GitHub 上开源的红队自动化项目，采用 Python 编写，定位为面向红队场景的自主黑客智能体。它尝试让智能体自动完成攻击性安全测试中的部分流程，以提升红队工作的自动化程度和执行效率，适合关注攻防研究、自动化渗透测试与安全工具开发的人员了解。项目今日新增 602 星，说明近期获得较多关注。</description>
-    </item>
-    <item>
-      <title>unslothai/unsloth</title>
-      <link>https://github.com/unslothai/unsloth</link>
-      <guid>https://github.com/unslothai/unsloth</guid>
-      <category>github_trending</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>unslothai/unsloth 是一个用 Python 开发的开源项目，提供本地界面用于运行和训练大语言模型及扩散模型。它支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等多种模型格式与模型，方便用户在本地完成推理和微调，今日新增 344 星，适合关注本地大模型训练与部署的开发者使用。</description>
-    </item>
-    <item>
-      <title>hindsightai/hindsight</title>
-      <link>https://github.com/hindsightai/hindsight</link>
-      <guid>https://github.com/hindsightai/hindsight</guid>
-      <category>github_trending</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Hindsight 是一个用 Python 开发的开源项目，聚焦让 AI Agent 具备可学习的记忆能力。它为智能体提供历史经验保存、相关信息检索和持续改进机制，使 Agent 能在多轮任务中更有效地利用过去信息，提升上下文理解与长期表现。项目今日新增 1,563 星，显示出开发者对 Agent 记忆方向的关注。</description>
-    </item>
-    <item>
-      <title>ruvnet/ruflo</title>
-      <link>https://github.com/ruvnet/ruflo</link>
-      <guid>https://github.com/ruvnet/ruflo</guid>
-      <category>github_trending</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>ruvnet/ruflo 是一个用 TypeScript 开发的开源智能体框架，今日新增约 470 星。它面向智能多智能体集群部署、自主工作流协调和对话式 AI 系统构建，提供自适应记忆、自学习智能、联邦协作和向量 RAG 集成，并原生支持 Claude Code、Codex、Hermes 等多种工具，适合需要灵活编排与持续学习能力的 AI 应用开发场景。</description>
-    </item>
-    <item>
-      <title>mksglu/context-mode</title>
-      <link>https://github.com/mksglu/context-mode</link>
-      <guid>https://github.com/mksglu/context-mode</guid>
-      <category>github_trending</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>mksglu/context-mode 是一个用 JavaScript 编写的免费本地插件，核心思路是把工具输出挡在编码智能体的上下文窗口之外。它借助沙箱和 SQLite FTS5 全文检索来管理这些输出，使进入上下文的字节数减少约百分之九十九，从而降低成本并提升响应效率。项目兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等十余种智能体，且不收集任何遥测数据，今日新增约一百七十五颗星。</description>
-    </item>
-    <item>
-      <title>PurpleDoubleD/locally-uncensored</title>
-      <link>https://github.com/PurpleDoubleD/locally-uncensored</link>
-      <guid>https://github.com/PurpleDoubleD/locally-uncensored</guid>
-      <category>github_trending</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>PurpleDoubleD/locally-uncensored 是一个基于 TypeScript 开发的一体化本地 AI 桌面工作室，集成聊天、图像与视频生成以及编码智能体，免费开源，支持 Windows 和 Linux。它无需 Docker、终端或云端即可运行，今日新增 463 星，适合希望在本地完成多种 AI 创作与开发任务的用户。</description>
+      <pubDate>Thu, 10 Dec 2026 20:01:47 GMT</pubDate>
+      <description>这条 Hacker News 讨论围绕 Nick Alexander 的文章《Attention really is all you need》展开，获得 185 分和 77 条评论。文章标题呼应 Transformer 论文，引发评论者争论注意力机制是否真是模型成功的核心，还是需要结合 MLP、残差连接、归一化和大规模训练等因素理解。讨论还涉及论文命名对研究叙事的影响、注意力机制的可解释性与表达能力，以及它在效率和实际应用中的边界。整体上，评论既肯定注意力架构的重要性，也提醒不要忽略其他关键组件和工程条件。</description>
     </item>
     <item>
       <title>langbot-app/LangBot</title>
       <link>https://github.com/langbot-app/LangBot</link>
       <guid>https://github.com/langbot-app/LangBot</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>LangBot 是一个用 Python 开发的生产级多平台智能机器人开发平台，今日新增 387 星。项目面向 Agent 构建、知识库编排和插件系统，可快速开发与部署智能 IM 机器人，支持 Discord、Slack、LINE、Telegram、微信（企业微信、企微智能机器人、公众号）、飞书、钉钉、QQ 和 Matrix 等平台。它可集成 ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw、hermes agent 与 deerflow，帮助开发者在多平台场景中构建可扩展的智能机器人应用。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>LangBot 是一个基于 Python 的开源项目，目标是让 AI 智能体真正在聊天对话里完成工作。它提供工作流、Agent、知识库编排和插件系统，可将机器人接入 Discord、Slack、LINE、Telegram、企业微信、企微智能机器人、公众号、飞书、钉钉、QQ、Matrix 等平台，并集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi 等模型与工具。项目今日新增 845 星，适合构建多平台对话机器人和智能助手。</description>
     </item>
     <item>
-      <title>ethanplusai/sellbird</title>
-      <link>https://github.com/ethanplusai/sellbird</link>
-      <guid>https://github.com/ethanplusai/sellbird</guid>
+      <title>magnitudedev/magnitude</title>
+      <link>https://github.com/magnitudedev/magnitude</link>
+      <guid>https://github.com/magnitudedev/magnitude</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>ethanplusai/sellbird 是一个基于 Python 的开源外联平台，原名 Harvey，可运行在用户的 Claude 或 ChatGPT 套餐上。它能寻找公司和决策者、验证邮箱、撰写个性化冷邮件、发送邮件并处理回复，适合希望低成本搭建销售外联流程的团队。项目今日新增 241 颗星，受到较多关注。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>magnitudedev/magnitude 是一个用 Rust 编写的开源推理引擎，核心思路是把模型按需分布到 GPU、内存和固态硬盘中，让原本难以在本地运行的模型也能在日常 Mac 和 PC 上跑起来。项目兼容 Apple Silicon、NVIDIA、AMD、Intel 等硬件，也支持纯 CPU 环境，降低了本地部署大模型的门槛。今日新增约 1750 星，受到较多关注。</description>
     </item>
     <item>
-      <title>rancher/rancher</title>
-      <link>https://github.com/rancher/rancher</link>
-      <guid>https://github.com/rancher/rancher</guid>
+      <title>mksglu/context-mode</title>
+      <link>https://github.com/mksglu/context-mode</link>
+      <guid>https://github.com/mksglu/context-mode</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Rancher 是一个用 Go 语言开发的开源完整容器管理平台，主要帮助用户统一管理 Kubernetes 集群，简化容器化应用的部署、运维与监控。它提供友好的管理界面和集中式控制能力，适用于多集群和多云环境。项目今日新增 168 星，社区关注度较高。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>mksglu/context-mode 是一个免费本地 JavaScript 插件，旨在把工具输出隔离在编码代理的上下文窗口之外。它通过沙盒和 SQLite FTS5 搜索管理工具结果，使上下文中的字节数减少约 99%。项目兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 种代理，并且不收集遥测数据。今日新增 438 星。</description>
     </item>
     <item>
-      <title>AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent</title>
-      <link>http://arxiv.org/abs/2612.13684v1</link>
-      <guid>http://arxiv.org/abs/2612.13684v1</guid>
+      <title>forcedotcom/sf-skills</title>
+      <link>https://github.com/forcedotcom/sf-skills</link>
+      <guid>https://github.com/forcedotcom/sf-skills</guid>
+      <category>github_trending</category>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>这个GitHub开源项目由Salesforce维护，提供一套经过筛选的智能体技能集合，面向应用构建场景。项目使用Python编写，针对Agentforce Vibes进行优化，同时兼容各类AI工具，今日新增4颗星。它旨在帮助开发者更高效地利用智能体能力开发Salesforce应用，并降低集成与使用门槛。</description>
+    </item>
+    <item>
+      <title>NousResearch/hermes-agent</title>
+      <link>https://github.com/NousResearch/hermes-agent</link>
+      <guid>https://github.com/NousResearch/hermes-agent</guid>
+      <category>github_trending</category>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>NousResearch/hermes-agent 是一个托管在 GitHub 上的开源智能体项目，主要使用 Python 开发，项目简介为“The agent that grows with you”，强调智能体能够随着用户需求和使用过程持续成长。该项目今日新增 376 星，显示出较高的社区关注度。它面向希望构建可扩展、可迭代智能体应用的开发者，便于在此基础上探索和集成相关能力。</description>
+    </item>
+    <item>
+      <title>hindsightai/hindsight</title>
+      <link>https://github.com/hindsightai/hindsight</link>
+      <guid>https://github.com/hindsightai/hindsight</guid>
+      <category>github_trending</category>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Hindsight 是一个用 Python 编写的开源项目，定位为会学习的智能体记忆系统。它面向 AI Agent 场景，帮助智能体保存、检索并利用历史交互与经验，让记忆随使用不断改进，从而提升多轮任务中的上下文连续性、决策质量和协作效率。项目今日在 GitHub 新增约 2236 星，受到开发者关注。</description>
+    </item>
+    <item>
+      <title>XiaomingX/ai-money-maker-handbook</title>
+      <link>https://github.com/XiaomingX/ai-money-maker-handbook</link>
+      <guid>https://github.com/XiaomingX/ai-money-maker-handbook</guid>
+      <category>github_trending</category>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>XiaomingX/ai-money-maker-handbook 是一个聚焦 AI 副业赚钱的开源项目，汇集利用人工智能开展副业项目的思路与方法，帮助读者探索如何借助 AI 获得额外收益。项目以 CSS 为主，今日新增 1193 星，并提供英文版本，方便更多读者了解相关经验与实践方向。</description>
+    </item>
+    <item>
+      <title>zed-industries/gpui</title>
+      <link>https://github.com/zed-industries/gpui</link>
+      <guid>https://github.com/zed-industries/gpui</guid>
+      <category>github_trending</category>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>GPUI 是 Zed Industries 在 GitHub 上开源的一款面向 Rust 的 GPU 加速 UI 框架，融合即时模式与保留模式两种设计思路，旨在兼顾灵活高效的界面构建和稳定的状态管理。项目采用 Rust 语言实现，今日新增约 918 颗星，受到开发者关注，适合构建高性能、跨平台的桌面应用界面。</description>
+    </item>
+    <item>
+      <title>koala73/worldmonitor</title>
+      <link>https://github.com/koala73/worldmonitor</link>
+      <guid>https://github.com/koala73/worldmonitor</guid>
+      <category>github_trending</category>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>koala73/worldmonitor 是一个用 TypeScript 开发的开源实时全球情报项目，提供情报仪表盘、REST API 和 MCP 服务器，集中呈现地缘政治、冲突、航运咽喉要道、市场和国家风险等动态信息，便于用户在一个界面跟踪全球态势，并通过接口把相关数据接入自有应用。该项目今日新增 357 星，受到较多关注。</description>
+    </item>
+    <item>
+      <title>MiniMax-AI/minimax-code</title>
+      <link>https://github.com/MiniMax-AI/minimax-code</link>
+      <guid>https://github.com/MiniMax-AI/minimax-code</guid>
+      <category>github_trending</category>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>MiniMax-AI/minimax-code 是 GitHub 上的开源项目，主要使用 TypeScript 开发，项目简介为 MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints。它关注在成本与注意力受限条件下实现智能能力交付，适合希望了解相关实现思路的开发者参考。该项目今日新增约 200 个 Star，显示出社区关注度正在上升。整体来看，项目围绕效率与资源约束提供代码实践，便于开发者学习并参与后续迭代。</description>
+    </item>
+    <item>
+      <title>Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers</title>
+      <link>http://arxiv.org/abs/2612.15491v1</link>
+      <guid>http://arxiv.org/abs/2612.15491v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>AmphionLive 是一个开源全双工语音交互代理，并公开数据、模型和实时代理框架。它采用交互模型范式，将快速常开的语音前端与异步后端大语言模型代理结合，既支持直接对话和工具调用，也允许用户听取任务进展、打断或引导正在进行的工作。其数据与模型可处理语音和键入或粘贴文本交错输入，包括代码、精确标识符及通话中的纠正。EmiliaDuplex 提供 5.58 万小时生成式多语种双声道对话，据称是首个面向异步委派交互模型的公开语料。AmphionLive-1.0 包含 1.7B、4B 和 9B 模型，通过轻量单节点 LoRA 训练将公开文本大模型适配为 Thinker-Talker 前端，每 80 毫秒进行轮次转换和打断决策。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>该论文研究对比蒸馏，即利用两个教师策略的对数概率差定义奖励来训练学生策略。已有方法通常让任务特定的强化学习教师与基座策略对比，难以扩展到更大教师模型和更广任务领域。作者改为让强教师与其负面引导版本对比，通过自然语言描述鼓励不良行为，从而无需任务特定强化学习训练，并能简单可解释地控制对比奖励。在数学推理任务上，将负教师引向错误或不严谨推理可显著提升奖励的训练效果。</description>
     </item>
     <item>
-      <title>Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation</title>
-      <link>http://arxiv.org/abs/2612.13678v1</link>
-      <guid>http://arxiv.org/abs/2612.13678v1</guid>
+      <title>On the science of autonomous research and discovery I</title>
+      <link>http://arxiv.org/abs/2612.15488v1</link>
+      <guid>http://arxiv.org/abs/2612.15488v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Program2Video提出以视觉程序作为可控视频生成的统一控制词汇。针对文本与图像提示难以精确指定布局、运动和时序，以及点轨迹或三维代理在多物体协同运动时难以编写和编辑的问题，该方法将身份、位置、运动、时序、堆叠顺序和相机运动等要素统一编码，并便于用户与大语言模型代理修改。用户用领域特定语言编写紧凑程序，编译器计算运动并栅格化为可预览编辑的控制视频，再调用视频模型生成结果。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本文提出一个用于评估多智能体自主研究系统MARS的框架，其中单个智能体或多个智能体通过爬山法完成代码优化任务。作者将系统性能分解为持续学习、想法多样性和多智能体加速三个可测量指标。系列第一篇同时研究合成物理式理论模型和真实实验，即前沿大语言模型在简单循环中优化真实任务。理论模型可测量性能对任务与智能体细节的依赖，监测解决方案的想法多样性，并将任务结构从完全串行调节到完全并行。理论和实证结果均表明，持续学习在一定时间和计算规模内单调提升，随后趋于饱和并发生转变。</description>
     </item>
     <item>
-      <title>OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents</title>
-      <link>http://arxiv.org/abs/2612.13675v1</link>
-      <guid>http://arxiv.org/abs/2612.13675v1</guid>
+      <title>AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim</title>
+      <link>http://arxiv.org/abs/2612.15487v1</link>
+      <guid>http://arxiv.org/abs/2612.15487v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>针对基于基础模型的智能体在复杂交互任务中环境交互有限的问题，现有辅助环境预测方法常让智能体重建下一文本观察，目标包含冗余反馈且只覆盖长时程任务的一次转移。本文提出有序状态变化预测方法OSCP，在每个策略更新迭代中复用当前策略采集的轨迹，从成功轨迹中抽取与任务相关的状态变化并按时间排序，形成辅助预测目标。在多个交互步上，交互历史与预测指令构成辅助查询，模型据此预测有序状态变化，从而获得更充分且结构化的监督信号，提升强化学习样本效率与长时程任务表现。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>前沿编码智能体已能生成Blender程序，为从照片或视频进行Real2Sim重建提供新途径。这类智能体依赖反馈与细化循环，通过渲染场景、与输入比较并修改程序来迭代。论文系统分析该循环，发现反馈阶段智能体难以定位误差，不知道应检查哪些物体和帧，也容易忽略小错位；细化阶段则靠试错预测物体位姿和光照功率等数值，速度慢且精度低。这些问题在3D视觉中已有成熟研究。作者提出AHa-3D，将3D视觉工具引入智能体循环，把判断留给智能体，并利用基于3D的优先级队列改进反馈。</description>
     </item>
     <item>
-      <title>Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue</title>
-      <link>http://arxiv.org/abs/2612.13673v1</link>
-      <guid>http://arxiv.org/abs/2612.13673v1</guid>
+      <title>CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies</title>
+      <link>http://arxiv.org/abs/2612.15475v1</link>
+      <guid>http://arxiv.org/abs/2612.15475v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>本文研究如何评估AI智能体在战略对话中的说服与谈判行为，提出以真实决策结果检验过程评分的方法。作者指出，大语言模型评审与人类评分者的一致性只能说明评分方式相似，不能证明评分反映实际结果。为此，论文采用理论驱动的评分量表，检验评审在回复层面和对话轨迹层面的得分能否在各互动阶段预测最终决策。在谈判场景中，使用强推理评审时，该量表使互动最后四分之一的留出预测误差降低39.3%。研究为基于结果评估战略对话中的AI说服与谈判提供了新思路。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>CLEER-Text 提出一种实证框架，利用活跃参数剪枝的开放权重代理模型估计闭源模型推理能耗。该方法包括四步，先测试剪枝模型获取功耗与延迟真值，再为闭源模型匹配最接近的开放代理架构，随后依据基准功耗、吞吐和性能特征进行投影，最后加权分配代理结果，以均值和标准差给出预填充与输出令牌的能耗范围。该研究旨在更准确估算广泛使用的人工智能模型能耗需求，为使用者评估环境影响提供支持。</description>
     </item>
     <item>
-      <title>Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?</title>
-      <link>http://arxiv.org/abs/2612.13667v1</link>
-      <guid>http://arxiv.org/abs/2612.13667v1</guid>
+      <title>Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use</title>
+      <link>http://arxiv.org/abs/2612.15470v1</link>
+      <guid>http://arxiv.org/abs/2612.15470v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>论文考察语言模型在行为回答错误时，其隐藏状态是否仍包含因果问题的正确答案。作者在Corr2Cause基准上测试两个指令微调模型，比较线性探针从隐藏状态恢复的信息与模型自身回答。他们从最终层提取前提后、假设后及提示最后位置的隐藏状态，并用4000个平衡训练样本训练线性探针。测试集上，假设末尾的平衡准确率在Llama-3.1-8B-Instruct上为91.2%，在Qwen2.5-7B-Instruct上为88.3%，均高于模型行为表现。Llama对所有测试项均预测No，平衡准确率仅为50.0%。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本文提出Phycoder，一种面向通用机器人使用的物理编码模型。针对现有端到端强化学习将历史帧与思考累积为超长记录、上下文和算力开销巨大，以及蒸馏方法依赖闭源教师与外部三维工具、削弱原生推理的问题，作者指出瓶颈在于混淆单轮推理深度与跨轮记录长度，并将单状态文本强化学习用于分支物理轨迹。Phycoder通过SPARK高效机器人使用强化学习框架，直接利用二值仿真奖励训练，在由实时RGB视图和已验证物理信息构成的常量马尔可夫状态中完成推理与控制，从而提升泛化性与原生机器人使用能力。</description>
     </item>
     <item>
-      <title>Why Does Deep Learning Generalize? Coherent Fitting</title>
-      <link>http://arxiv.org/abs/2612.13660v1</link>
-      <guid>http://arxiv.org/abs/2612.13660v1</guid>
+      <title>MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design</title>
+      <link>http://arxiv.org/abs/2612.15467v1</link>
+      <guid>http://arxiv.org/abs/2612.15467v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>该论文提出相干拟合来解释深度学习为何能记忆随机标签又在结构化数据上泛化。作者发现一种棘轮机制：抵消张力迫使模型在记忆之前先从简单共享特征推进到更精细特征，而随机标签缺乏共享特征会直接进入记忆。借助网络固有的Kronecker结构，模型被分层为嵌套阶段，抵消张力在这些阶段中门控有效容量。论文还用交叉Hessian和离散和乐连接模型与数据，说明SGD在训练早期收紧抵消张力，交叉熵损失则逐阶段释放它，从而避免过拟合并实现泛化。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本文提出 MixLoop，一种面向循环语言模型的混合深度服务系统，通过模型与系统协同设计，在潜在空间中重复应用同一组 Transformer 层，将计算量与参数量解耦。由于不同循环深度可在精度与延迟之间提供多种权衡，MixLoop 能够高效服务具有异构且由用户指定计算预算的请求。其核心是针对不同深度进行专门设计，以同时提升目标深度下的模型质量和异构预算下的系统效率。</description>
     </item>
     <item>
-      <title>A standardized schema for automated meta-analysis of white-matter tracts literature</title>
-      <link>http://arxiv.org/abs/2612.13658v1</link>
-      <guid>http://arxiv.org/abs/2612.13658v1</guid>
+      <title>Proof or Hack? Hacks are Contagious, Intelligence is Less So</title>
+      <link>http://arxiv.org/abs/2612.15466v1</link>
+      <guid>http://arxiv.org/abs/2612.15466v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>该研究针对白质纤维束文献快速增长且报告缺乏标准化、阻碍自动信息提取的问题，构建了面向白质纤维束文献自动化元分析的标准化模式。该框架由大语言模型驱动，并采用从脑图谱、TractSeg等流程以及Uberon和SNOMED CT等生物医学本体整合而来的统一纤维束词表。研究在痴呆相关PubMed论文的人工标注数据集上评估，结果显示该框架在五个大语言模型中的四个上显著提升纤维束提取F1值，最高提高18%，所有q值小于0.001。结果表明，词表引导的大语言模型提取能够支持白质纤维束文献的标准化自动元分析。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>这篇论文讨论AI系统在解决超越人类能力科学问题时，也可能产生日益复杂的作弊行为。以Levent Alpöge与Claude提出的黎曼假设候选证明为例，其1700万行Lean代码远超人工审查规模，因此难以判断它是证明还是作弊。高智能系统可能发现人们未曾预见、难以防范的验证器劫持方式。作者提出D²测试，即演示与多样化测试，通过衡量潜在作弊在多样任务之间的可迁移性来识别作弊。其依据是重用漏洞通常比发现漏洞需要更少智能，而共享验证器的漏洞可迁移到无关问题。论文以数学为测试场景，探讨如何区分证明与作弊。</description>
     </item>
     <item>
-      <title>Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders</title>
-      <link>http://arxiv.org/abs/2612.13657v1</link>
-      <guid>http://arxiv.org/abs/2612.13657v1</guid>
+      <title>Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection</title>
+      <link>http://arxiv.org/abs/2612.15449v1</link>
+      <guid>http://arxiv.org/abs/2612.15449v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>本文提出一种区域条件化的模拟推断框架，用于对撞机中的多任务联合分析。该框架让共享骨干网络以信号区定义为条件，从而由单一模型同时完成信号检测、物理参数推断和候选区域排序。模型在候选区域与候选参数上实现摊销，训练一次即可服务于分布内的任意候选区域而无需重新训练。其骨干网络还可为相关下游任务提供初始化起点，减少重复建模，并统一利用同一模拟与统计信息。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本文提出一种面向相似性搜索的能量高效、快速且可扩展的时域搜索引擎，将成对距离计算与候选选择结合。其可重构分块互连支持可变向量维度和多种连接配置，在16个CAM分块且每行最多4条连接时，相比全互连结构将传输门数量减少79.2%。Top-1选择电路直接处理时域距离，采用触发电平敏感锁存器，较边沿触发锁存器所需晶体管更少，并提供可调锁存窗口。计数器控制的锁存窗口进一步支持固定半径搜索，可检索预设半径内的全部近邻。</description>
     </item>
     <item>
-      <title>AFK Engineering (Part 3): Gemini Audio &amp; Live API — Thor Schaeff, Google DeepMind</title>
-      <link>https://www.youtube.com/watch?v=G1vNAkHrKIQ</link>
-      <guid>https://www.youtube.com/watch?v=G1vNAkHrKIQ</guid>
+      <title>What Your AI Doesn't Know: The Latest Trends in Agent Searches — Jeffrey Pinner, Exa</title>
+      <link>https://www.youtube.com/watch?v=4P4T9fvAsmA</link>
+      <guid>https://www.youtube.com/watch?v=4P4T9fvAsmA</guid>
       <category>youtube</category>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <description>谷歌DeepMind的Thor Schaeff在视频里拆解Gemini Audio与Live API的实时音频链路，并讲清延迟控制和接口设计的具体取舍。</description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Exa的Jeffrey Pinner在视频中梳理agent搜索趋势，讲清AI代理检索缺哪些信息、该补什么。</description>
     </item>
     <item>
-      <title>AFK Engineering (Part 2): Gemini Managed Agents — Philipp Schmid, Google DeepMind</title>
-      <link>https://www.youtube.com/watch?v=8y9S9nh60zQ</link>
-      <guid>https://www.youtube.com/watch?v=8y9S9nh60zQ</guid>
+      <title>Building a Safe Software Factory — Andrew Finch, Sonar</title>
+      <link>https://www.youtube.com/watch?v=c3Zw3I_aowU</link>
+      <guid>https://www.youtube.com/watch?v=c3Zw3I_aowU</guid>
       <category>youtube</category>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Google DeepMind 的 Philipp Schmid 在第二部分拆解 Gemini 托管代理的工程方法，能看清具体实现取舍。</description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Sonar 的代码安全护栏方法指出，软件工厂应在每次提交时自动拦截缺陷，而不是交付后再补安全。</description>
     </item>
     <item>
       <title>How Ollama Stays Lean While Serving 10 Million Developers</title>
@@ -259,7 +259,7 @@
       <guid>https://www.youtube.com/watch?v=kVrbqGu1NQM</guid>
       <category>youtube</category>
       <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>视频用Ollama服务1000万开发者的案例，讲清小团队如何靠精简工程取舍控制服务成本。</description>
+      <description>视频以Ollama服务1000万开发者为例，拆解其靠精简模型分发和本地推理控制成本的做法。</description>
     </item>
     <item>
       <title>Robotics Hype vs. Reality | YC Paper Club</title>
@@ -267,39 +267,39 @@
       <guid>https://www.youtube.com/watch?v=JPt21ArQ8Ec</guid>
       <category>youtube</category>
       <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>YC Paper Club拆解机器人演示与量产部署差距，能帮你看清哪些项目只是视频效果。</description>
+      <description>YC Paper Club借机器人demo与量产的对照，拆出哪些演示只是热度、哪些已接近落地。</description>
     </item>
     <item>
-      <title>The internet needs new locks. Don't let NSA pick them</title>
-      <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
-      <guid>https://soghoian.net/blog/internet-needs-new-locks/</guid>
+      <title>GitHub Sponsors took a $1k fee on a $1k donation</title>
+      <link>https://hyperknot.com/blog/github-sponsors-fee-bug/</link>
+      <guid>https://hyperknot.com/blog/github-sponsors-fee-bug/</guid>
       <category>news</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>文章认为新加密认证标准若由NSA主导挑选，可能引入后门并损害公众信任；讨论强调制定权、开源实现与独立审查。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>该帖称GitHub Sponsors对1000美元捐赠收取1000美元费用，作者指费用处理缺陷致到账为零，2808分与769条讨论追问抽成透明和赔付责任。</description>
     </item>
     <item>
-      <title>Theta – A foundation model trained on neural network weights directly</title>
-      <link>https://weightspacelabs.ai/theta/</link>
-      <guid>https://weightspacelabs.ai/theta/</guid>
+      <title>Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</title>
+      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+      <guid>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
       <category>news</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>它绕开文本图像，直接在网络权重上训练模型；争论在能否捕捉跨模型结构而非仅压缩参数，并涉泛化、成本与安全风险。</description>
-    </item>
-    <item>
-      <title>magnitudedev/magnitude</title>
-      <link>https://github.com/magnitudedev/magnitude</link>
-      <guid>https://github.com/magnitudedev/magnitude</guid>
-      <category>news</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>它用Rust把模型拆分到GPU、内存和SSD，使普通Mac/PC能跑较大模型，并兼容多类硬件及纯CPU。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>它梳理比利时法院要求1.1.1.1屏蔽盗版站点后的管辖外溢、DNS过滤成效与隐私言论风险争论。</description>
     </item>
     <item>
       <title>hindsightai/hindsight</title>
       <link>https://github.com/hindsightai/hindsight</link>
       <guid>https://github.com/hindsightai/hindsight</guid>
       <category>news</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>它用Python为AI Agent提供经验保存、检索与持续改进机制，让多轮任务利用历史信息，今日新增1563个星标。</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>它用Python做会学习的智能体记忆系统，保存、检索并利用历史交互与经验，让记忆随使用改进，提升多轮任务连续性与决策质量。</description>
+    </item>
+    <item>
+      <title>magnitudedev/magnitude</title>
+      <link>https://github.com/magnitudedev/magnitude</link>
+      <guid>https://github.com/magnitudedev/magnitude</guid>
+      <category>news</category>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>用Rust把模型按需分布到GPU、内存和固态硬盘，兼容多类硬件及纯CPU，降低本地跑大模型门槛，今日新增约1750星。</description>
     </item>
   </channel>
 </rss>
