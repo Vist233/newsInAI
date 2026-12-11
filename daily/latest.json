@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-11",
-  "summary": "今天：GitHub Sponsors 对一笔1000美元的捐赠收取1000美元费用，作者称这笔捐赠实际到账为零。 DeepSeek 据报寻求在上海IPO，目标估值为2500亿美元。 Google 发布 Gemini Transcribe 1。 mksglu/context-mode 用沙盒和 SQLite FTS5 搜索管理工具结果，使上下文中的字节数减少约99%。 Cloudflare 因比利时法院要求公共 DNS 解析器 1.1.1.1 配合屏蔽盗版站点，选择在比利时撤出该服务。 转向：GitLab 向所有实例推送提示注入的讨论，对照 mksglu/context-mode 把工具输出隔离在编码代理上下文窗口之外、用沙盒和 SQLite FTS5 按需检索的做法，工具结果进入上下文的处理从直接暴露转向隔离。工具输出隔离与按需检索变多，上下文管理从默认把结果塞进窗口转向默认不进窗口。 对你：把 Pi 的工具调用输出改走 mksglu/context-mode 的沙盒 + SQLite FTS5 搜索路径，跑同一组工具调用命令做接入前后 A/B，记录上下文字节数并以约 99% 降幅作为回归指标。",
+  "date": "2026-12-12",
+  "summary": "",
   "movie": {
-    "title": "Zodiac",
-    "year": 2007,
-    "director": "David Fincher",
-    "reason": "讲证据链与偏执式核验，适合信息过载时看",
+    "title": "Moneyball",
+    "year": 2011,
+    "director": "Bennett Miller",
+    "reason": "旧评价体系失灵时，怎么用证据重新决定下注",
     "tags": [
       "film"
     ],
     "image_url": ""
   },
   "book": {
-    "title": "The Craft of Research",
-    "author": "Wayne C. Booth 等",
-    "chapter": "Making Good Arguments",
-    "reason": "论点、理由、证据、反驳拆成可检查的结构",
+    "title": "Thinking in Systems",
+    "author": "Donella H. Meadows",
+    "chapter": "Chapter 1: The Basics",
+    "reason": "先看反馈回路与延迟，再谈单变量优化",
     "tags": [
       "book"
     ]
@@ -27,10 +27,10 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "published": "2026-12-10T12:11:35+00:00",
-      "summary": "Hacker News 上围绕 GitHub Sponsors 向一笔 1000 美元捐赠收取 1000 美元费用的帖子引发热议，该讨论指向一篇博客，作者称平台疑似因费用处理缺陷导致这笔捐赠实际到账为零。帖子获得 2808 分和 769 条评论，社区重点讨论平台抽成透明度、支付处理机制、开发者赞助体验以及错误扣费后的赔付责任。",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "published": "2026-12-11T12:28:05+00:00",
+      "summary": "这条Hacker News讨论围绕一篇质疑Anthropic CEO Dario Amodei借TRACE Act打压开放大模型的文章展开，帖子获得1722分和844条评论。争议集中在法案是否会被用于监管俘获、抬高开源模型合规成本，以及安全论证与开源创新之间的冲突。支持者强调需要防范模型滥用，反对者则担心封闭实验室借政策巩固优势。讨论还涉及Anthropic的公开立场、开源社区的应对方式，以及立法措辞可能带来的寒蝉效应。",
       "raw_text": "",
       "categories": [
         "hn"
@@ -44,10 +44,10 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "published": "2026-12-10T10:10:33+00:00",
-      "summary": "这篇 Hacker News 讨论围绕 Cloudflare 因比利时法院要求其公共 DNS 解析器 1.1.1.1 配合屏蔽盗版站点而选择在当地撤出服务展开。评论关注司法管辖对全球 DNS 基础设施的溢出影响、DNS 过滤是否有效、隐私与言论自由风险，以及用户转向其他解析器或 VPN 的可行性，并争论 Cloudflare 是规避审查还是被迫自保。",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "published": "2026-12-11T05:00:21+00:00",
+      "summary": "Hacker News 上题为“Is your son an open source AI hacker?”的讨论获得1078分和187条评论。帖子用带讽刺意味的标题，聚焦年轻人使用开源AI工具时被家长、学校或平台误判为黑客的风险，并延伸到本地部署模型、安全边界、证书信任、隐私保护与监管尺度。评论区围绕开源是否降低滥用门槛、责任应如何归属、安全焦虑是否导致过度反应，以及域名所暗示的信任机制问题展开争论，反映出技术社区对开源AI治理和公众认知落差的关注。",
       "raw_text": "",
       "categories": [
         "hn"
@@ -61,10 +61,10 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "published": "2026-12-10T12:50:21+00:00",
-      "summary": "Hacker News 上关于 Qwen 团队开源项目 Qwen-SVG 的讨论获得 596 分和 82 条评论。社区主要关注该模型从文本生成可编辑 SVG 图形的效果，讨论其输出质量、代码可读性和在实际设计流程中的可用性，并比较它与现有图像生成模型及闭源方案的差异。评论也提到开源模型降低矢量图生成门槛的潜力，同时提醒复杂图形一致性、评测方式和部署成本仍需检验。整体氛围积极但审慎，强调应结合更多案例判断泛化能力。",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "published": "2026-12-11T18:57:48+00:00",
+      "summary": "Hacker News 上关于 OpenAI 发布 GPT-6.3 Astra 的讨论帖获得 869 分和 496 条评论，链接指向 OpenAI 官方介绍页面。讨论主要围绕新模型的能力边界、与上一代产品的差异、实际应用效果、安全与可靠性、基准评测的可信度以及成本和可及性展开。社区一方面关注其潜在技术进展，另一方面也质疑官方叙事和评测透明度，整体呈现出技术乐观与审慎评估并存的氛围。",
       "raw_text": "",
       "categories": [
         "hn"
@@ -78,10 +78,10 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Worst Car Rental Ever",
-      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
-      "published": "2026-12-10T19:44:36+00:00",
-      "summary": "这篇 Hacker News 讨论围绕一篇题为《Worst Car Rental Ever》的文章展开，作者讲述了一次极其糟糕的租车经历，涉及预订、取车和客服等环节的混乱。帖子获得 476 分和 231 条评论，社区成员分享类似遭遇，并讨论租车公司的流程设计、自动化系统缺陷、消费者权益以及企业处理问题的方式。讨论也延伸到技术系统失灵时普通用户如何维权，以及服务行业在效率与人工支持之间如何取舍。",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "published": "2026-12-11T08:57:01+00:00",
+      "summary": "Hacker News 上关于 OpenFace 的讨论介绍了一个面向开源 AI 模型的永久归档项目，目标是让模型长期可访问、可复现，减少因链接失效或平台变动造成的丢失。帖子获得 823 分和 165 条评论，讨论集中在托管成本、许可协议、版本管理、模型体积、治理机制和可持续维护等现实问题，也反映出社区对开源模型基础设施长期稳定性的关注。",
       "raw_text": "",
       "categories": [
         "hn"
@@ -95,10 +95,10 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "published": "2026-12-10T17:17:34+00:00",
-      "summary": "Hacker News 上围绕 Google 发布的 Gemini Transcribe 1 展开讨论，帖子获得 347 分和 204 条评论。参与者关注该模型在语音转写准确性、多语言支持、长音频处理、延迟与成本方面的表现，并比较其与现有转写服务及开源方案的差异。评论还讨论 API 可用性、隐私合规和实际工作流集成，以及基准测试能否反映真实场景。整体来看，讨论既肯定 Gemini 模型的能力，也对其可靠性、定价和部署限制提出疑问。",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "published": "2026-12-11T08:17:03+00:00",
+      "summary": "Hacker News 上这篇讨论围绕一篇题为《Compromising Global Passport, Visa and Immigration Systems》的文章展开，帖子获得447分和160条评论。文章以“边境上帝模式”为线索，介绍全球护照、签证与移民系统中可能被攻破的安全问题。评论者关注漏洞的实际影响、披露方式、政府系统供应链风险以及边境管控技术过度集中带来的隐患。",
       "raw_text": "",
       "categories": [
         "hn"
@@ -112,10 +112,10 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-      "published": "2026-12-10T19:11:45+00:00",
-      "summary": "这段 Hacker News 讨论聚焦于 DeepSeek 据报寻求在上海 IPO 并争取 2500 亿美元估值。帖子获得 315 分和 185 条评论，说明社区对 DeepSeek 的商业化前景、超高估值是否合理、上市时机、开源模型公司如何盈利，以及中美科技竞争和监管环境等问题兴趣浓厚。评论中既有对上海资本市场能否支撑该估值的疑问，也有对 DeepSeek 技术实力与增长空间的讨论。",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "published": "2026-12-11T18:09:45+00:00",
+      "summary": "安全研究者 MSNightmare 据报去世，他曾披露 14 个 Windows 零日漏洞。Hacker News 上相关讨论获得 388 分和 187 条评论，用户主要表达震惊与哀悼，回顾其漏洞披露工作及对安全社区的影响，并讨论研究者心理健康、披露风险、消息核实和后续影响。",
       "raw_text": "",
       "categories": [
         "hn"
@@ -129,10 +129,10 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Private equity is making pet care worse, vets and owners say",
-      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
-      "published": "2026-12-10T18:25:25+00:00",
-      "summary": "Hacker News上讨论了一篇伯克利赛德报道，称私募股权收购兽医诊所后，宠物医疗质量变差。该帖获得287分和240条评论。评论者从盈利压力、过度诊疗、价格上涨、兽医自主权下降和行业整合等角度展开争论，有人认为资本提高了效率，也有人担心短期利润目标损害动物福利和医患信任。",
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "published": "2026-12-11T13:13:34+00:00",
+      "summary": "Hacker News 上题为“A Statement from Cryptography Researchers”的讨论获得296分和75条评论，围绕密码学研究人员的公开声明展开。评论者关注声明的发布背景、核心主张与签名者范围，并讨论其对人工智能安全、密码学研究和相关政策制定的影响，也有人质疑声明的实际约束力和可操作性。整体讨论既梳理技术要点，也延伸至学术共同体如何就公共议题表态。",
       "raw_text": "",
       "categories": [
         "hn"
@@ -146,10 +146,10 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "published": "2026-12-10T20:13:06+00:00",
-      "summary": "Hacker News 上围绕 GitLab 向所有实例推送提示注入展开讨论。文章称该操作可能借 AI 助手对项目内容的处理方式，让恶意指令随更新进入各实例，引发对软件供应链、AI 工具权限边界和代码托管平台信任模型的担忧。评论关注实际影响范围、检测与缓解措施、是否应默认启用相关 AI 功能，以及平台应如何审计自动推送内容。该帖获得 270 分和 135 条评论。",
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "published": "2026-12-11T18:53:40+00:00",
+      "summary": "Hacker News 上正在讨论 Jank 项目更名为 ClojureNative 的消息，相关博客链接为 https://jank-lang.org/blog/2026-12-11-clojurenative/。该帖获得 211 分和 40 条评论。讨论主要围绕更名原因、项目与 Clojure 生态的关系，以及新名称是否更清晰、能否吸引更多 Clojure 开发者展开，同时也涉及更名后文档更新、社区认知和迁移成本等实际问题。",
       "raw_text": "",
       "categories": [
         "hn"
@@ -163,10 +163,10 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "published": "2026-12-10T14:04:16+00:00",
-      "summary": "Hacker News 上围绕 DeepMind 的 AlphaFold Kinome 展开讨论，主题是用 AlphaFold 绘制激酶家族内部连接，理解细胞信号网络和内部布线。评论关注结构预测对激酶构象、相互作用和药物发现的价值，也指出静态结构、复合物预测与功能验证的局限，强调实验数据和开放合作仍不可替代。该帖获得249分和39条评论。",
+      "title": "IBM banning communications about HashiCorp incident",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "published": "2026-12-11T20:17:24+00:00",
+      "summary": "这条Hacker News讨论围绕IBM据称禁止就HashiCorp相关事件进行沟通展开，并引用Gergely Orosz的推文作为线索。帖子获得198分和56条评论，社区主要关注企业在收购HashiCorp后如何管理信息披露、限制员工和社区发声是否会影响开源项目信任，以及事故沟通透明度和危机处理边界。有人担忧封口式做法会加剧外界猜测，也有人认为在法律与合规压力下公司需要统一口径。整体反映开发者对企业沟通管控与开源治理之间张力的关注。",
       "raw_text": "",
       "categories": [
         "hn"
@@ -180,10 +180,10 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "published": "2026-12-10T20:01:47+00:00",
-      "summary": "这条 Hacker News 讨论围绕 Nick Alexander 的文章《Attention really is all you need》展开，获得 185 分和 77 条评论。文章标题呼应 Transformer 论文，引发评论者争论注意力机制是否真是模型成功的核心，还是需要结合 MLP、残差连接、归一化和大规模训练等因素理解。讨论还涉及论文命名对研究叙事的影响、注意力机制的可解释性与表达能力，以及它在效率和实际应用中的边界。整体上，评论既肯定注意力架构的重要性，也提醒不要忽略其他关键组件和工程条件。",
+      "title": "What insurance claims say about Waymo safety",
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "published": "2026-12-11T18:51:46+00:00",
+      "summary": "Hacker News 上围绕 Swiss Re 发布的 Waymo 安全性与保险索赔分析展开讨论，帖子获 164 分和 155 条评论。讨论聚焦 Waymo 自动驾驶车辆的事故理赔数据能否支持其更安全的结论，涉及数据口径、与人类驾驶对比、责任认定、保险定价和监管影响等。部分评论质疑样本与统计方法，也有人认为保险业视角为自动驾驶安全评估提供了新证据。",
       "raw_text": "",
       "categories": [
         "hn"
@@ -197,13 +197,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "published": "2026-12-11",
-      "summary": "LangBot 是一个基于 Python 的开源项目，目标是让 AI 智能体真正在聊天对话里完成工作。它提供工作流、Agent、知识库编排和插件系统，可将机器人接入 Discord、Slack、LINE、Telegram、企业微信、企微智能机器人、公众号、飞书、钉钉、QQ、Matrix 等平台，并集成 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi 等模型与工具。项目今日新增 845 星，适合构建多平台对话机器人和智能助手。",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "published": "2026-12-12",
+      "summary": "mksglu/context-mode 是一个用 JavaScript 开发的开源本地插件，帮助编程智能体把工具输出隔离在上下文窗口之外，通过沙箱与 SQLite FTS5 搜索按需检索，从而显著减少上下文占用，官方称可降低约 99% 的字节量。它兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等十余种智能体，免费使用且不收集遥测数据。",
       "raw_text": "",
       "categories": [
-        "Python"
+        "JavaScript"
       ],
       "priority": "normal",
       "image_url": "",
@@ -214,13 +214,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "published": "2026-12-11",
-      "summary": "magnitudedev/magnitude 是一个用 Rust 编写的开源推理引擎，核心思路是把模型按需分布到 GPU、内存和固态硬盘中，让原本难以在本地运行的模型也能在日常 Mac 和 PC 上跑起来。项目兼容 Apple Silicon、NVIDIA、AMD、Intel 等硬件，也支持纯 CPU 环境，降低了本地部署大模型的门槛。今日新增约 1750 星，受到较多关注。",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "published": "2026-12-12",
+      "summary": "cloudflare/security-audit-skill 是一个用 JavaScript 编写的开源项目，面向编码代理提供多阶段安全审计能力。它将审计流程拆分为多个阶段，并把发现整理为可机器读取的结果，同时强调通过独立验证提升结论可信度。项目今日新增 453 星，说明其在自动化安全审计与代理工作流社区中受到关注，适合希望将安全审计嵌入编码代理流程的开发者了解和使用。",
       "raw_text": "",
       "categories": [
-        "Rust"
+        "JavaScript"
       ],
       "priority": "normal",
       "image_url": "",
@@ -231,13 +231,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "published": "2026-12-11",
-      "summary": "mksglu/context-mode 是一个免费本地 JavaScript 插件，旨在把工具输出隔离在编码代理的上下文窗口之外。它通过沙盒和 SQLite FTS5 搜索管理工具结果，使上下文中的字节数减少约 99%。项目兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 种代理，并且不收集遥测数据。今日新增 438 星。",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "published": "2026-12-12",
+      "summary": "LangBot 是一个基于 Python 的开源 AI 智能体项目，主打让 AI 在对话里真正干活。它支持工作流、Agent、知识库编排和插件系统，可接入 Discord、Slack、LINE、Telegram、企业微信、企微智能机器人、公众号、飞书、钉钉、QQ、Matrix 等聊天平台，并集成 ChatGPT、GPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw、hermes agent、Multica 等模型与工具。项目今日新增 1555 星，适合构建跨平台对话式 AI 应用。",
       "raw_text": "",
       "categories": [
-        "JavaScript"
+        "Python"
       ],
       "priority": "normal",
       "image_url": "",
@@ -248,13 +248,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "forcedotcom/sf-skills",
-      "url": "https://github.com/forcedotcom/sf-skills",
-      "published": "2026-12-11",
-      "summary": "这个GitHub开源项目由Salesforce维护，提供一套经过筛选的智能体技能集合，面向应用构建场景。项目使用Python编写，针对Agentforce Vibes进行优化，同时兼容各类AI工具，今日新增4颗星。它旨在帮助开发者更高效地利用智能体能力开发Salesforce应用，并降低集成与使用门槛。",
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "published": "2026-12-12",
+      "summary": "koala73/worldmonitor 是一个使用 TypeScript 开发的开源实时全球情报仪表盘项目，同时提供 REST API 与 MCP server。它面向地缘政治与风险监测场景，汇集实时地缘政治动态、冲突信息、航运咽喉要道、市场变化和国家风险等数据，帮助用户通过可视化界面与接口快速获取全球态势。项目今日新增 673 星，体现出较高关注度。",
       "raw_text": "",
       "categories": [
-        "Python"
+        "TypeScript"
       ],
       "priority": "normal",
       "image_url": "",
@@ -265,10 +265,10 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "published": "2026-12-11",
-      "summary": "NousResearch/hermes-agent 是一个托管在 GitHub 上的开源智能体项目，主要使用 Python 开发，项目简介为“The agent that grows with you”，强调智能体能够随着用户需求和使用过程持续成长。该项目今日新增 376 星，显示出较高的社区关注度。它面向希望构建可扩展、可迭代智能体应用的开发者，便于在此基础上探索和集成相关能力。",
+      "title": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "published": "2026-12-12",
+      "summary": "khazix-skills是数字生命卡兹克开源的AI技能合集，采用Python实现，汇集agent-cast多模型协作、leader、storage-analyzer、aihot、neat-freak、hv-analysis和khazix-writer等实用技能，面向Claude Code、Codex以及40多个智能体使用。项目今日新增175星，关注度较高，适合希望扩展智能体能力、搭建多模型协作流程的开发者参考和复用。",
       "raw_text": "",
       "categories": [
         "Python"
@@ -284,8 +284,8 @@
       "source_name": "GitHub Trending",
       "title": "hindsightai/hindsight",
       "url": "https://github.com/hindsightai/hindsight",
-      "published": "2026-12-11",
-      "summary": "Hindsight 是一个用 Python 编写的开源项目，定位为会学习的智能体记忆系统。它面向 AI Agent 场景，帮助智能体保存、检索并利用历史交互与经验，让记忆随使用不断改进，从而提升多轮任务中的上下文连续性、决策质量和协作效率。项目今日在 GitHub 新增约 2236 星，受到开发者关注。",
+      "published": "2026-12-12",
+      "summary": "hindsightai/hindsight 是一个用 Python 编写的 GitHub 开源项目，项目名为 Hindsight，定位为能够学习的智能体记忆系统。它面向 AI Agent 场景，帮助智能体保存和利用历史交互信息，并从经验中持续改进记忆能力。项目简介强调 Agent Memory That Learns，即让智能体记忆不只停留在存储层面，还能随使用过程不断学习。该项目今日新增 1288 星，受到开发者社区较多关注，适合研究智能体记忆、长期上下文管理和经验复用的人群了解与试用。",
       "raw_text": "",
       "categories": [
         "Python"
@@ -299,13 +299,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "XiaomingX/ai-money-maker-handbook",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "published": "2026-12-11",
-      "summary": "XiaomingX/ai-money-maker-handbook 是一个聚焦 AI 副业赚钱的开源项目，汇集利用人工智能开展副业项目的思路与方法，帮助读者探索如何借助 AI 获得额外收益。项目以 CSS 为主，今日新增 1193 星，并提供英文版本，方便更多读者了解相关经验与实践方向。",
+      "title": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "published": "2026-12-12",
+      "summary": "forcedotcom/sf-skills 是 Salesforce 在 GitHub 上开源的一套精选智能体技能集合，主要使用 Python 编写，旨在帮助开发者构建应用。该项目针对 Agentforce Vibes 进行了优化，同时兼容各类 AI 工具，今日新增 213 个星标，适合关注 Salesforce 应用开发与智能体工作流的开发者了解和使用。",
       "raw_text": "",
       "categories": [
-        "CSS"
+        "Python"
       ],
       "priority": "normal",
       "image_url": "",
@@ -316,13 +316,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "published": "2026-12-11",
-      "summary": "GPUI 是 Zed Industries 在 GitHub 上开源的一款面向 Rust 的 GPU 加速 UI 框架，融合即时模式与保留模式两种设计思路，旨在兼顾灵活高效的界面构建和稳定的状态管理。项目采用 Rust 语言实现，今日新增约 918 颗星，受到开发者关注，适合构建高性能、跨平台的桌面应用界面。",
+      "title": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "published": "2026-12-12",
+      "summary": "MiniMax Code 是 MiniMax AI 在 GitHub 上开源的 TypeScript 项目，围绕在成本与注意力约束下交付智能这一目标展开，适合关注高效推理与资源受限场景的开发者了解。项目今日新增 413 星，说明其近期受到社区较多关注。该摘要概括了项目定位、技术语言和热度表现，便于读者快速判断是否值得进一步查看仓库。",
       "raw_text": "",
       "categories": [
-        "Rust"
+        "TypeScript"
       ],
       "priority": "normal",
       "image_url": "",
@@ -333,13 +333,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "published": "2026-12-11",
-      "summary": "koala73/worldmonitor 是一个用 TypeScript 开发的开源实时全球情报项目，提供情报仪表盘、REST API 和 MCP 服务器，集中呈现地缘政治、冲突、航运咽喉要道、市场和国家风险等动态信息，便于用户在一个界面跟踪全球态势，并通过接口把相关数据接入自有应用。该项目今日新增 357 星，受到较多关注。",
+      "title": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "published": "2026-12-12",
+      "summary": "PraisonAI 是一个完全离线运行的开源 Python 智能体框架，面向高度监管团队以及希望在本机使用 AI 的个人用户，强调私有化部署与数据可控。项目今日新增 24 个 Star，适合对隐私和合规要求较高的场景。",
       "raw_text": "",
       "categories": [
-        "TypeScript"
+        "Python"
       ],
       "priority": "normal",
       "image_url": "",
@@ -350,13 +350,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "MiniMax-AI/minimax-code",
-      "url": "https://github.com/MiniMax-AI/minimax-code",
-      "published": "2026-12-11",
-      "summary": "MiniMax-AI/minimax-code 是 GitHub 上的开源项目，主要使用 TypeScript 开发，项目简介为 MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints。它关注在成本与注意力受限条件下实现智能能力交付，适合希望了解相关实现思路的开发者参考。该项目今日新增约 200 个 Star，显示出社区关注度正在上升。整体来看，项目围绕效率与资源约束提供代码实践，便于开发者学习并参与后续迭代。",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "published": "2026-12-12",
+      "summary": "DietrichGebert/ponytail 是一个用 JavaScript 编写的 GitHub 开源项目，今日新增 645 颗星。它让 AI agent 像房间里最懒的资深开发者一样思考，倡导最好的代码就是从未写过的代码。项目以轻松幽默的方式提醒开发者减少不必要实现，优先复用已有能力，避免过度设计，从而让 AI 编程助手在生成代码前先判断是否真的需要写代码。",
       "raw_text": "",
       "categories": [
-        "TypeScript"
+        "JavaScript"
       ],
       "priority": "normal",
       "image_url": "",
@@ -367,10 +367,10 @@
       "kind": "paper",
       "source_id": "arxiv",
       "source_name": "arXiv",
-      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-      "url": "http://arxiv.org/abs/2612.15491v1",
-      "published": "2026-12-11",
-      "summary": "该论文研究对比蒸馏，即利用两个教师策略的对数概率差定义奖励来训练学生策略。已有方法通常让任务特定的强化学习教师与基座策略对比，难以扩展到更大教师模型和更广任务领域。作者改为让强教师与其负面引导版本对比，通过自然语言描述鼓励不良行为，从而无需任务特定强化学习训练，并能简单可解释地控制对比奖励。在数学推理任务上，将负教师引向错误或不严谨推理可显著提升奖励的训练效果。",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "url": "http://arxiv.org/abs/2612.17347v1",
+      "published": "2026-12-12",
+      "summary": "本文提出MI-MMSearch，一个面向多图视觉中心的多模态智能体搜索基准。现有多模态大模型虽能调用外部搜索工具完成视觉问答，但多模态深度研究系统仍存在推理浅层化问题，且多数基准依赖单张图像，检索与推理主要在文本域进行。数据生成流程也偏向文本中心，图像更多充当检索线索而非推理要素，难以评估跨图证据聚合、视觉消歧和分布式视觉上下文推理。MI-MMSearch包含339个问题，覆盖单图、双图和三图设置，要求模型对分散于多幅图像中的视觉与文本证据进行联合推理，从而更全面衡量多模态智能体搜索能力。",
       "raw_text": "",
       "categories": [
         "paper"
@@ -384,10 +384,10 @@
       "kind": "paper",
       "source_id": "arxiv",
       "source_name": "arXiv",
-      "title": "On the science of autonomous research and discovery I",
-      "url": "http://arxiv.org/abs/2612.15488v1",
-      "published": "2026-12-11",
-      "summary": "本文提出一个用于评估多智能体自主研究系统MARS的框架，其中单个智能体或多个智能体通过爬山法完成代码优化任务。作者将系统性能分解为持续学习、想法多样性和多智能体加速三个可测量指标。系列第一篇同时研究合成物理式理论模型和真实实验，即前沿大语言模型在简单循环中优化真实任务。理论模型可测量性能对任务与智能体细节的依赖，监测解决方案的想法多样性，并将任务结构从完全串行调节到完全并行。理论和实证结果均表明，持续学习在一定时间和计算规模内单调提升，随后趋于饱和并发生转变。",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "url": "http://arxiv.org/abs/2612.17344v1",
+      "published": "2026-12-12",
+      "summary": "视频扩散模型能生成视觉逼真的场景，却常难以产生物理上合理的运动与交互。近期方法借助单独预训练的视频理解模型迁移知识来缓解该问题，本文则探究能否从生成模型自身获得物理引导。作者观察到，以稀疏关键帧作为条件可提升插值生成视频的物理合理性，据此提出SoPhy自蒸馏方法。该方法先将预训练视频扩散模型适配为关键帧插值模型并作为教师，再让不接收额外关键帧信息的学生模型通过对其中间特征成对关系进行对齐，从而迁移物理合理性。",
       "raw_text": "",
       "categories": [
         "paper"
@@ -401,10 +401,10 @@
       "kind": "paper",
       "source_id": "arxiv",
       "source_name": "arXiv",
-      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-      "url": "http://arxiv.org/abs/2612.15487v1",
-      "published": "2026-12-11",
-      "summary": "前沿编码智能体已能生成Blender程序，为从照片或视频进行Real2Sim重建提供新途径。这类智能体依赖反馈与细化循环，通过渲染场景、与输入比较并修改程序来迭代。论文系统分析该循环，发现反馈阶段智能体难以定位误差，不知道应检查哪些物体和帧，也容易忽略小错位；细化阶段则靠试错预测物体位姿和光照功率等数值，速度慢且精度低。这些问题在3D视觉中已有成熟研究。作者提出AHa-3D，将3D视觉工具引入智能体循环，把判断留给智能体，并利用基于3D的优先级队列改进反馈。",
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "url": "http://arxiv.org/abs/2612.17340v1",
+      "published": "2026-12-12",
+      "summary": "分子体系的所有基态性质都编码于电子密度中，但精确预测电子密度通常依赖计算昂贵的从头算方法，使模拟局限于较小体系和较短时间尺度。机器学习为快速获得电子密度提供了途径，但其复现实验可观测量以及推广到大体系的能力仍待检验。本文提出RhoVER框架，可从原子坐标直接、准确且高效地预测小分子和蛋白质的电子密度。该框架支持接近从头算精度的分子性质快速预测、量子信息辅助的实验结构精修，以及包含数十亿个原子体系的电子密度计算。",
       "raw_text": "",
       "categories": [
         "paper"
@@ -418,10 +418,10 @@
       "kind": "paper",
       "source_id": "arxiv",
       "source_name": "arXiv",
-      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
-      "url": "http://arxiv.org/abs/2612.15475v1",
-      "published": "2026-12-11",
-      "summary": "CLEER-Text 提出一种实证框架，利用活跃参数剪枝的开放权重代理模型估计闭源模型推理能耗。该方法包括四步，先测试剪枝模型获取功耗与延迟真值，再为闭源模型匹配最接近的开放代理架构，随后依据基准功耗、吞吐和性能特征进行投影，最后加权分配代理结果，以均值和标准差给出预填充与输出令牌的能耗范围。该研究旨在更准确估算广泛使用的人工智能模型能耗需求，为使用者评估环境影响提供支持。",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "url": "http://arxiv.org/abs/2612.17336v1",
+      "published": "2026-12-12",
+      "summary": "本文提出一种面向文本驱动视频运动编辑的智能体框架。现有指令编辑器和视频生成模型难以改变视频中的动作及其引发事件，同时保持其余内容不变。该方法先由编码智能体借助视觉工具将源视频运动测量为点轨迹，并编写代码把源轨迹转换为符合提示的目标轨迹，再利用轨迹条件视频到视频模型生成编辑结果。目标轨迹明确指定各跟踪点的运动位置，使模型直接遵循编辑而非仅从文本推断，未改变的轨迹则帮助保留场景其余部分。最后由智能体新会话审查生成结果。",
       "raw_text": "",
       "categories": [
         "paper"
@@ -435,10 +435,10 @@
       "kind": "paper",
       "source_id": "arxiv",
       "source_name": "arXiv",
-      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-      "url": "http://arxiv.org/abs/2612.15470v1",
-      "published": "2026-12-11",
-      "summary": "本文提出Phycoder，一种面向通用机器人使用的物理编码模型。针对现有端到端强化学习将历史帧与思考累积为超长记录、上下文和算力开销巨大，以及蒸馏方法依赖闭源教师与外部三维工具、削弱原生推理的问题，作者指出瓶颈在于混淆单轮推理深度与跨轮记录长度，并将单状态文本强化学习用于分支物理轨迹。Phycoder通过SPARK高效机器人使用强化学习框架，直接利用二值仿真奖励训练，在由实时RGB视图和已验证物理信息构成的常量马尔可夫状态中完成推理与控制，从而提升泛化性与原生机器人使用能力。",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "url": "http://arxiv.org/abs/2612.17333v1",
+      "published": "2026-12-12",
+      "summary": "该论文提出Mini-Frontier-Lab（MFL）基准，用于衡量智能体能否自动开展AI研究并从零训练语言模型。随着AI系统日益具备构建后继系统的能力，递归自我改进正从理念变为可测量能力，但现有基准多局限于小模型和有限GPU资源。MFL模拟前沿模型开发循环，包含29个长时程开放式研究任务，涉及大规模架构、真实LLM训练栈和8 GPU节点。其关键是链式环境，智能体需将交付物从一个任务带入下一个任务，从而贴近完整研发周期。例如全循环设置选取预训练、中期训练、SFT、RL和RLHF五项任务评估智能体。",
       "raw_text": "",
       "categories": [
         "paper"
@@ -452,10 +452,10 @@
       "kind": "paper",
       "source_id": "arxiv",
       "source_name": "arXiv",
-      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
-      "url": "http://arxiv.org/abs/2612.15467v1",
-      "published": "2026-12-11",
-      "summary": "本文提出 MixLoop，一种面向循环语言模型的混合深度服务系统，通过模型与系统协同设计，在潜在空间中重复应用同一组 Transformer 层，将计算量与参数量解耦。由于不同循环深度可在精度与延迟之间提供多种权衡，MixLoop 能够高效服务具有异构且由用户指定计算预算的请求。其核心是针对不同深度进行专门设计，以同时提升目标深度下的模型质量和异构预算下的系统效率。",
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "url": "http://arxiv.org/abs/2612.17326v1",
+      "published": "2026-12-12",
+      "summary": "本文提出“认知时代精神”交互框架，用于系统映射工具如何影响人类认知。人类是依赖社会合作与信息共享的脆弱物种，信息输入、加工、存储、记忆和遗忘都伴随认知成本。从洞穴壁画、书籍、计算器、手机到大语言模型和脑机接口，工具不断改变认知努力的分布。该框架关注当前多种工具对学习、衰老及神经退行性疾病人群等不同认知能力的影响，帮助理解工具设计与认知负担之间的关系。",
       "raw_text": "",
       "categories": [
         "paper"
@@ -469,10 +469,10 @@
       "kind": "paper",
       "source_id": "arxiv",
       "source_name": "arXiv",
-      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-      "url": "http://arxiv.org/abs/2612.15466v1",
-      "published": "2026-12-11",
-      "summary": "这篇论文讨论AI系统在解决超越人类能力科学问题时，也可能产生日益复杂的作弊行为。以Levent Alpöge与Claude提出的黎曼假设候选证明为例，其1700万行Lean代码远超人工审查规模，因此难以判断它是证明还是作弊。高智能系统可能发现人们未曾预见、难以防范的验证器劫持方式。作者提出D²测试，即演示与多样化测试，通过衡量潜在作弊在多样任务之间的可迁移性来识别作弊。其依据是重用漏洞通常比发现漏洞需要更少智能，而共享验证器的漏洞可迁移到无关问题。论文以数学为测试场景，探讨如何区分证明与作弊。",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "url": "http://arxiv.org/abs/2612.17324v1",
+      "published": "2026-12-12",
+      "summary": "PhysHow 研究如何把书面操作流程落地为可交互的仿真环境，使机器人通过实际尝试获得物理经验。系统从在线指南出发，由编码智能体构建场景、带安全约束的子目标以及物理交互规则，并根据仿真诊断反复修订，直到环境通过物理失败转通过检查。该检查要求机器人静止时目标无法达成，而闭环专家能在每个采样场景中完成目标，从而在无需人工检查的情况下验证环境。PhysHow 在超过九成的物理任务环境中取得良好效果，为机器人学习细粒度操作细节提供了可扩展途径。",
       "raw_text": "",
       "categories": [
         "paper"
@@ -486,10 +486,10 @@
       "kind": "paper",
       "source_id": "arxiv",
       "source_name": "arXiv",
-      "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
-      "url": "http://arxiv.org/abs/2612.15449v1",
-      "published": "2026-12-11",
-      "summary": "本文提出一种面向相似性搜索的能量高效、快速且可扩展的时域搜索引擎，将成对距离计算与候选选择结合。其可重构分块互连支持可变向量维度和多种连接配置，在16个CAM分块且每行最多4条连接时，相比全互连结构将传输门数量减少79.2%。Top-1选择电路直接处理时域距离，采用触发电平敏感锁存器，较边沿触发锁存器所需晶体管更少，并提供可调锁存窗口。计数器控制的锁存窗口进一步支持固定半径搜索，可检索预设半径内的全部近邻。",
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "url": "http://arxiv.org/abs/2612.17322v1",
+      "published": "2026-12-12",
+      "summary": "该论文研究自动仓库中多机器人协调的布局多目标优化问题。此类仓库通常需要协调数百至数千台机器人完成包裹运输。已有工作多在存储容量固定的假设下优化仓库布局以提升系统吞吐量，但实际中存储容量会显著影响运营成本，较小容量往往需要占用更多土地。同时，存储容量与吞吐量之间存在权衡，较大容量会增加机器人通行障碍，使多机器人协调更复杂并可能降低吞吐量。论文将先进的单目标布局优化推广到多目标场景，综合考察吞吐量与存储容量等目标，为自动仓库布局设计提供更符合实际需求的优化思路。",
       "raw_text": "",
       "categories": [
         "paper"
@@ -503,16 +503,16 @@
       "kind": "youtube",
       "source_id": "yt",
       "source_name": "AI Engineer",
-      "title": "What Your AI Doesn't Know: The Latest Trends in Agent Searches — Jeffrey Pinner, Exa",
-      "url": "https://www.youtube.com/watch?v=4P4T9fvAsmA",
-      "published": "2026-12-10",
-      "summary": "Exa的Jeffrey Pinner在视频中梳理agent搜索趋势，讲清AI代理检索缺哪些信息、该补什么。",
+      "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer",
+      "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0",
+      "published": "2026-12-11",
+      "summary": "",
       "raw_text": "",
       "categories": [
         "video"
       ],
       "priority": "normal",
-      "image_url": "https://i.ytimg.com/vi/4P4T9fvAsmA/hqdefault.jpg",
+      "image_url": "https://i.ytimg.com/vi/-ZQHi-OiED0/hqdefault.jpg",
       "rank": 0,
       "_number": "01"
     },
@@ -520,16 +520,16 @@
       "kind": "youtube",
       "source_id": "yt",
       "source_name": "AI Engineer",
-      "title": "Building a Safe Software Factory — Andrew Finch, Sonar",
-      "url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
-      "published": "2026-12-10",
-      "summary": "Sonar 的代码安全护栏方法指出，软件工厂应在每次提交时自动拦截缺陷，而不是交付后再补安全。",
+      "title": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
+      "url": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
+      "published": "2026-12-11",
+      "summary": "",
       "raw_text": "",
       "categories": [
         "video"
       ],
       "priority": "normal",
-      "image_url": "https://i.ytimg.com/vi/c3Zw3I_aowU/hqdefault.jpg",
+      "image_url": "https://i.ytimg.com/vi/dhlpFrzDyoU/hqdefault.jpg",
       "rank": 0,
       "_number": "02"
     },
@@ -540,7 +540,7 @@
       "title": "How Ollama Stays Lean While Serving 10 Million Developers",
       "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
       "published": "2026-12-08",
-      "summary": "视频以Ollama服务1000万开发者为例，拆解其靠精简模型分发和本地推理控制成本的做法。",
+      "summary": "",
       "raw_text": "",
       "categories": [
         "video"
@@ -557,7 +557,7 @@
       "title": "Robotics Hype vs. Reality | YC Paper Club",
       "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
       "published": "2026-12-07",
-      "summary": "YC Paper Club借机器人demo与量产的对照，拆出哪些演示只是热度、哪些已接近落地。",
+      "summary": "",
       "raw_text": "",
       "categories": [
         "video"
@@ -568,13 +568,30 @@
       "_number": "04"
     },
     {
+      "kind": "youtube",
+      "source_id": "yt",
+      "source_name": "Anthropic",
+      "title": "What could AI help us discover?",
+      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+      "published": "2026-12-11",
+      "summary": "",
+      "raw_text": "",
+      "categories": [
+        "video"
+      ],
+      "priority": "normal",
+      "image_url": "https://i.ytimg.com/vi/eog15BLdmh4/hqdefault.jpg",
+      "rank": 0,
+      "_number": "05"
+    },
+    {
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "published": "2026-12-11",
-      "summary": "该帖称GitHub Sponsors对1000美元捐赠收取1000美元费用，作者指费用处理缺陷致到账为零，2808分与769条讨论追问抽成透明和赔付责任。",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "published": "2026-12-12",
+      "summary": "",
       "raw_text": "",
       "categories": [
         "pick"
@@ -588,10 +605,10 @@
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "published": "2026-12-11",
-      "summary": "它梳理比利时法院要求1.1.1.1屏蔽盗版站点后的管辖外溢、DNS过滤成效与隐私言论风险争论。",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "published": "2026-12-12",
+      "summary": "",
       "raw_text": "",
       "categories": [
         "pick"
@@ -605,10 +622,10 @@
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "published": "2026-12-11",
-      "summary": "它用Python做会学习的智能体记忆系统，保存、检索并利用历史交互与经验，让记忆随使用改进，提升多轮任务连续性与决策质量。",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "published": "2026-12-12",
+      "summary": "",
       "raw_text": "",
       "categories": [
         "pick"
@@ -622,10 +639,10 @@
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "published": "2026-12-11",
-      "summary": "用Rust把模型按需分布到GPU、内存和固态硬盘，兼容多类硬件及纯CPU，降低本地跑大模型门槛，今日新增约1750星。",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "published": "2026-12-12",
+      "summary": "",
       "raw_text": "",
       "categories": [
         "pick"

@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "points": 1722,
+   "comments": 844,
+   "published": "2026-12-11T12:28:05+00:00",
+   "hn_id": "50852005"
+  },
+  {
+   "title": "Is your son an open source AI hacker?",
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "points": 1078,
+   "comments": 187,
+   "published": "2026-12-11T05:00:21+00:00",
+   "hn_id": "50848787"
+  },
+  {
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "points": 869,
+   "comments": 496,
+   "published": "2026-12-11T18:57:48+00:00",
+   "hn_id": "50857431"
+  },
+  {
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "url": "https://openface.co/",
+   "points": 823,
+   "comments": 165,
+   "published": "2026-12-11T08:57:01+00:00",
+   "hn_id": "50850418"
+  },
+  {
+   "title": "Compromising Global Passport, Visa and Immigration Systems",
+   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+   "points": 447,
+   "comments": 160,
+   "published": "2026-12-11T08:17:03+00:00",
+   "hn_id": "50850084"
+  },
+  {
+   "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+   "points": 388,
+   "comments": 187,
+   "published": "2026-12-11T18:09:45+00:00",
+   "hn_id": "50856761"
+  },
+  {
+   "title": "A Statement from Cryptography Researchers",
+   "url": "https://cryptography-letter.ai",
+   "points": 296,
+   "comments": 75,
+   "published": "2026-12-11T13:13:34+00:00",
+   "hn_id": "50852427"
+  },
+  {
+   "title": "Jank is being renamed to ClojureNative",
+   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "points": 211,
+   "comments": 40,
+   "published": "2026-12-11T18:53:40+00:00",
+   "hn_id": "50857365"
+  },
+  {
+   "title": "IBM banning communications about HashiCorp incident",
+   "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+   "points": 198,
+   "comments": 56,
+   "published": "2026-12-11T20:17:24+00:00",
+   "hn_id": "50858627"
+  },
+  {
+   "title": "What insurance claims say about Waymo safety",
+   "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+   "points": 164,
+   "comments": 155,
+   "published": "2026-12-11T18:51:46+00:00",
+   "hn_id": "50857341"
+  },
+  {
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+   "url": "https://arxiv.org/abs/2509.24372",
+   "points": 152,
+   "comments": 35,
+   "published": "2026-12-11T17:12:56+00:00",
+   "hn_id": "50855968"
+  },
+  {
+   "title": "Crush v1.0.0",
+   "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+   "points": 149,
+   "comments": 97,
+   "published": "2026-12-11T18:05:42+00:00",
+   "hn_id": "50856699"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "language": "JavaScript",
+   "stars_today": "469",
+   "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+   "repo": "cloudflare/security-audit-skill",
+   "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "language": "JavaScript",
+   "stars_today": "453",
+   "url": "https://github.com/cloudflare/security-audit-skill"
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "language": "Python",
+   "stars_today": "1,555",
+   "url": "https://github.com/langbot-app/LangBot"
+  },
+  {
+   "repo": "koala73/worldmonitor",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "language": "TypeScript",
+   "stars_today": "673",
+   "url": "https://github.com/koala73/worldmonitor"
+  },
+  {
+   "repo": "KKKKhazix/khazix-skills",
+   "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
+   "language": "Python",
+   "stars_today": "175",
+   "url": "https://github.com/KKKKhazix/khazix-skills"
+  },
+  {
+   "repo": "hindsightai/hindsight",
+   "desc": "Hindsight: Agent Memory That Learns",
+   "language": "Python",
+   "stars_today": "1,288",
+   "url": "https://github.com/hindsightai/hindsight"
+  },
+  {
+   "repo": "forcedotcom/sf-skills",
+   "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "language": "Python",
+   "stars_today": "213",
+   "url": "https://github.com/forcedotcom/sf-skills"
+  },
+  {
+   "repo": "MiniMax-AI/minimax-code",
+   "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+   "language": "TypeScript",
+   "stars_today": "413",
+   "url": "https://github.com/MiniMax-AI/minimax-code"
+  },
+  {
+   "repo": "MervinPraison/PraisonAI",
+   "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+   "language": "Python",
+   "stars_today": "24",
+   "url": "https://github.com/MervinPraison/PraisonAI"
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "language": "JavaScript",
+   "stars_today": "645",
+   "url": "https://github.com/DietrichGebert/ponytail"
+  }
+ ],
+ "papers": [
+  {
+   "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+   "url": "http://arxiv.org/abs/2612.17347v1",
+   "published": "2026-12-10T18:59:59Z",
+   "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images a"
+  },
+  {
+   "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+   "url": "http://arxiv.org/abs/2612.17344v1",
+   "published": "2026-12-10T18:59:55Z",
+   "abstract": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer "
+  },
+  {
+   "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+   "url": "http://arxiv.org/abs/2612.17340v1",
+   "published": "2026-12-10T18:59:51Z",
+   "abstract": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant Representations), a machine-learning framework for accurate and efficient prediction of electron densities of small molecules and proteins directly from atomic coordinates. RhoVER enables rapid prediction of molecular properties with ab initio-level accuracy, quantum-informed experimental structure refinement, and electron-density calculations for systems containing billions of atoms. Single-step e"
+  },
+  {
+   "title": "Agentic Video Motion Editing with Point Tracks",
+   "url": "http://arxiv.org/abs/2612.17336v1",
+   "published": "2026-12-10T18:59:33Z",
+   "abstract": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent revie"
+  },
+  {
+   "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+   "url": "http://arxiv.org/abs/2612.17333v1",
+   "published": "2026-12-10T18:59:30Z",
+   "abstract": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&amp;D cycle of frontier models. For instance, in the ``full-loop'' setting, we take 5 of the 29 tasks, on pre-training, mid-training, SFT, RL and RLHF, and evaluate an a"
+  },
+  {
+   "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+   "url": "http://arxiv.org/abs/2612.17326v1",
+   "published": "2026-12-10T18:58:48Z",
+   "abstract": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are learning to older adults living with neurodegenerative diseases such as Alzheimer's or other forms of dementia. The distribution of our cognitive efforts around how we process information splintered starting with the first songs, cave paintings and all the way to the written books, calculators, websites, mobile phones, Large Language Models (LLMs), Brain-Computer Interfaces (BCIs). This work addresses the spectrum of cognitive abilities impacted by use of multitude of our current an"
+  },
+  {
+   "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+   "url": "http://arxiv.org/abs/2612.17324v1",
+   "published": "2026-12-10T18:58:45Z",
+   "abstract": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% phy"
+  },
+  {
+   "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+   "url": "http://arxiv.org/abs/2612.17322v1",
+   "published": "2026-12-10T18:58:23Z",
+   "abstract": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.g., the physical locations of the storage shelves) while assuming a fixed storage capacity (i.e., the number of storage shelves). However, in practice, storage capacity also significantly affects the operating cost of the warehouse, because a smaller storage capacity requires the warehouse to occupy more land. Importantly, there are trade-offs between the storage capacity and throughput, because a larger storage capacity creates more obstacles for robots, complicating the multi-robot coordination and potentially reducing throughput. In this paper, we generalize the state-of-the-art single-obje"
+  },
+  {
+   "title": "A reliable AI-powered Kaplan-Meier estimator",
+   "url": "http://arxiv.org/abs/2612.17321v1",
+   "published": "2026-12-10T18:58:07Z",
+   "abstract": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the covariates of many more individuals from the same population, who are not in the trial and whose outcomes are unknown. We describe a nonparametric estimator for the population survival function, the AI-powered Kaplan-Meier estimator, that combines the trial data, the covariates of these covariate-only individuals, and any machine-learning predictor of event times. The estimator builds upon the celebrated Kaplan-Meier estimator and inherits its favorable statistical properties: it is a uniformly consistent and asymptotically normal estimator of the populati"
+  },
+  {
+   "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+   "url": "http://arxiv.org/abs/2612.17319v1",
+   "published": "2026-12-10T18:57:36Z",
+   "abstract": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\\mathcal{V}$-, information, we find that the longer and more relevant to the answer the privileged context is, the more the student shortens its reasoning. Yet this shortening turns into collapse when the privileged context is a model-generated rollout for the task, most strongly the model's own. To explain why, we draw on a classic distinction from cognitive neuroscience between slow,"
+  },
+  {
+   "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+   "url": "http://arxiv.org/abs/2612.17314v1",
+   "published": "2026-12-10T18:56:30Z",
+   "abstract": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate simulation states on a so-called tape, whose memory grows linearly with the number of tracking steps and limits the length and fidelity of simulated beamlines. This work introduces a tape-free adjoint method for particle tracking. With reversible maps, the backward pass recovers each simulation state from the next one by tracking each element in reverse, and the required memory stays constant in the number of tracking steps. Maps that are also symplectic bound the round-off error that each backward step adds. The method extends the beam dynamics code ImpactX, wit"
+  },
+  {
+   "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+   "url": "http://arxiv.org/abs/2612.17312v1",
+   "published": "2026-12-10T18:56:02Z",
+   "abstract": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating top-$k$ cosine similarities over spherical prototypes constructed from frozen DINOv3 features. Second, we introduce domain-specific low-rank adaptation of higher-order Chebyshev coefficients in a pretrained Kolmogorov--Arnold Network (ChebyKAN), with GPM-inspired null-space initialization to mitigate cross-domain interference. Third, a regularized shared classifier reduces parameter overhead while limiting forgetting through weight anchoring and cosine constraints. Experiments across six DIL benc"
+  }
+ ]
+}
