@@ -5,22 +5,21 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:05:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:50:37 GMT</lastBuildDate>
+    <item>
+      <title>2026-12-12 Daily Brief</title>
+      <link>https://news.zhangyvjing.com/reports/2026-12-12.html</link>
+      <guid>https://news.zhangyvjing.com/reports/2026-12-12.html</guid>
+      <pubDate>Fri, 11 Dec 2026 23:50:37 GMT</pubDate>
+      <description>今天：OpenAI 发布了 GPT-6.3 Astra，版本号写作 6.3。 MSNightmare 曾公开披露 14 个 Windows 零日漏洞。 mksglu/context-mode 称可让编码智能体上下文中的字节数减少约 99%。 LangBot 列出 Discord、Slack、Telegram、企业微信、公众号、飞书、钉钉、QQ 与 Matrix 九个可接入平台。 mksglu/context-mode 用 SQLite FTS5 提供搜索。 转向：对照工具输出整段留在编码智能体上下文窗口里的旧做法，mksglu/context-mode 把工具输出移进沙箱、用 SQLite FTS5 检索并把上下文字节数减少约 99%，变的是工具输出在上下文中的存放位置。方向是从“上下文内全量保留”转向“外置存储加按需检索”。 对你：在 Pi 的 harness 工具输出处理处接入 mksglu/context-mode，用 SQLite FTS5 按需检索工具输出，跑 Terminal-Bench 同一任务集记录上下文字节数是否达到约 99% 的削减。</description>
+    </item>
     <item>
       <title>Dario Amodei wants to destroy open LLMs through the TRACE Act?</title>
       <link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
       <guid>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</guid>
       <category>hacker_news</category>
       <pubDate>Fri, 11 Dec 2026 12:28:05 GMT</pubDate>
-      <description>这条Hacker News讨论围绕一篇质疑Anthropic CEO Dario Amodei借TRACE Act打压开放大模型的文章展开，帖子获得1722分和844条评论。争议集中在法案是否会被用于监管俘获、抬高开源模型合规成本，以及安全论证与开源创新之间的冲突。支持者强调需要防范模型滥用，反对者则担心封闭实验室借政策巩固优势。讨论还涉及Anthropic的公开立场、开源社区的应对方式，以及立法措辞可能带来的寒蝉效应。</description>
-    </item>
-    <item>
-      <title>Is your son an open source AI hacker?</title>
-      <link>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</link>
-      <guid>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</guid>
-      <category>hacker_news</category>
-      <pubDate>Fri, 11 Dec 2026 05:00:21 GMT</pubDate>
-      <description>Hacker News 上题为“Is your son an open source AI hacker?”的讨论获得1078分和187条评论。帖子用带讽刺意味的标题，聚焦年轻人使用开源AI工具时被家长、学校或平台误判为黑客的风险，并延伸到本地部署模型、安全边界、证书信任、隐私保护与监管尺度。评论区围绕开源是否降低滥用门槛、责任应如何归属、安全焦虑是否导致过度反应，以及域名所暗示的信任机制问题展开争论，反映出技术社区对开源AI治理和公众认知落差的关注。</description>
+      <description>Hacker News 热帖围绕一篇 Substack 文章展开，文章指控 Anthropic CEO Dario Amodei 借 TRACE Act 打压开源大模型。评论区就法案真实意图、对开源生态与创新的影响、安全监管和大厂竞争展开激烈争论，帖子获 1744 分和 864 条评论，反映社区对 AI 监管被巨头俘获的担忧。</description>
     </item>
     <item>
       <title>GPT-6.3 Astra</title>
@@ -28,7 +27,7 @@
       <guid>https://openai.com/index/introducing-gpt-6-3-astra/</guid>
       <category>hacker_news</category>
       <pubDate>Fri, 11 Dec 2026 18:57:48 GMT</pubDate>
-      <description>Hacker News 上关于 OpenAI 发布 GPT-6.3 Astra 的讨论帖获得 869 分和 496 条评论，链接指向 OpenAI 官方介绍页面。讨论主要围绕新模型的能力边界、与上一代产品的差异、实际应用效果、安全与可靠性、基准评测的可信度以及成本和可及性展开。社区一方面关注其潜在技术进展，另一方面也质疑官方叙事和评测透明度，整体呈现出技术乐观与审慎评估并存的氛围。</description>
+      <description>Hacker News 上关于 OpenAI 发布 GPT-6.3 Astra 的帖子获得 942 分和 539 条评论，讨论热度很高。评论者主要关注新模型的实际能力提升、基准测试可信度、推理与多模态表现、安全对齐、API 定价和可用性，以及它与现有模型的竞争关系。也有人讨论发布宣传与独立评测之间的差距，并分享试用体验和落地场景。整体看，讨论既肯定迭代速度，也审慎追问性能声明能否经得起验证。</description>
     </item>
     <item>
       <title>OpenFace – A permanent archive for open-source AI models</title>
@@ -36,7 +35,7 @@
       <guid>https://openface.co/</guid>
       <category>hacker_news</category>
       <pubDate>Fri, 11 Dec 2026 08:57:01 GMT</pubDate>
-      <description>Hacker News 上关于 OpenFace 的讨论介绍了一个面向开源 AI 模型的永久归档项目，目标是让模型长期可访问、可复现，减少因链接失效或平台变动造成的丢失。帖子获得 823 分和 165 条评论，讨论集中在托管成本、许可协议、版本管理、模型体积、治理机制和可持续维护等现实问题，也反映出社区对开源模型基础设施长期稳定性的关注。</description>
+      <description>Hacker News 上关于 OpenFace 的讨论介绍了一个为开源 AI 模型提供永久归档的项目，帖子获得 838 分和 169 条评论。讨论主要围绕开源模型长期保存的必要性、可复现性与可访问性，也涉及存储和维护成本、许可证兼容、模型版本管理以及归档治理等现实问题。社区关注如何避免模型链接失效或被下架，并探讨归档服务应如何保证透明度、可持续性和对开发者的支持。</description>
     </item>
     <item>
       <title>Compromising Global Passport, Visa and Immigration Systems</title>
@@ -44,7 +43,7 @@
       <guid>https://eaton-works.com/2026/12/10/god-mode-at-the-border/</guid>
       <category>hacker_news</category>
       <pubDate>Fri, 11 Dec 2026 08:17:03 GMT</pubDate>
-      <description>Hacker News 上这篇讨论围绕一篇题为《Compromising Global Passport, Visa and Immigration Systems》的文章展开，帖子获得447分和160条评论。文章以“边境上帝模式”为线索，介绍全球护照、签证与移民系统中可能被攻破的安全问题。评论者关注漏洞的实际影响、披露方式、政府系统供应链风险以及边境管控技术过度集中带来的隐患。</description>
+      <description>Hacker News上题为《Compromising Global Passport, Visa and Immigration Systems》的讨论获得459分和160条评论。文章据称披露全球护照、签证与移民系统中的严重安全缺陷，涉及边境系统可能被获取高权限访问，引发对身份信任链、政府系统安全、供应链与承包商风险、负责任披露以及隐私和国家安全的争论。评论者讨论漏洞影响范围与可复现性，质疑修复和监管责任，并担忧关键基础设施暴露带来的现实后果。</description>
     </item>
     <item>
       <title>MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead</title>
@@ -52,7 +51,7 @@
       <guid>https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/</guid>
       <category>hacker_news</category>
       <pubDate>Fri, 11 Dec 2026 18:09:45 GMT</pubDate>
-      <description>安全研究者 MSNightmare 据报去世，他曾披露 14 个 Windows 零日漏洞。Hacker News 上相关讨论获得 388 分和 187 条评论，用户主要表达震惊与哀悼，回顾其漏洞披露工作及对安全社区的影响，并讨论研究者心理健康、披露风险、消息核实和后续影响。</description>
+      <description>这条 Hacker News 讨论关注曾公开披露 14 个 Windows 零日漏洞的安全研究员 MSNightmare 据称去世的消息，并回顾其披露经历与争议。评论区在悼念之外，也讨论漏洞披露伦理、微软响应、独立研究者的法律与心理压力、安全社区支持机制，以及高风险研究对个人生活的长期影响。帖子获得 440 分和 217 条评论，反映出社区对安全 researcher 处境与零日披露生态的复杂情绪。</description>
     </item>
     <item>
       <title>A Statement from Cryptography Researchers</title>
@@ -60,15 +59,15 @@
       <guid>https://cryptography-letter.ai</guid>
       <category>hacker_news</category>
       <pubDate>Fri, 11 Dec 2026 13:13:34 GMT</pubDate>
-      <description>Hacker News 上题为“A Statement from Cryptography Researchers”的讨论获得296分和75条评论，围绕密码学研究人员的公开声明展开。评论者关注声明的发布背景、核心主张与签名者范围，并讨论其对人工智能安全、密码学研究和相关政策制定的影响，也有人质疑声明的实际约束力和可操作性。整体讨论既梳理技术要点，也延伸至学术共同体如何就公共议题表态。</description>
+      <description>Hacker News 上这条题为 A Statement from Cryptography Researchers 的讨论获得319分和82条评论，围绕密码学研究者的公开声明展开。评论关注加密安全与政策影响，争论其威胁模型是否成立、部署代价、监管边界和研究界公开表态的作用，同时讨论隐私与安全的权衡。</description>
     </item>
     <item>
-      <title>Jank is being renamed to ClojureNative</title>
-      <link>https://jank-lang.org/blog/2026-12-11-clojurenative/</link>
-      <guid>https://jank-lang.org/blog/2026-12-11-clojurenative/</guid>
+      <title>Claude suspected I was removing DRM from Kindle books I own and shut itself down</title>
+      <link>https://twitter.com/jcenters/status/2131159012800626885</link>
+      <guid>https://twitter.com/jcenters/status/2131159012800626885</guid>
       <category>hacker_news</category>
-      <pubDate>Fri, 11 Dec 2026 18:53:40 GMT</pubDate>
-      <description>Hacker News 上正在讨论 Jank 项目更名为 ClojureNative 的消息，相关博客链接为 https://jank-lang.org/blog/2026-12-11-clojurenative/。该帖获得 211 分和 40 条评论。讨论主要围绕更名原因、项目与 Clojure 生态的关系，以及新名称是否更清晰、能否吸引更多 Clojure 开发者展开，同时也涉及更名后文档更新、社区认知和迁移成本等实际问题。</description>
+      <pubDate>Fri, 11 Dec 2026 16:36:22 GMT</pubDate>
+      <description>一位用户称 Claude 在怀疑其试图移除自己拥有的 Kindle 电子书 DRM 后主动中止回应，引发 Hacker News 讨论。评论者围绕模型过度拒答、安全策略误判、用户对已购内容的所有权与 DRM 合法性展开争论，也有人质疑事件描述是否夸大以及 AI 自我停止行为的边界。该帖获 286 分和 230 条评论。</description>
     </item>
     <item>
       <title>IBM banning communications about HashiCorp incident</title>
@@ -76,15 +75,23 @@
       <guid>https://twitter.com/GergelyOrosz/status/2131474363119800642</guid>
       <category>hacker_news</category>
       <pubDate>Fri, 11 Dec 2026 20:17:24 GMT</pubDate>
-      <description>这条Hacker News讨论围绕IBM据称禁止就HashiCorp相关事件进行沟通展开，并引用Gergely Orosz的推文作为线索。帖子获得198分和56条评论，社区主要关注企业在收购HashiCorp后如何管理信息披露、限制员工和社区发声是否会影响开源项目信任，以及事故沟通透明度和危机处理边界。有人担忧封口式做法会加剧外界猜测，也有人认为在法律与合规压力下公司需要统一口径。整体反映开发者对企业沟通管控与开源治理之间张力的关注。</description>
+      <description>这条Hacker News讨论围绕IBM被指禁止员工就HashiCorp事件进行沟通展开，并引用Gergely Orosz的推文作为信息来源。帖子获得246分和68条评论，社区主要关注禁令的真实范围、事件透明度与企业危机沟通的边界，同时讨论此事对HashiCorp客户、员工以及IBM整合工作的潜在影响。评论中也有人质疑企业限制内部讨论是否合理，以及外界应如何判断事件严重性。</description>
     </item>
     <item>
-      <title>What insurance claims say about Waymo safety</title>
-      <link>https://www.swissre.com/reinsurance/insights/waymo-safety.html</link>
-      <guid>https://www.swissre.com/reinsurance/insights/waymo-safety.html</guid>
+      <title>Jank is being renamed to ClojureNative</title>
+      <link>https://jank-lang.org/blog/2026-12-11-clojurenative/</link>
+      <guid>https://jank-lang.org/blog/2026-12-11-clojurenative/</guid>
       <category>hacker_news</category>
-      <pubDate>Fri, 11 Dec 2026 18:51:46 GMT</pubDate>
-      <description>Hacker News 上围绕 Swiss Re 发布的 Waymo 安全性与保险索赔分析展开讨论，帖子获 164 分和 155 条评论。讨论聚焦 Waymo 自动驾驶车辆的事故理赔数据能否支持其更安全的结论，涉及数据口径、与人类驾驶对比、责任认定、保险定价和监管影响等。部分评论质疑样本与统计方法，也有人认为保险业视角为自动驾驶安全评估提供了新证据。</description>
+      <pubDate>Fri, 11 Dec 2026 18:53:40 GMT</pubDate>
+      <description>Hacker News 上，Jank 项目宣布更名为 ClojureNative，相关技术讨论获得 232 分和 46 条评论。讨论围绕更名背后的项目定位、与 Clojure 生态和原生编译的关系、语言互操作与迁移成本展开，也涉及社区对名称、文档和后续路线的影响评估。</description>
+    </item>
+    <item>
+      <title>Radius</title>
+      <link>https://earendil.com/posts/radius/</link>
+      <guid>https://earendil.com/posts/radius/</guid>
+      <category>hacker_news</category>
+      <pubDate>Fri, 11 Dec 2026 14:57:28 GMT</pubDate>
+      <description>这篇Hacker News讨论围绕Earendil博客文章《Radius》展开，帖子获得230分和173条评论。评论者主要讨论文章提出的Radius方案的设计动机、核心机制与实现取舍，并把它与现有技术路线进行比较。有人认可其思路新颖和潜在应用价值，也有人质疑复杂度、性能开销和实际落地难度，整体体现出技术社区对新兴方案的审慎兴趣。</description>
     </item>
     <item>
       <title>mksglu/context-mode</title>
@@ -92,7 +99,7 @@
       <guid>https://github.com/mksglu/context-mode</guid>
       <category>github_trending</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>mksglu/context-mode 是一个用 JavaScript 开发的开源本地插件，帮助编程智能体把工具输出隔离在上下文窗口之外，通过沙箱与 SQLite FTS5 搜索按需检索，从而显著减少上下文占用，官方称可降低约 99% 的字节量。它兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等十余种智能体，免费使用且不收集遥测数据。</description>
+      <description>mksglu/context-mode 是一个免费且本地运行的开源插件，用于把工具输出移出编码智能体的上下文窗口，避免无关内容挤占宝贵上下文。它提供沙箱隔离和基于 SQLite FTS5 的搜索能力，可让上下文中的字节数减少约 99%。项目兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等十余种智能体，并坚持零遥测，适合关注隐私与效率的开发者使用。</description>
     </item>
     <item>
       <title>cloudflare/security-audit-skill</title>
@@ -100,7 +107,7 @@
       <guid>https://github.com/cloudflare/security-audit-skill</guid>
       <category>github_trending</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>cloudflare/security-audit-skill 是一个用 JavaScript 编写的开源项目，面向编码代理提供多阶段安全审计能力。它将审计流程拆分为多个阶段，并把发现整理为可机器读取的结果，同时强调通过独立验证提升结论可信度。项目今日新增 453 星，说明其在自动化安全审计与代理工作流社区中受到关注，适合希望将安全审计嵌入编码代理流程的开发者了解和使用。</description>
+      <description>cloudflare/security-audit-skill 是一个用 JavaScript 编写的开源项目，面向编码代理提供多阶段安全审计能力。该技能将审计流程分阶段组织，并对发现结果进行独立验证，最终输出机器可读的审计结果，便于自动化工具处理与复核。项目今日新增 453 星，受到开发者关注。</description>
     </item>
     <item>
       <title>langbot-app/LangBot</title>
@@ -108,7 +115,7 @@
       <guid>https://github.com/langbot-app/LangBot</guid>
       <category>github_trending</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>LangBot 是一个基于 Python 的开源 AI 智能体项目，主打让 AI 在对话里真正干活。它支持工作流、Agent、知识库编排和插件系统，可接入 Discord、Slack、LINE、Telegram、企业微信、企微智能机器人、公众号、飞书、钉钉、QQ、Matrix 等聊天平台，并集成 ChatGPT、GPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw、hermes agent、Multica 等模型与工具。项目今日新增 1555 星，适合构建跨平台对话式 AI 应用。</description>
+      <description>LangBot 是一个用 Python 开发的开源 AI 智能体与聊天机器人项目，核心是让 AI 在对话中直接完成任务，并提供工作流、Agent、知识库编排和插件系统。它支持接入 Discord、Slack、Telegram、企业微信、公众号、飞书、钉钉、QQ 与 Matrix 等平台，兼容 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、Ollama、Kimi 等模型与服务。项目今日新增 1,555 星，适合构建多平台、可扩展的对话式 AI 应用。</description>
     </item>
     <item>
       <title>koala73/worldmonitor</title>
@@ -116,7 +123,7 @@
       <guid>https://github.com/koala73/worldmonitor</guid>
       <category>github_trending</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>koala73/worldmonitor 是一个使用 TypeScript 开发的开源实时全球情报仪表盘项目，同时提供 REST API 与 MCP server。它面向地缘政治与风险监测场景，汇集实时地缘政治动态、冲突信息、航运咽喉要道、市场变化和国家风险等数据，帮助用户通过可视化界面与接口快速获取全球态势。项目今日新增 673 星，体现出较高关注度。</description>
+      <description>koala73/worldmonitor 是一个用 TypeScript 开发的开源实时全球情报仪表盘，同时提供 REST API 和 MCP 服务器。它聚合地缘政治、冲突、航运咽喉要道、市场以及国家风险等动态信息，帮助用户持续观察全球态势。项目今日新增 673 星，适合需要实时情报接口与可视化面板的开发者使用。</description>
     </item>
     <item>
       <title>KKKKhazix/khazix-skills</title>
@@ -124,7 +131,7 @@
       <guid>https://github.com/KKKKhazix/khazix-skills</guid>
       <category>github_trending</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>khazix-skills是数字生命卡兹克开源的AI技能合集，采用Python实现，汇集agent-cast多模型协作、leader、storage-analyzer、aihot、neat-freak、hv-analysis和khazix-writer等实用技能，面向Claude Code、Codex以及40多个智能体使用。项目今日新增175星，关注度较高，适合希望扩展智能体能力、搭建多模型协作流程的开发者参考和复用。</description>
+      <description>KKKKhazix/khazix-skills 是数字生命卡兹克开源的 AI Skills 合集，使用 Python 编写，今日新增 175 星。项目汇集 agent-cast 多模型协作、leader、storage-analyzer、aihot、neat-freak、hv-analysis 和 khazix-writer 等技能，面向 Claude Code、Codex 以及 40 多个智能体使用。它把常用工作流和协作能力封装成可复用技能，方便开发者在不同智能体环境中快速调用和组合，提升 AI 辅助开发与任务处理的效率。</description>
     </item>
     <item>
       <title>hindsightai/hindsight</title>
@@ -132,7 +139,7 @@
       <guid>https://github.com/hindsightai/hindsight</guid>
       <category>github_trending</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>hindsightai/hindsight 是一个用 Python 编写的 GitHub 开源项目，项目名为 Hindsight，定位为能够学习的智能体记忆系统。它面向 AI Agent 场景，帮助智能体保存和利用历史交互信息，并从经验中持续改进记忆能力。项目简介强调 Agent Memory That Learns，即让智能体记忆不只停留在存储层面，还能随使用过程不断学习。该项目今日新增 1288 星，受到开发者社区较多关注，适合研究智能体记忆、长期上下文管理和经验复用的人群了解与试用。</description>
+      <description>Hindsight 是一个面向 AI Agent 的开源记忆系统，项目使用 Python 实现，核心理念是让智能体不仅存储和检索历史信息，还能从交互中学习并持续改进记忆质量。它关注长期上下文、经验沉淀与可复用知识，帮助 Agent 在连续任务中保持一致性并提升决策表现。该项目今日新增 1,288 星，受到开发者关注，适合研究智能体记忆机制、构建长期运行应用以及探索自适应记忆管理的团队参考。</description>
     </item>
     <item>
       <title>forcedotcom/sf-skills</title>
@@ -140,7 +147,7 @@
       <guid>https://github.com/forcedotcom/sf-skills</guid>
       <category>github_trending</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>forcedotcom/sf-skills 是 Salesforce 在 GitHub 上开源的一套精选智能体技能集合，主要使用 Python 编写，旨在帮助开发者构建应用。该项目针对 Agentforce Vibes 进行了优化，同时兼容各类 AI 工具，今日新增 213 个星标，适合关注 Salesforce 应用开发与智能体工作流的开发者了解和使用。</description>
+      <description>forcedotcom/sf-skills 是 Salesforce 推出的开源代理技能精选集合，面向应用构建场景。项目以 Python 为主，针对 Agentforce Vibes 进行优化，同时兼容各类 AI 工具，便于开发者在不同环境中复用技能并提升智能体应用开发效率。该项目今日新增 213 星，体现出较高关注度。</description>
     </item>
     <item>
       <title>MiniMax-AI/minimax-code</title>
@@ -148,7 +155,7 @@
       <guid>https://github.com/MiniMax-AI/minimax-code</guid>
       <category>github_trending</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>MiniMax Code 是 MiniMax AI 在 GitHub 上开源的 TypeScript 项目，围绕在成本与注意力约束下交付智能这一目标展开，适合关注高效推理与资源受限场景的开发者了解。项目今日新增 413 星，说明其近期受到社区较多关注。该摘要概括了项目定位、技术语言和热度表现，便于读者快速判断是否值得进一步查看仓库。</description>
+      <description>MiniMax-AI/minimax-code 是 GitHub 上的开源项目，采用 TypeScript 开发，核心目标是在成本与注意力约束下交付智能能力。它关注资源受限和上下文有限时的代码智能表现，尝试在效率与效果之间取得平衡。项目今日新增 413 星，获得较多开发者关注，适合对 AI 编程、成本控制和注意力机制感兴趣的人了解与试用。</description>
     </item>
     <item>
       <title>MervinPraison/PraisonAI</title>
@@ -156,7 +163,7 @@
       <guid>https://github.com/MervinPraison/PraisonAI</guid>
       <category>github_trending</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>PraisonAI 是一个完全离线运行的开源 Python 智能体框架，面向高度监管团队以及希望在本机使用 AI 的个人用户，强调私有化部署与数据可控。项目今日新增 24 个 Star，适合对隐私和合规要求较高的场景。</description>
+      <description>PraisonAI 是一个用 Python 开发的开源智能体框架，面向高度受监管团队以及希望在本机使用 AI 的个人，强调隐私与完全离线运行。它让用户在自己的电脑上部署和运行 AI 智能体，减少对云端服务的依赖，适合对数据安全要求较高的场景。项目今日新增 24 星，社区关注度持续上升。</description>
     </item>
     <item>
       <title>DietrichGebert/ponytail</title>
@@ -164,7 +171,7 @@
       <guid>https://github.com/DietrichGebert/ponytail</guid>
       <category>github_trending</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>DietrichGebert/ponytail 是一个用 JavaScript 编写的 GitHub 开源项目，今日新增 645 颗星。它让 AI agent 像房间里最懒的资深开发者一样思考，倡导最好的代码就是从未写过的代码。项目以轻松幽默的方式提醒开发者减少不必要实现，优先复用已有能力，避免过度设计，从而让 AI 编程助手在生成代码前先判断是否真的需要写代码。</description>
+      <description>Ponytail 是一个用 JavaScript 编写的开源项目，今日在 GitHub 新增 645 星。它让 AI 智能体像房间里最懒的资深开发者一样思考，核心主张是最好的代码就是从未写过的代码。项目强调克制与务实，鼓励智能体避免过度设计和不必要的实现，优先复用现有方案并减少新增代码，从而帮助开发者获得更轻量、更简洁的协作体验。</description>
     </item>
     <item>
       <title>MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</title>
@@ -172,7 +179,7 @@
       <guid>http://arxiv.org/abs/2612.17347v1</guid>
       <category>paper</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>本文提出MI-MMSearch，一个面向多图视觉中心的多模态智能体搜索基准。现有多模态大模型虽能调用外部搜索工具完成视觉问答，但多模态深度研究系统仍存在推理浅层化问题，且多数基准依赖单张图像，检索与推理主要在文本域进行。数据生成流程也偏向文本中心，图像更多充当检索线索而非推理要素，难以评估跨图证据聚合、视觉消歧和分布式视觉上下文推理。MI-MMSearch包含339个问题，覆盖单图、双图和三图设置，要求模型对分散于多幅图像中的视觉与文本证据进行联合推理，从而更全面衡量多模态智能体搜索能力。</description>
+      <description>本文介绍 MI-MMSearch，一个面向多模态智能体搜索的多图视觉中心基准。现有模型虽能借助外部搜索工具完成视觉问答，但多模态深度研究系统仍存在推理较浅的问题，且多数基准依赖单张图像，检索与推理主要转向文本领域，数据生成也偏重文本，图像往往只作为检索线索而非推理要素，因而难以覆盖跨图像证据聚合、视觉消歧和分布式视觉上下文推理等挑战。</description>
     </item>
     <item>
       <title>SoPhy: Physically Plausible Video Generation via Self-Distillation</title>
@@ -180,7 +187,7 @@
       <guid>http://arxiv.org/abs/2612.17344v1</guid>
       <category>paper</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>视频扩散模型能生成视觉逼真的场景，却常难以产生物理上合理的运动与交互。近期方法借助单独预训练的视频理解模型迁移知识来缓解该问题，本文则探究能否从生成模型自身获得物理引导。作者观察到，以稀疏关键帧作为条件可提升插值生成视频的物理合理性，据此提出SoPhy自蒸馏方法。该方法先将预训练视频扩散模型适配为关键帧插值模型并作为教师，再让不接收额外关键帧信息的学生模型通过对其中间特征成对关系进行对齐，从而迁移物理合理性。</description>
+      <description>SoPhy提出一种利用生成模型自身进行自蒸馏的视频生成方法，以提升生成视频中运动与交互的物理合理性。研究观察到，在视频扩散模型中加入稀疏关键帧条件可改善插值生成视频的物理可信度。基于此，方法先将预训练视频扩散模型适配为关键帧插值模型并作为教师，再让不接收额外关键帧信息的学生模型学习。通过对齐两者中间特征之间的成对关系，教师所蕴含的物理合理性被传递给学生的生成过程，从而在不依赖单独预训练视频理解模型的情况下改善视频生成的物理可信度。</description>
     </item>
     <item>
       <title>Learning Electron Densities for Quantum-Informed Modeling of Biological Systems</title>
@@ -188,7 +195,7 @@
       <guid>http://arxiv.org/abs/2612.17340v1</guid>
       <category>paper</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>分子体系的所有基态性质都编码于电子密度中，但精确预测电子密度通常依赖计算昂贵的从头算方法，使模拟局限于较小体系和较短时间尺度。机器学习为快速获得电子密度提供了途径，但其复现实验可观测量以及推广到大体系的能力仍待检验。本文提出RhoVER框架，可从原子坐标直接、准确且高效地预测小分子和蛋白质的电子密度。该框架支持接近从头算精度的分子性质快速预测、量子信息辅助的实验结构精修，以及包含数十亿个原子体系的电子密度计算。</description>
+      <description>分子基态性质编码于电子密度中，但精确计算依赖昂贵的从头算方法，限制模拟体系与时间尺度。本文提出RhoVER框架，可从小分子和蛋白质的原子坐标直接高效预测电子密度。它能够快速获得从头算精度的分子性质，支持量子信息辅助的实验结构精修，并可对包含数十亿原子的体系进行电子密度计算，为生物体系量子信息建模提供新途径。</description>
     </item>
     <item>
       <title>Agentic Video Motion Editing with Point Tracks</title>
@@ -196,7 +203,7 @@
       <guid>http://arxiv.org/abs/2612.17336v1</guid>
       <category>paper</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>本文提出一种面向文本驱动视频运动编辑的智能体框架。现有指令编辑器和视频生成模型难以改变视频中的动作及其引发事件，同时保持其余内容不变。该方法先由编码智能体借助视觉工具将源视频运动测量为点轨迹，并编写代码把源轨迹转换为符合提示的目标轨迹，再利用轨迹条件视频到视频模型生成编辑结果。目标轨迹明确指定各跟踪点的运动位置，使模型直接遵循编辑而非仅从文本推断，未改变的轨迹则帮助保留场景其余部分。最后由智能体新会话审查生成结果。</description>
+      <description>该论文提出一种面向文本驱动视频运动编辑的智能体框架。现有基于指令的编辑器和视频生成模型难以在改变动作及其引发事件的同时保持视频其余部分不变。方法首先让编码智能体利用视觉工具把源视频运动测量为点轨迹，并编写代码将源轨迹转换为符合提示的目标轨迹，再以轨迹为条件通过视频到视频模型生成编辑结果。目标轨迹明确各跟踪点的运动位置，使模型遵循编辑而非仅凭文本推断，未改变的轨迹则保留场景其余部分。最后新会话中的智能体对结果进行审查。</description>
     </item>
     <item>
       <title>Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?</title>
@@ -204,7 +211,7 @@
       <guid>http://arxiv.org/abs/2612.17333v1</guid>
       <category>paper</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>该论文提出Mini-Frontier-Lab（MFL）基准，用于衡量智能体能否自动开展AI研究并从零训练语言模型。随着AI系统日益具备构建后继系统的能力，递归自我改进正从理念变为可测量能力，但现有基准多局限于小模型和有限GPU资源。MFL模拟前沿模型开发循环，包含29个长时程开放式研究任务，涉及大规模架构、真实LLM训练栈和8 GPU节点。其关键是链式环境，智能体需将交付物从一个任务带入下一个任务，从而贴近完整研发周期。例如全循环设置选取预训练、中期训练、SFT、RL和RLHF五项任务评估智能体。</description>
+      <description>本文介绍 Mini-Frontier-Lab（MFL）基准，用于衡量智能体能否自动化前沿 AI 研究并从头训练语言模型。该基准包含 29 个长时程开放式研究任务，覆盖大规模架构、真实 LLM 训练栈和 8 卡 GPU 节点，并采用环境链设计，使智能体将上一任务交付物带入下一任务，模拟前沿模型完整研发循环。全循环设置选取预训练、中期训练、SFT、RL 与 RLHF 五类任务，评估智能体端到端研发能力。</description>
     </item>
     <item>
       <title>Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans</title>
@@ -212,7 +219,7 @@
       <guid>http://arxiv.org/abs/2612.17326v1</guid>
       <category>paper</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>本文提出“认知时代精神”交互框架，用于系统映射工具如何影响人类认知。人类是依赖社会合作与信息共享的脆弱物种，信息输入、加工、存储、记忆和遗忘都伴随认知成本。从洞穴壁画、书籍、计算器、手机到大语言模型和脑机接口，工具不断改变认知努力的分布。该框架关注当前多种工具对学习、衰老及神经退行性疾病人群等不同认知能力的影响，帮助理解工具设计与认知负担之间的关系。</description>
+      <description>该论文提出“认知时代精神”交互框架，用于系统映射各类工具如何影响人类认知能力。作者从人类依赖社会合作和信息交流出发，指出信息输入、输出、处理、存储、记忆乃至遗忘都会带来认知成本，并梳理从歌曲、洞穴壁画、书籍到计算器、网站、手机、大语言模型和脑机接口等工具的发展如何改变认知努力的分布。该框架面向学生和神经退行性疾病患者等不同群体，旨在分析当前多种工具对认知能力谱系的影响，并支持交互式探索工具与人类认知之间的复杂关系。</description>
     </item>
     <item>
       <title>PhysHow: Grounding Procedural Knowledge into Physical Experience</title>
@@ -220,7 +227,7 @@
       <guid>http://arxiv.org/abs/2612.17324v1</guid>
       <category>paper</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>PhysHow 研究如何把书面操作流程落地为可交互的仿真环境，使机器人通过实际尝试获得物理经验。系统从在线指南出发，由编码智能体构建场景、带安全约束的子目标以及物理交互规则，并根据仿真诊断反复修订，直到环境通过物理失败转通过检查。该检查要求机器人静止时目标无法达成，而闭环专家能在每个采样场景中完成目标，从而在无需人工检查的情况下验证环境。PhysHow 在超过九成的物理任务环境中取得良好效果，为机器人学习细粒度操作细节提供了可扩展途径。</description>
+      <description>PhysHow 将书面程序性知识转化为可交互的物理经验。软件任务可用测试校验，物理流程却缺少此类检查。论文指出，大量指南只说“冲洗试管”，却不说明水从流水口下方进入、试管装满后倾斜会溢出等细节，机器人只能通过尝试学习。PhysHow 让编码智能体从指南生成场景、带安全约束的子目标与物理交互规则，并依据仿真诊断修订，直到环境通过物理失败转通过检查。该检查要求机器人静止时目标不可达成，且闭环专家在每个采样场景均能完成目标，从而无需人工检查即可验证环境。实验显示其在物理指标上超过90%。</description>
     </item>
     <item>
       <title>Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse</title>
@@ -228,7 +235,7 @@
       <guid>http://arxiv.org/abs/2612.17322v1</guid>
       <category>paper</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>该论文研究自动仓库中多机器人协调的布局多目标优化问题。此类仓库通常需要协调数百至数千台机器人完成包裹运输。已有工作多在存储容量固定的假设下优化仓库布局以提升系统吞吐量，但实际中存储容量会显著影响运营成本，较小容量往往需要占用更多土地。同时，存储容量与吞吐量之间存在权衡，较大容量会增加机器人通行障碍，使多机器人协调更复杂并可能降低吞吐量。论文将先进的单目标布局优化推广到多目标场景，综合考察吞吐量与存储容量等目标，为自动仓库布局设计提供更符合实际需求的优化思路。</description>
+      <description>本文研究自动化仓库中面向多机器人协调的多目标布局优化问题，场景包含数百至数千台机器人协同搬运包裹。已有工作通常在存储容量固定前提下优化仓库布局以提升吞吐量，但实际中存储容量显著影响运营成本，容量较小会占用更多土地。更重要的是，存储容量与吞吐量存在权衡，因为更大容量会增加机器人障碍，使多机器人协调更复杂并可能降低吞吐量。本文将最先进的单目标方法推广到多目标布局优化，以同时权衡吞吐量与存储容量。</description>
     </item>
     <item>
       <title>Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer</title>
@@ -236,7 +243,7 @@
       <guid>https://www.youtube.com/watch?v=-ZQHi-OiED0</guid>
       <category>youtube</category>
       <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <description>Lucas Meijer 在视频里主张别等 AGI，先摘身边低垂果实，把资源投到现成可落地的小改进上。</description>
     </item>
     <item>
       <title>Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro</title>
@@ -244,7 +251,7 @@
       <guid>https://www.youtube.com/watch?v=dhlpFrzDyoU</guid>
       <category>youtube</category>
       <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <description>Kiro Crew 把单人交付拆成可复用的代理分工步骤，视频里这套方法有具体操作细节。</description>
     </item>
     <item>
       <title>How Ollama Stays Lean While Serving 10 Million Developers</title>
@@ -252,7 +259,7 @@
       <guid>https://www.youtube.com/watch?v=kVrbqGu1NQM</guid>
       <category>youtube</category>
       <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <description>视频讲Ollama服务1000万开发者仍精简，核心是用单二进制和按需加载模型控制资源占用。</description>
     </item>
     <item>
       <title>Robotics Hype vs. Reality | YC Paper Club</title>
@@ -260,7 +267,7 @@
       <guid>https://www.youtube.com/watch?v=JPt21ArQ8Ec</guid>
       <category>youtube</category>
       <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <description>YC 的 Paper Club 把机器人“炒作 vs. 现实”拆成可检验结论，能帮你识别演示中的高光剪辑。</description>
     </item>
     <item>
       <title>What could AI help us discover?</title>
@@ -268,7 +275,7 @@
       <guid>https://www.youtube.com/watch?v=eog15BLdmh4</guid>
       <category>youtube</category>
       <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <description>Demis Hassabis 以 AlphaFold 预测约2亿个蛋白质结构为例，解释AI如何加速科学发现。</description>
     </item>
     <item>
       <title>Dario Amodei wants to destroy open LLMs through the TRACE Act?</title>
@@ -276,15 +283,15 @@
       <guid>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</guid>
       <category>news</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <description>文章指控Dario借TRACE Act打压开源大模型，评论围绕监管俘获、开源创新与大厂竞争激辩。</description>
     </item>
     <item>
-      <title>Is your son an open source AI hacker?</title>
-      <link>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</link>
-      <guid>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</guid>
+      <title>GPT-6.3 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+      <guid>https://openai.com/index/introducing-gpt-6-3-astra/</guid>
       <category>news</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <description>942分、539条评论聚焦基准可信度、API定价与宣传和独立评测差距，兼有试用落地反馈。</description>
     </item>
     <item>
       <title>langbot-app/LangBot</title>
@@ -292,7 +299,7 @@
       <guid>https://github.com/langbot-app/LangBot</guid>
       <category>news</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <description>它让AI在对话中直接完成任务，并以工作流、Agent、知识库和插件系统支持Discord、Slack等多平台及多种模型接入，今日新增1555个星标。</description>
     </item>
     <item>
       <title>hindsightai/hindsight</title>
@@ -300,7 +307,7 @@
       <guid>https://github.com/hindsightai/hindsight</guid>
       <category>news</category>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
+      <description>它以Python实现开源Agent记忆系统，让智能体在存储检索外从交互中学习并持续改进记忆质量，今日新增1,288星标。</description>
     </item>
   </channel>
 </rss>

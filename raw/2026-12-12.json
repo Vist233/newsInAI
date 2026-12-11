@@ -3,39 +3,31 @@
   {
    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "points": 1722,
-   "comments": 844,
+   "points": 1744,
+   "comments": 864,
    "published": "2026-12-11T12:28:05+00:00",
    "hn_id": "50852005"
   },
   {
-   "title": "Is your son an open source AI hacker?",
-   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "points": 1078,
-   "comments": 187,
-   "published": "2026-12-11T05:00:21+00:00",
-   "hn_id": "50848787"
-  },
-  {
    "title": "GPT-6.3 Astra",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "points": 869,
-   "comments": 496,
+   "points": 942,
+   "comments": 539,
    "published": "2026-12-11T18:57:48+00:00",
    "hn_id": "50857431"
   },
   {
    "title": "OpenFace – A permanent archive for open-source AI models",
    "url": "https://openface.co/",
-   "points": 823,
-   "comments": 165,
+   "points": 838,
+   "comments": 169,
    "published": "2026-12-11T08:57:01+00:00",
    "hn_id": "50850418"
   },
   {
    "title": "Compromising Global Passport, Visa and Immigration Systems",
    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-   "points": 447,
+   "points": 459,
    "comments": 160,
    "published": "2026-12-11T08:17:03+00:00",
    "hn_id": "50850084"
@@ -43,56 +35,64 @@
   {
    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
    "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-   "points": 388,
-   "comments": 187,
+   "points": 440,
+   "comments": 217,
    "published": "2026-12-11T18:09:45+00:00",
    "hn_id": "50856761"
   },
   {
    "title": "A Statement from Cryptography Researchers",
    "url": "https://cryptography-letter.ai",
-   "points": 296,
-   "comments": 75,
+   "points": 319,
+   "comments": 82,
    "published": "2026-12-11T13:13:34+00:00",
    "hn_id": "50852427"
   },
   {
-   "title": "Jank is being renamed to ClojureNative",
-   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-   "points": 211,
-   "comments": 40,
-   "published": "2026-12-11T18:53:40+00:00",
-   "hn_id": "50857365"
+   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "points": 286,
+   "comments": 230,
+   "published": "2026-12-11T16:36:22+00:00",
+   "hn_id": "50855390"
   },
   {
    "title": "IBM banning communications about HashiCorp incident",
    "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-   "points": 198,
-   "comments": 56,
+   "points": 246,
+   "comments": 68,
    "published": "2026-12-11T20:17:24+00:00",
    "hn_id": "50858627"
   },
   {
-   "title": "What insurance claims say about Waymo safety",
-   "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-   "points": 164,
-   "comments": 155,
-   "published": "2026-12-11T18:51:46+00:00",
-   "hn_id": "50857341"
+   "title": "Jank is being renamed to ClojureNative",
+   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "points": 232,
+   "comments": 46,
+   "published": "2026-12-11T18:53:40+00:00",
+   "hn_id": "50857365"
+  },
+  {
+   "title": "Radius",
+   "url": "https://earendil.com/posts/radius/",
+   "points": 230,
+   "comments": 173,
+   "published": "2026-12-11T14:57:28+00:00",
+   "hn_id": "50853931"
   },
   {
    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
    "url": "https://arxiv.org/abs/2509.24372",
-   "points": 152,
-   "comments": 35,
+   "points": 163,
+   "comments": 37,
    "published": "2026-12-11T17:12:56+00:00",
    "hn_id": "50855968"
   },
   {
-   "title": "Crush v1.0.0",
+   "title": "Crush v1.0",
    "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-   "points": 149,
-   "comments": 97,
+   "points": 159,
+   "comments": 111,
    "published": "2026-12-11T18:05:42+00:00",
    "hn_id": "50856699"
   }
