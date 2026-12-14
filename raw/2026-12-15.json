@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "points": 1744,
+   "comments": 757,
+   "published": "2026-12-14T12:40:17+00:00",
+   "hn_id": "50889013"
+  },
+  {
+   "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "points": 1615,
+   "comments": 251,
+   "published": "2026-12-14T11:52:31+00:00",
+   "hn_id": "50888574"
+  },
+  {
+   "title": "Skydive",
+   "url": "https://openai.com/index/meet-skydive/",
+   "points": 809,
+   "comments": 778,
+   "published": "2026-12-14T19:02:44+00:00",
+   "hn_id": "50895017"
+  },
+  {
+   "title": "Permission received from Arm to keep running this site",
+   "url": "https://arm.jonpalmisc.com/?date=20261214",
+   "points": 597,
+   "comments": 76,
+   "published": "2026-12-14T18:28:49+00:00",
+   "hn_id": "50894458"
+  },
+  {
+   "title": "HashiCorp HCP Terraform is still down after the weekend",
+   "url": "https://status.hashicorp.com",
+   "points": 508,
+   "comments": 320,
+   "published": "2026-12-14T12:58:59+00:00",
+   "hn_id": "50889233"
+  },
+  {
+   "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "points": 459,
+   "comments": 188,
+   "published": "2026-12-14T10:40:24+00:00",
+   "hn_id": "50888073"
+  },
+  {
+   "title": "Tell Congress: No ID Checks for Open Models",
+   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+   "points": 362,
+   "comments": 68,
+   "published": "2026-12-14T16:32:17+00:00",
+   "hn_id": "50892409"
+  },
+  {
+   "title": "Gemini Agent",
+   "url": "https://gemini.google/overview/agent/",
+   "points": 339,
+   "comments": 178,
+   "published": "2026-12-14T17:12:31+00:00",
+   "hn_id": "50893169"
+  },
+  {
+   "title": "No home",
+   "url": "https://ethanmarcotte.com/wrote/no-home/",
+   "points": 249,
+   "comments": 89,
+   "published": "2026-12-14T18:15:13+00:00",
+   "hn_id": "50894248"
+  },
+  {
+   "title": "Service Degradation on Microsoft 365",
+   "url": "https://status.cloud.microsoft/#2026-12-14",
+   "points": 238,
+   "comments": 100,
+   "published": "2026-12-14T15:21:29+00:00",
+   "hn_id": "50891222"
+  },
+  {
+   "title": "I cut GTA Online loading times by 70% (2021)",
+   "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+   "points": 206,
+   "comments": 77,
+   "published": "2026-12-14T18:00:33+00:00",
+   "hn_id": "50893962"
+  },
+  {
+   "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+   "points": 178,
+   "comments": 19,
+   "published": "2026-12-14T17:30:31+00:00",
+   "hn_id": "50893491"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "heygen-com/hyperframes",
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "language": "TypeScript",
+   "stars_today": "1,923",
+   "url": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "language": "JavaScript",
+   "stars_today": "1,524",
+   "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+   "repo": "abhinavxd/libredesk",
+   "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "language": "Go",
+   "stars_today": "773",
+   "url": "https://github.com/abhinavxd/libredesk"
+  },
+  {
+   "repo": "horizon-rust/horizon",
+   "desc": "Minecraft 26.3 rewritten in Rust.",
+   "language": "Rust",
+   "stars_today": "131",
+   "url": "https://github.com/horizon-rust/horizon"
+  },
+  {
+   "repo": "openai/skills",
+   "desc": "Skills Catalog for Codex",
+   "language": "Python",
+   "stars_today": "185",
+   "url": "https://github.com/openai/skills"
+  },
+  {
+   "repo": "Alishahryar1/free-claude-code",
+   "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "language": "Python",
+   "stars_today": "500",
+   "url": "https://github.com/Alishahryar1/free-claude-code"
+  },
+  {
+   "repo": "twobirdsfly/Hentai-Park",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "language": "TypeScript",
+   "stars_today": "3,388",
+   "url": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  {
+   "repo": "AlexsJones/llmfit",
+   "desc": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+   "language": "Rust",
+   "stars_today": "553",
+   "url": "https://github.com/AlexsJones/llmfit"
+  },
+  {
+   "repo": "KeygraphHQ/shannon",
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "language": "TypeScript",
+   "stars_today": "672",
+   "url": "https://github.com/KeygraphHQ/shannon"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "language": "Python",
+   "stars_today": "676",
+   "url": "https://github.com/NousResearch/hermes-agent"
+  }
+ ],
+ "papers": [
+  {
+   "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+   "url": "http://arxiv.org/abs/2612.19037v1",
+   "published": "2026-12-11T18:59:57Z",
+   "abstract": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net labels and wiring connections, then reason about the relationships between these elements, before generating the structured Python code that produces native KiCad schematic designs to complete an end-to-end engineering workflow. We evaluate 13 representative VLMs on SCHetch in terms of symbol retrieval, e"
+  },
+  {
+   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+   "url": "http://arxiv.org/abs/2612.19034v1",
+   "published": "2026-12-11T18:59:41Z",
+   "abstract": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipula"
+  },
+  {
+   "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+   "url": "http://arxiv.org/abs/2612.19031v1",
+   "published": "2026-12-11T18:59:07Z",
+   "abstract": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement improves compliance when central monitoring is limited. However, when agents continue learning without sanctions, no regime sustains its enforcement-phase compliance. To close this internalisation gap, we introduce a self-sanction critic that learns the sanctions associated with an agent's actions and applies the predicted cost internally once external enforcement is withdrawn. The critic internalised "
+  },
+  {
+   "title": "EigenMark : Robust and Undetectable Image Watermarking",
+   "url": "http://arxiv.org/abs/2612.19030v1",
+   "published": "2026-12-11T18:59:06Z",
+   "abstract": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error after editing and diffusion inversion. Motivated by the observation that different edits affect different latent directions, we analyze how editing perturbations propagate through diffusion inversion. Under a Gaussian data model, we show that inversion can attenuate perturbations along directions with large data variance. Drawing on high-dimensional covariance estimation, we learn stable subspaces"
+  },
+  {
+   "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+   "url": "http://arxiv.org/abs/2612.19029v1",
+   "published": "2026-12-11T18:59:04Z",
+   "abstract": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale frequency interactions caused by non-linearities. Alongside our method, we introduce The Non-Linear Six (The NL6), a curated benchmark designed to systematically isolate distinct classes of algebraic non-linearities without geometric confounding. ParaNO improves over SotA baselines by $23\\%$ on Navier-Stokes, by $13\\%$ and $22\\%$ on two benchmarks from The Well, and reduces errors by factors of $1"
+  },
+  {
+   "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+   "url": "http://arxiv.org/abs/2612.19027v1",
+   "published": "2026-12-11T18:58:56Z",
+   "abstract": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs with similar form and shared meaning across related languages, covering 21 Slavic and Germanic languages in Latin and Cyrillic script. We use it in ABX-style meaning-discrimination probes on matched models that differ only in their input representation, probing isolated words, words in context, full sentences, and isolated letters across scripts. We find that character and PIXEL models align isolated true friends almost perfectly, whereas "
+  },
+  {
+   "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+   "url": "http://arxiv.org/abs/2612.19026v1",
+   "published": "2026-12-11T18:58:44Z",
+   "abstract": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$τ$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate markets through autonomous agents. We evaluate user and provider utility in both symmetric (the same model represents users and providers) and asymmetric (different models represent the two sides) settings, studying how model choi"
+  },
+  {
+   "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+   "url": "http://arxiv.org/abs/2612.19022v1",
+   "published": "2026-12-11T18:57:36Z",
+   "abstract": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. In each round, the agent defines a candidate polymer family with a substructure query and selects a batch of polymers ranked by a graph neural network (GNN) trained on MD data. It then revises its search from categorical MD outcomes, which indicate"
+  },
+  {
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "url": "http://arxiv.org/abs/2612.19018v1",
+   "published": "2026-12-11T18:56:09Z",
+   "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that"
+  },
+  {
+   "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+   "url": "http://arxiv.org/abs/2612.19017v1",
+   "published": "2026-12-11T18:56:07Z",
+   "abstract": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solving tasks within equational theories---sets of equational axioms that define an algebraic structure. This area of math is particularly useful for model evaluation due to the ease of instantiating diverse, self-contained theories that are rarely described in literature, as well as the possibility of using automated reasoning tools to generate problems within these theories which remain difficult for frontier language models. Our experimen"
+  },
+  {
+   "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
+   "url": "http://arxiv.org/abs/2612.19015v1",
+   "published": "2026-12-11T18:55:43Z",
+   "abstract": "Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity of triggers. Neglecting this factor can render comparisons between attacks incomplete and potentially misleading, since differences in input-dependent behavior which influence the learnability of backdoor attacks remain unaccounted for. In this paper, we argue that a principled metric for measuring sample-specificity is necessary to enable fair and comprehensive evaluation. We first establish a universal representation of the poison sample generation process and theoretically demonstrate that sample-specificity arises exclusively from its nonlinear components. Based on this structural insight, we propose a dual-model evaluation framework, termed Sample-Specific Trigger Complexity (SSTC), wh"
+  },
+  {
+   "title": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
+   "url": "http://arxiv.org/abs/2612.18998v1",
+   "published": "2026-12-11T18:48:56Z",
+   "abstract": "We propose a learning framework for families of two-stage stochastic programs (2SP) with binary first-stage decisions and continuous recourse. Rather than fitting the recourse value at sampled decisions, a graph neural network predicts either a score for each first-stage variable or a (possibly infeasible) solution. The framework then obtains a decision by optimizing a surrogate objective with these scores over the original first-stage feasible set (score-based policy) or by projecting the solution onto that set (direct policy); for binary variables, both reduce to a linear objective over the original first-stage variables and constraints. The policies are trained with an objective-based loss, which requires no labels, or with an imitation-based loss. Each 2SP instance is represented using a bipartite graph whose size does not depend on the number of scenarios. On stochastic capacitated "
+  }
+ ]
+}

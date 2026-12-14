@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-15",
+ "summary": "今天：《GitHub Sponsors仍拖欠开源开发者数千美元》指出，部分开源开发者通过 GitHub Sponsors 应收的赞助款长期未到账，涉及金额达数千美元。Google Antigravity CLI 的一个 issue 记录到，约 25 MB 的后台任务日志在约 3.5 小时内被写入 287 GB。借助沙箱和 SQLite FTS5 搜索，context-mode 插件把工具输出隔离在编码智能体上下文窗口之外，将上下文中的字节数减少约 99%，兼容十余种智能体。SCHetch 基准包含 2171 个真实硬件设计样本，并评估了 13 个代表性视觉语言模型在符号检索等任务上的表现。AlexsJones/llmfit 汇集数百个模型与提供商，用户执行一条命令即可筛选出当前硬件能运行的模型。\n转向：相比工具输出直接进入编码智能体上下文窗口的旧做法，context-mode 把工具输出隔离在上下文之外、靠沙箱和 SQLite FTS5 搜索按需取回，把上下文字节数减少约 99%，全量保留工具输出的做法正在被替换。方向是从「把工具输出整段塞进上下文窗口」转向「隔离输出、检索后按需注入」，这类做法的变多。\n对你：在 Pi harness 的 Terminal-Bench 任务中接入 mksglu/context-mode，记录接入前后工具输出占用上下文的字节数（对照条目所称约 99% 缩减）和任务通过率。",
+ "movie": {
+  "title": "Her",
+  "year": 2013,
+  "director": "Spike Jonze",
+  "reason": "把抽象的 AI 讨论拉回真实关系与投射",
+  "tags": [
+   "film"
+  ]
+ },
+ "book": {
+  "title": "The Craft of Research",
+  "author": "Wayne C. Booth 等",
+  "chapter": "Making Good Arguments",
+  "reason": "论点、理由、证据、反驳拆成可检查的结构",
+  "tags": [
+   "book"
+  ]
+ },
+ "items": [
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "published": "2026-12-14T12:40:17+00:00",
+   "summary": "Hacker News 上关于 DeepSeek-v4.1-Flash-1214 的讨论获得 1744 分和 757 条评论，热度很高。讨论围绕 DeepSeek API 文档中的更新说明展开，关注新模型版本的能力、性能、价格、接口兼容性和实际使用体验，也有网友比较同类模型并交流部署与调用细节。整体反映出开发者对 DeepSeek 新版本发布的高度关注和密集技术讨论。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "published": "2026-12-14T11:52:31+00:00",
+   "summary": "该Hacker News讨论围绕文章《GitHub Sponsors仍拖欠开源开发者数千美元》展开，获得1615分和251条评论。文章指出部分开源开发者通过GitHub Sponsors获得的赞助款长期未到账，涉及金额达数千美元。评论者讨论付款延迟的可能原因、平台沟通与透明度不足，以及对依赖赞助的开源维护者的实际影响，并比较Open Collective、直接捐赠等替代渠道。不少人呼吁GitHub说明结算流程和补救措施，也有人建议开发者分散收入来源。讨论反映出开源可持续资金工具在可靠性与问责机制上的信任问题。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Skydive",
+   "url": "https://openai.com/index/meet-skydive/",
+   "published": "2026-12-14T19:02:44+00:00",
+   "summary": "Hacker News 上关于 OpenAI 发布 Skydive 的帖子获得 809 分和 778 条评论，讨论热度很高。评论既关注 Skydive 的技术能力与演示效果，也质疑其实际可用性、成本、隐私和安全边界，并与同类产品进行比较。部分讨论聚焦 OpenAI 的发布方式和宣传措辞，另一些则关心开发者集成、开放程度以及对现有工作流的影响。整体呈现技术乐观与审慎质疑并存的氛围。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Permission received from Arm to keep running this site",
+   "url": "https://arm.jonpalmisc.com/?date=20261214",
+   "published": "2026-12-14T18:28:49+00:00",
+   "summary": "一位开发者分享消息称，Arm 公司已同意其网站继续运营，该站此前因涉及 Arm 相关技术或商标而存在合规顾虑。作者在页面上说明了与 Arm 沟通的经过。该帖在 Hacker News 获得近六百点赞和七十多条评论，讨论集中在 Arm 对个人项目与小型站点的授权尺度、其商标和知识产权政策是否过于严格，以及技术爱好者项目在商业公司许可下长期存续的可行性，也有人称赞 Arm 此次处理相对友好，并建议作者保留书面许可作为凭据。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "HashiCorp HCP Terraform is still down after the weekend",
+   "url": "https://status.hashicorp.com",
+   "published": "2026-12-14T12:58:59+00:00",
+   "summary": "Hacker News 上关于 HashiCorp HCP Terraform 周末后仍处于宕机状态的讨论热度很高，获得508分和320条评论。帖子指向 HashiCorp 状态页，社区关注故障持续时间、对依赖 Terraform 工作流的团队影响、状态页沟通与恢复进展，并讨论托管服务可靠性和应急迁移等话题。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "published": "2026-12-14T10:40:24+00:00",
+   "summary": "该讨论围绕 Google Antigravity CLI 的一个 issue 展开：约 25 MB 的后台任务日志在约 3.5 小时内被写入 287 GB，暴露出严重的日志写入放大问题。HN 评论者分析可能的日志轮转、重试或调试输出循环，讨论其对磁盘、SSD 寿命和 CI 环境的危害，并呼吁修复日志限额、限速、轮转与可观测性，同时质疑测试覆盖和后台任务设计。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Tell Congress: No ID Checks for Open Models",
+   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+   "published": "2026-12-14T16:32:17+00:00",
+   "summary": "Hacker News 上围绕题为 Tell Congress: No ID Checks for Open Models 的讨论获得 362 分和 68 条评论。帖子链接到 OSAIDefense 发起的 Stop the Trace Act 行动页面，呼吁国会不要对开放模型实施身份检查，认为强制验证会损害开源 AI 创新、隐私与开发者自由。评论者就立法目的、滥用风险、合规成本及对开源生态的影响展开辩论，关注监管如何在安全与开放之间取得平衡。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Gemini Agent",
+   "url": "https://gemini.google/overview/agent/",
+   "published": "2026-12-14T17:12:31+00:00",
+   "summary": "Hacker News 上题为 Gemini Agent 的讨论获得339分和178条评论，链接指向谷歌 Gemini Agent 概览页。参与者围绕该代理产品的任务自动化能力、与现有AI代理的差异、可靠性与权限安全、实际使用场景及定价展开讨论，并关注其能否从演示走向稳定可用的工作流工具。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "No home",
+   "url": "https://ethanmarcotte.com/wrote/no-home/",
+   "published": "2026-12-14T18:15:13+00:00",
+   "summary": "这篇 Hacker News 讨论围绕 Ethan Marcotte 的文章《No home》展开，关注个人网站在平台化互联网中的处境，以及“拥有自己的网站”是否仍是数字生活的家。评论者从独立博客、社交平台依赖、内容存档、链接腐烂、AI 抓取和托管成本等角度交换看法，并争论个人网站的价值与可持续性。整体讨论既带有对早期开放网络的怀旧，也强调自主发布的重要性，同时指出维护成本与传播困境。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Service Degradation on Microsoft 365",
+   "url": "https://status.cloud.microsoft/#2026-12-14",
+   "published": "2026-12-14T15:21:29+00:00",
+   "summary": "Hacker News 上围绕 Microsoft 365 服务降级展开讨论，帖子链接到微软云状态页，获得 238 分和 100 条评论。评论者关注故障影响范围、官方通报是否及时透明、状态页信息更新质量，以及企业对云端办公套件的依赖和应急准备。讨论也涉及服务降级与完全中断的区别、用户自行排查经验，以及对微软沟通方式和恢复进度的评价。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "published": "2026-12-15",
+   "summary": "HyperFrames 是 HeyGen 推出的开源 AI 视频编辑器，使用 TypeScript 开发。它支持编辑自有素材，也可借助 Claude Code、Codex 或免费的 Studio 应用创建和重制视频。项目以 HTML 编写画面并渲染为 MP4，把网页技术融入视频制作流程。今日新增 1,923 星，关注度较高。",
+   "categories": [
+    "TypeScript"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "published": "2026-12-15",
+   "summary": "context-mode 是一个免费开源的本地插件，能将工具输出隔离在编码智能体的上下文窗口之外。它通过沙箱和 SQLite FTS5 搜索，使上下文中的字节数减少约 99%，兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等十余种智能体，并且不包含任何遥测。该项目使用 JavaScript 编写，今日新增约 1,524 颗星。",
+   "categories": [
+    "JavaScript"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "abhinavxd/libredesk",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "published": "2026-12-15",
+   "summary": "LibreDesk 是一个用 Go 语言编写的开源自助客服工单系统，采用单一二进制文件部署，安装和运维都非常轻量。它面向需要自建客服平台的中小团队，可作为 Intercom、Zendesk、Chatwoot 的替代方案。项目支持多渠道会话接入、工单分配与团队协作，数据完全掌握在自己手中，无需依赖第三方云服务，适合注重隐私与成本控制的场景，今日在 GitHub 上新增七百余星。",
+   "categories": [
+    "Go"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "horizon-rust/horizon",
+   "url": "https://github.com/horizon-rust/horizon",
+   "published": "2026-12-15",
+   "summary": "horizon-rust/horizon 是一个用 Rust 语言重写 Minecraft 26.3 的开源项目。它尝试借助 Rust 在性能与内存安全方面的特性，重新实现这款经典沙盒游戏的核心逻辑，为游戏开发者与系统编程爱好者提供了新的参考。该项目今日在 GitHub 新增 131 星，关注度持续上升。",
+   "categories": [
+    "Rust"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "openai/skills",
+   "url": "https://github.com/openai/skills",
+   "published": "2026-12-15",
+   "summary": "openai/skills 是 OpenAI 推出的 Codex 技能目录项目，采用 Python 编写，集中收录可供 Codex 使用的技能定义与示例，方便开发者按需查找、复用和扩展。项目今日新增 185 星，体现出社区对智能助手技能化能力的关注。借助该目录，用户可以快速为编码助手配置实用功能，减少从零编写技能的重复工作，并促进技能资源的共享与积累。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "Alishahryar1/free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "published": "2026-12-15",
+   "summary": "该项目是 GitHub 上的 Python 开源项目 Alishahryar1/free-claude-code，旨在让用户免费使用 Claude Code、Codex、Antigravity、VSCode、Pi、OpenCode 等十余种 harness，累计提供超过 13 亿免费 token。它支持在终端、应用、IDE、手机以及浏览器中运行原生会话，实现多 harness 与多模型协作，并支持语音功能，强调符合服务条款。项目今日新增约 500 星。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "published": "2026-12-15",
+   "summary": "Hentai-Park 是一个使用 TypeScript 开发的跨平台成人内容聚合客户端，汇集图集、视频、音声、小说与游戏等多种资源。它提供聚合搜索与排行榜功能，方便用户统一查找内容，同时支持在线阅读与播放、订阅追更、离线下载，并内置隐私保护机制，便于在不同设备上管理浏览记录与收藏。项目今日新增约三千三百余星标，关注度增长显著。",
+   "categories": [
+    "TypeScript"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "AlexsJones/llmfit",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "published": "2026-12-15",
+   "summary": "AlexsJones/llmfit 是一个用 Rust 编写的 GitHub 开源项目，汇集数百个模型与提供商，用户只需一条命令即可判断哪些模型能在当前硬件上运行。项目今日新增 553 星，关注度较高。它面向本地大模型部署与选型场景，帮助用户根据自身硬件条件快速筛选可行模型和提供方，减少逐一测试与配置的成本，让模型运行可行性评估更直接高效。",
+   "categories": [
+    "Rust"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "KeygraphHQ/shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "published": "2026-12-15",
+   "summary": "Shannon是一个用TypeScript开发的开源AI渗透测试工具，面向Web应用和API。它能够分析项目源代码，识别潜在攻击向量，并实际执行漏洞利用来验证安全漏洞，帮助开发团队在生产环境上线前发现并修复风险。项目今日新增672颗星，受到较多关注。这种自动化测试方式降低了安全评估门槛，适合在开发流程中持续使用。",
+   "categories": [
+    "TypeScript"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "published": "2026-12-15",
+   "summary": "Hermes Agent 是 NousResearch 开源的智能体项目，使用 Python 编写，核心理念是随用户一同成长。它将对话、记忆与工具调用结合起来，让智能体在持续交互中积累经验并调整自身行为，从而更贴合使用者的习惯与需求。项目结构清晰，便于开发者扩展自定义技能并接入不同模型，适合构建长期陪伴式的个人助理或自动化工作流。发布后在 GitHub 上获得广泛关注，今日新增约 676 颗星，反映出社区对可成长型开源智能体框架的浓厚兴趣。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+   "url": "http://arxiv.org/abs/2612.19037v1",
+   "published": "2026-12-15",
+   "summary": "本文介绍SCHetch，一个用于从图像可验证重建印刷电路板原理图的基准，包含2171个真实硬件设计样本。该任务要求视觉语言模型识别参考图中的电路符号、网络标签和连线等数百个视觉元素，推理元素间关系，并生成结构化Python代码以产出原生KiCad原理图，完成端到端工程流程。作者评估了13个代表性视觉语言模型在符号检索等维度的表现，为复杂工程图理解与可验证设计重建提供了测试平台。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+   "url": "http://arxiv.org/abs/2612.19034v1",
+   "published": "2026-12-15",
+   "summary": "该论文提出PLAMI，一种面向长时程机器人操作的高效智能体框架。视觉语言动作模型擅长高效执行动作，但在长时程推理与失败恢复方面能力有限；通用智能体具备推理和适应能力，直接控制机器人却带来显著推理开销。PLAMI通过规划、监控与干预机制协调冻结的VLA策略：将子任务委托给策略执行，并生成结构化执行报告和紧凑视觉摘要，以评估进度、诊断失败；执行失败时，智能体判断是重试策略还是通过直接控制进行针对性修正，从而兼顾高效学习技能与按需启用智能体操作。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+   "url": "http://arxiv.org/abs/2612.19031v1",
+   "published": "2026-12-15",
+   "summary": "本文研究多智能体系统中的规范内化问题，即智能体在外部制裁停止后是否仍遵守规范。作者比较集中式个体制裁、集中式群体制裁、去中心化同伴制裁及其混合机制，发现集中监控受限时混合执行可提高合规性，但撤除制裁后各机制均无法维持执行阶段的合规水平。为此提出自我制裁评论器，学习智能体行为对应的制裁成本，并在外部执行撤销后将该成本内部化，从而缩小规范内化差距。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "EigenMark : Robust and Undetectable Image Watermarking",
+   "url": "http://arxiv.org/abs/2612.19030v1",
+   "published": "2026-12-15",
+   "summary": "本文研究面向扩散模型的鲁棒且计算不可检测的图像水印。针对裁剪缩放等编辑在保持视觉内容的同时显著扰动恢复潜变量并使水印检测困难的问题，提出EigenMark水印方案，融合密码学、信号处理、扩散理论和高维统计。其核心是识别用于嵌入水印的稳定子空间，使编辑与扩散反演后的恢复误差较小。作者分析编辑扰动经扩散反演的传播规律，并在高斯数据模型下说明反演会衰减大方差方向上的扰动，进而利用高维协方差估计学习稳定子空间。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+   "url": "http://arxiv.org/abs/2612.19029v1",
+   "published": "2026-12-15",
+   "summary": "本文提出ParaNO，一种基于Fourier的神经算子，其理论根植于副微分演算，并利用Bony分解高效学习非线性引起的跨尺度频率相互作用。为系统评估非线性建模能力，作者还提出Non-Linear Six基准，用于在不引入几何混杂的情况下隔离不同代数非线性类别。实验显示，ParaNO在Navier-Stokes上较当前最优基线提升23%，在The Well的两个基准上分别提升13%和22%，并显著降低误差。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+   "url": "http://arxiv.org/abs/2612.19027v1",
+   "published": "2026-12-15",
+   "summary": "该论文研究子词、字符和像素等输入表示对跨语言高表层相似词对齐的影响。子词分词器常把密切相关的词形切分为完全不同的词元。作者构建了覆盖21种斯拉夫和日耳曼语言的真朋友词对数据集，这些词对在拉丁字母和西里尔字母书写下形式相似且意义相同。研究在仅输入表示不同的匹配模型上进行ABX式意义辨别探测，覆盖孤立词、语境词、完整句子和跨文字字母，发现字符和像素模型能几乎完美对齐孤立的真朋友词对。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+   "url": "http://arxiv.org/abs/2612.19026v1",
+   "published": "2026-12-15",
+   "summary": "本文提出AτA基准，用于评估代理经济中的多智能体交互。现有基准多考察智能体与单一用户的隔离交互，难以反映真实市场中多方竞争目标与约束对结果的影响。AτA让用户与服务提供方均通过自主智能体参与市场，并在对称设置（同一模型代表双方）和非对称设置（不同模型代表双方）下评估双方效用，研究模型选择如何影响市场互动与整体结果。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+   "url": "http://arxiv.org/abs/2612.19022v1",
+   "published": "2026-12-15",
+   "summary": "本文提出PolyCoSci，一种面向聚合物发现的循环智能体框架，将大语言模型智能体与分子动力学模拟及图神经网络结合。针对无定形聚合物热导率普遍较低且候选化学空间巨大、模拟成本高的问题，该框架模拟领域专家逐轮利用结构性能关系选择聚合物家族的过程。每轮中，智能体从先前结果出发，通过子结构查询定义候选家族，并选取由图神经网络排序的一批聚合物，再依据分子动力学模拟的分类结果修正后续搜索。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "AI Engineer",
+   "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
+   "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
+   "published": "2026-12-14",
+   "summary": "Tessl 的 Debois 讲清多人软件工厂如何让多个 AI 代理并行改代码、合并结果并处理冲突。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/jff02Et8VvA/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "AI Engineer",
+   "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+   "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
+   "published": "2026-12-14",
+   "summary": "Cognition 演示 Devin 将需求拆成并行子任务并自动执行，展示 AI 软件工程师完整工作流。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/G5HSZdJKzCQ/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "Y Combinator",
+   "title": "How Ollama Stays Lean While Serving 10 Million Developers",
+   "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+   "published": "2026-12-08",
+   "summary": "视频讲Ollama用单二进制和按需加载模型服务1000万开发者，展示小团队压缩依赖与内存的具体做法。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/kVrbqGu1NQM/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "Y Combinator",
+   "title": "Robotics Hype vs. Reality | YC Paper Club",
+   "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
+   "published": "2026-12-07",
+   "summary": "YC Paper Club这期用对比方法把机器人行业的宣传口径与实际落地逐一拆开。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/JPt21ArQ8Ec/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "Anthropic",
+   "title": "What could AI help us discover?",
+   "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+   "published": "2026-12-11",
+   "summary": "讲者以 AlphaFold 预测 2 亿个蛋白质结构为例，说明 AI 把几十年的结构生物学工作压缩到了一年。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/eog15BLdmh4/hqdefault.jpg"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "published": "2026-12-15",
+   "summary": "HN讨论获1744分、757条评论，涉及DeepSeek API更新后的能力、性能、价格与兼容性。",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "published": "2026-12-15",
+   "summary": "部分开发者赞助款长期未到账、涉及数千美元，评论追问平台结算与透明度，",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "published": "2026-12-15",
+   "summary": "它支持编辑自有素材，以 HTML 编写画面并渲染为 MP4，也可用 Claude Code、Codex 或免费 Studio 创建和重制视频，今日新增 1,923 星。",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "published": "2026-12-15",
+   "summary": "它用沙箱和 SQLite FTS5 把工具输出隔离在上下文窗口外，使上下文字节减少约 99%，并兼容十余种智能",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  }
+ ]
+}
