@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "points": 1540,
+   "comments": 756,
+   "published": "2026-12-15T16:03:32+00:00",
+   "hn_id": "50906571"
+  },
+  {
+   "title": "Ask HN: How do I stop getting dumber",
+   "url": "https://news.ycombinator.com/item?id=50906074",
+   "points": 506,
+   "comments": 376,
+   "published": "2026-12-15T15:26:14+00:00",
+   "hn_id": "50906074"
+  },
+  {
+   "title": "Principles of Loop Engineering",
+   "url": "https://jonathannen.com/principles-of-loop-engineering/",
+   "points": 489,
+   "comments": 326,
+   "published": "2026-12-15T11:35:41+00:00",
+   "hn_id": "50903585"
+  },
+  {
+   "title": "OpenPilot 1.0",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "points": 418,
+   "comments": 149,
+   "published": "2026-12-15T19:14:36+00:00",
+   "hn_id": "50909348"
+  },
+  {
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "points": 270,
+   "comments": 83,
+   "published": "2026-12-15T14:53:47+00:00",
+   "hn_id": "50905666"
+  },
+  {
+   "title": "ZRuby: A Ruby Implementation in Zig",
+   "url": "https://github.com/tenderlove/zruby",
+   "points": 177,
+   "comments": 29,
+   "published": "2026-12-15T15:31:05+00:00",
+   "hn_id": "50906148"
+  },
+  {
+   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+   "url": "https://news.ycombinator.com/item?id=50908326",
+   "points": 176,
+   "comments": 175,
+   "published": "2026-12-15T18:02:09+00:00",
+   "hn_id": "50908326"
+  },
+  {
+   "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+   "url": "https://www.health100.com/phr_privacy_policy",
+   "points": 169,
+   "comments": 49,
+   "published": "2026-12-15T20:48:44+00:00",
+   "hn_id": "50910525"
+  },
+  {
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "points": 136,
+   "comments": 85,
+   "published": "2026-12-15T16:19:24+00:00",
+   "hn_id": "50906767"
+  },
+  {
+   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+   "url": "https://github.com/rfgplk/fibmalloc",
+   "points": 124,
+   "comments": 29,
+   "published": "2026-12-15T17:26:23+00:00",
+   "hn_id": "50907779"
+  },
+  {
+   "title": "Ask HN: Is Hacker News getting slower?",
+   "url": "https://news.ycombinator.com/item?id=50910683",
+   "points": 116,
+   "comments": 65,
+   "published": "2026-12-15T21:02:43+00:00",
+   "hn_id": "50910683"
+  },
+  {
+   "title": "This Weight Does Not Spark Joy",
+   "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+   "points": 97,
+   "comments": 14,
+   "published": "2026-12-15T14:54:02+00:00",
+   "hn_id": "50905672"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "language": "Python",
+   "stars_today": "1,689",
+   "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+   "repo": "heygen-com/hyperframes",
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "language": "TypeScript",
+   "stars_today": "3,188",
+   "url": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "desc": "The agent that grows with you",
+   "language": "Python",
+   "stars_today": "671",
+   "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+   "repo": "horizon-rust/horizon",
+   "desc": "Minecraft 26.3 rewritten in Rust.",
+   "language": "Rust",
+   "stars_today": "1,215",
+   "url": "https://github.com/horizon-rust/horizon"
+  },
+  {
+   "repo": "twobirdsfly/Hentai-Park",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "language": "TypeScript",
+   "stars_today": "2,655",
+   "url": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  {
+   "repo": "obra/superpowers",
+   "desc": "An agentic skills framework &amp; software development methodology that works.",
+   "language": "Shell",
+   "stars_today": "589",
+   "url": "https://github.com/obra/superpowers"
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "language": "JavaScript",
+   "stars_today": "970",
+   "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+   "language": "Python",
+   "stars_today": "109",
+   "url": "https://github.com/shiyu-coder/Kronos"
+  },
+  {
+   "repo": "mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "language": "Shell",
+   "stars_today": "904",
+   "url": "https://github.com/mattpocock/skills"
+  },
+  {
+   "repo": "danieldaeschle/rusty-teams",
+   "desc": "A fast, native Microsoft Teams chat client.",
+   "language": "Rust",
+   "stars_today": "616",
+   "url": "https://github.com/danieldaeschle/rusty-teams"
+  }
+ ],
+ "papers": [
+  {
+   "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+   "url": "http://arxiv.org/abs/2612.22962v1",
+   "published": "2026-12-14T18:59:51Z",
+   "abstract": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget specifies how much tracking performance may be sacrificed to ensure safety. In the outer problem, we search for the optimal budget. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic e"
+  },
+  {
+   "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+   "url": "http://arxiv.org/abs/2612.22960v1",
+   "published": "2026-12-14T18:59:41Z",
+   "abstract": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate. The gain minimizes the posterior covariance within the retained input-free linear correction subspace under the adopted moment approximation. Numerical verification establishes the affine-limit equivalence and the input-cancellation identities. Two three-story shear-building benchmarks are investigated: a linear mechanical system with unknown stiffness and damping, and a system with first-story Bouc--Wen hysteresis in which the internal state and three shape parameters are additionally e"
+  },
+  {
+   "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+   "url": "http://arxiv.org/abs/2612.22959v1",
+   "published": "2026-12-14T18:59:36Z",
+   "abstract": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the VLA have different strengths across atom types. Based on this finding, we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. An LLM planner translates the instruction into a task-lev"
+  },
+  {
+   "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+   "url": "http://arxiv.org/abs/2612.22953v1",
+   "published": "2026-12-14T18:59:16Z",
+   "abstract": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model by planting key-dependent signals into the policies of agents trained inside it. The watermark can later be recovered by querying the agent alone to determine whether the agent was trained in a given world model. To embed the watermark, the owner of a world model uses a secret key to select certain latent states, referred to as anchor latents, and pairs each anchor latent with an anchor action. The world model is then slightly biased whenever an agent takes the anchor action near an anchor laten"
+  },
+  {
+   "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+   "url": "http://arxiv.org/abs/2612.22952v1",
+   "published": "2026-12-14T18:59:13Z",
+   "abstract": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical premise and one that injects a physical contradiction. Across all four models, solvers catch nearly every contradiction yet leave deleted premises largely unflagged, even on open gaps that textbook conventions do not settle. Asking solvers to compare two explicit readings restores gap flagging without raising false alarms, and flagging drops away when the alternative reading does not change the physical answer. Asking models to state their assumptions before solving has a different effect: it makes"
+  },
+  {
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+   "url": "http://arxiv.org/abs/2612.22951v1",
+   "published": "2026-12-14T18:59:05Z",
+   "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World"
+  },
+  {
+   "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+   "url": "http://arxiv.org/abs/2612.22939v1",
+   "published": "2026-12-14T18:57:58Z",
+   "abstract": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs monitor their own behavior across turns, and how such monitoring relates to the occurrence of MT failures, remains poorly understood. Existing diagnoses primarily rely on anecdotal or text-based analyses, revealing little about when or why such issues emerge. We present the first systematic study of how behavioral and internal signatures of metacognition and MT failures manifest and co-evolve across conversational trajectories. Adapting from established paradigms in psychology, we elicit 8 types of metacognitive judgments from LLMs in MT "
+  },
+  {
+   "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+   "url": "http://arxiv.org/abs/2612.22935v1",
+   "published": "2026-12-14T18:57:31Z",
+   "abstract": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size that shrinks as contexts grow, and existing engines miss it: serial execution forfeits up to 6.35x decode throughput, and datacenter-style continuous batching loses up to 1.86x. We present BigRabbit, an offloaded MoE serving engine that keeps the batch right-sized throughout serving. BigRabbit rests on three ideas: (1) a performance model that predicts expert misses from only two workload parameters and provably has a unique optimal batch size; (2) an online learner that tracks this optimum, which we prove approximates an offline clairvoyant schedule without knowing future "
+  },
+  {
+   "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+   "url": "http://arxiv.org/abs/2612.22933v1",
+   "published": "2026-12-14T18:57:06Z",
+   "abstract": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience. To systematically study autonomous model improvement, we introduce four levels of training autonomy and ZevoBench, a benchmark framework with reference training configurations and separate validation and held-out test suites. We evaluate Zevo on general-purpose instruction tuning of a 32B language model and domain-specific model improvement in math, medicine, and"
+  },
+  {
+   "title": "The minimax regret of convex bandits on an interval",
+   "url": "http://arxiv.org/abs/2612.22929v1",
+   "published": "2026-12-14T18:56:14Z",
+   "abstract": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses chosen as functions of past actions and observations, with conditionally centered noise of bounded variance. For a fixed unknown loss with such noise the order is $\\sqrt T$. In the lower bound the successive minimizers lie in nested intervals. For the upper bound we track the conditional probabilities that the best point in hindsight lies in each of a family of dyadic intervals."
+  },
+  {
+   "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+   "url": "http://arxiv.org/abs/2612.22921v1",
+   "published": "2026-12-14T18:54:06Z",
+   "abstract": "Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the agent is actually forgetting has rarely been examined. To examine this, we probe the actor, the critic, and the shared encoder of actor-critic agents throughout continual training. We find that forgetting is far from uniform. The critic's value error rises first, the policy's divergence follows, and the shared representation still encodes past-task information after task performance has collapsed. Yet when the same protection budget is placed on one component at a time, protecting the actor preserves past-task performance and protecting the critic preserves the least. Guided by these findings, we introduce COMPASS"
+  },
+  {
+   "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+   "url": "http://arxiv.org/abs/2612.22920v1",
+   "published": "2026-12-14T18:54:04Z",
+   "abstract": "Freezing a task-specific adapter does not guarantee unchanged predictions when shared parameters remain trainable. In shared-private parameter-efficient fine-tuning, later tasks can change shared LoRA parameters and thereby alter an earlier task's predictive distribution. We call this change shared drift. We study maintenance in systems where all tasks continue to use the same updated shared state. Private Functional Maintenance (PFM) stores target inputs and logits after initial target training. At each scheduled repair, PFM holds the current shared state fixed and retunes only the earlier task's existing private adapter by knowledge distillation (PFM-KD). In a 36-run TweetEval grid, 30 runs meet the acquisition criterion; 28 of these exhibit persistent harm without maintenance. Estimated score gains with PFM are positive in all 28 cases. In a controlled mixed-task stream, periodic PFM "
+  }
+ ]
+}
