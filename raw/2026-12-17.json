@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "The end of Anna's Archive",
+   "url": "https://annas-archive.gl/",
+   "points": 1785,
+   "comments": 398,
+   "published": "2026-12-16T18:58:40+00:00",
+   "hn_id": "50924202"
+  },
+  {
+   "title": "Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "points": 600,
+   "comments": 287,
+   "published": "2026-12-16T16:03:28+00:00",
+   "hn_id": "50921547"
+  },
+  {
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "points": 523,
+   "comments": 210,
+   "published": "2026-12-16T15:54:59+00:00",
+   "hn_id": "50921426"
+  },
+  {
+   "title": "Own Your Phone Initiative",
+   "url": "https://www.ownyourphone.org/",
+   "points": 437,
+   "comments": 146,
+   "published": "2026-12-16T19:58:25+00:00",
+   "hn_id": "50925154"
+  },
+  {
+   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+   "url": "https://cloud-lab-lovis.vercel.app",
+   "points": 423,
+   "comments": 84,
+   "published": "2026-12-16T10:14:21+00:00",
+   "hn_id": "50917360"
+  },
+  {
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "points": 390,
+   "comments": 175,
+   "published": "2026-12-16T14:29:14+00:00",
+   "hn_id": "50920167"
+  },
+  {
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "points": 379,
+   "comments": 101,
+   "published": "2026-12-16T15:19:06+00:00",
+   "hn_id": "50920909"
+  },
+  {
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "url": "https://www.allstate.com/serviceupdate",
+   "points": 373,
+   "comments": 286,
+   "published": "2026-12-16T16:22:03+00:00",
+   "hn_id": "50921788"
+  },
+  {
+   "title": "AI undermines decades of research on effective problem solving",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "points": 310,
+   "comments": 128,
+   "published": "2026-12-16T16:23:17+00:00",
+   "hn_id": "50921804"
+  },
+  {
+   "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+   "url": "https://blog.ui.com/article/introducing-unifi-remote",
+   "points": 267,
+   "comments": 116,
+   "published": "2026-12-16T12:02:30+00:00",
+   "hn_id": "50918356"
+  },
+  {
+   "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "points": 248,
+   "comments": 67,
+   "published": "2026-12-16T19:19:40+00:00",
+   "hn_id": "50924548"
+  },
+  {
+   "title": "Decoupling the Unix Dynamic Linker from the C Library",
+   "url": "https://arxiv.org/abs/2612.23815",
+   "points": 202,
+   "comments": 76,
+   "published": "2026-12-16T14:01:47+00:00",
+   "hn_id": "50919789"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "openai/plugins",
+   "desc": "OpenAI Plugins",
+   "language": "JavaScript",
+   "stars_today": "621",
+   "url": "https://github.com/openai/plugins"
+  },
+  {
+   "repo": "danieldaeschle/rusty-teams",
+   "desc": "A fast, native Microsoft Teams chat client.",
+   "language": "Rust",
+   "stars_today": "830",
+   "url": "https://github.com/danieldaeschle/rusty-teams"
+  },
+  {
+   "repo": "heygen-com/hyperframes",
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "language": "TypeScript",
+   "stars_today": "2,126",
+   "url": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "language": "HTML",
+   "stars_today": "899",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+   "repo": "mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "language": "Shell",
+   "stars_today": "1,313",
+   "url": "https://github.com/mattpocock/skills"
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "language": "Python",
+   "stars_today": "2,615",
+   "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+   "repo": "Zaneris/passenger",
+   "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+   "language": "C#",
+   "stars_today": "521",
+   "url": "https://github.com/Zaneris/passenger"
+  },
+  {
+   "repo": "horizon-rust/horizon",
+   "desc": "Minecraft 26.3 rewritten in Rust.",
+   "language": "Rust",
+   "stars_today": "1,040",
+   "url": "https://github.com/horizon-rust/horizon"
+  },
+  {
+   "repo": "jamwithai/production-agentic-rag-course",
+   "desc": "",
+   "language": "Python",
+   "stars_today": "170",
+   "url": "https://github.com/jamwithai/production-agentic-rag-course"
+  },
+  {
+   "repo": "vllm-project/vllm-ascend",
+   "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+   "language": "Python",
+   "stars_today": "6",
+   "url": "https://github.com/vllm-project/vllm-ascend"
+  }
+ ],
+ "papers": [
+  {
+   "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+   "url": "http://arxiv.org/abs/2612.25148v1",
+   "published": "2026-12-15T18:59:39Z",
+   "abstract": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again. The tracker produces a mask for every fr"
+  },
+  {
+   "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+   "url": "http://arxiv.org/abs/2612.25144v1",
+   "published": "2026-12-15T18:59:02Z",
+   "abstract": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation. PokeBot provides the missing interaction measurements: a person pushing objects with a US$20 force probe and a phone/tablet with LiDAR depth. Our key insight is that foundation vision models can now recover object geometry and motion from a phone's color video and depth, while humans can choose informative pushes from our strong object interaction intuitions. Together, these enable system identification with a single force sensor, without motion capture, multi-axis force/torque sensors "
+  },
+  {
+   "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+   "url": "http://arxiv.org/abs/2612.25141v1",
+   "published": "2026-12-15T18:58:43Z",
+   "abstract": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve image safety, whereas zero-shot prompt rewriting improves image safety but weakens generation quality on benign prompts. We propose SafeUMM, a safety alignment framework for UMMs that combines learned prompt refinement with utility-aware reward design. SafeUMM uses the model's understanding ability to rewrite harmful generation requests into safer alternatives before image synthesis, while leaving benign requests unchanged. To guide this process, we design rewards that balance safety with helpfulness, preservation of benign intent, and image faithfulness."
+  },
+  {
+   "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+   "url": "http://arxiv.org/abs/2612.25139v1",
+   "published": "2026-12-15T18:58:23Z",
+   "abstract": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen. BanDiT ranks the components of the network by their effect on the generated sample, the endpoint of the sampling trajectory, and obtains any sparsity by removing the lowest-ranked units first. Every sparsity is thus served by the same weights, and can change from one sampling step to the next. To recover the quality lost to pruning, we train a small adapter with 0.9% of the parameters, conditioned on the current sparsity. On ImageNet 256x256, a single frozen DiT-XL/2 with 40% of its "
+  },
+  {
+   "title": "The Case for Machine Cognition",
+   "url": "http://arxiv.org/abs/2612.25135v1",
+   "published": "2026-12-15T18:57:25Z",
+   "abstract": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with its own methods, definitions, and standards of evidence. As a result, findings are difficult to compare and sometimes contradictory, and proposals to improve their rigour have themselves developed largely in parallel. We argue that \\textbf{machine cognition}, the study of the cognitive processes (if any) underlying the behaviour of learnt machines, should be established as a branch of cognitive science, complementary to the study of human and non-human animal cognition. Evidence suggests that machines are not wholly distinct from biological cognisers. Yet their characteristics (they can be cop"
+  },
+  {
+   "title": "Training for Track &amp; Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+   "url": "http://arxiv.org/abs/2612.25133v1",
+   "published": "2026-12-15T18:56:58Z",
+   "abstract": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network (GNN) and transformer track-finders with the combinatorial Kalman filter (CKF) tracks of the open ColliderML dataset, on simulated top-quark pair events at a pileup of 200, with one common evaluation. We first establish which published models scale to this high-luminosity environment out of the box. To improve performance, we then explore 37 configurations at a pileup of 0, across graph-based models, object condensation, binned track parameters, MaskFormers and others. We select three representativ"
+  },
+  {
+   "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+   "url": "http://arxiv.org/abs/2612.25128v1",
+   "published": "2026-12-15T18:56:04Z",
+   "abstract": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce Pitch-RoPE, a lightweight side stream that brings rotary position embeddings (RoPE) to pitch. It rotates attention by log-frequency, making intervals invariant to transposition. A third-order chroma bispectrum separates chords that share the same pairwise intervals, such as major and minor. A gate reading only the question learns by itself whether a question needs relative pitch, absolute pitch or neither, without routing labels and even for unseen phrasings. Trained on about 49k pitch items from four synthetic waveforms, Pitch-RoPE on Qwen2.5-Omni-7B raises the of"
+  },
+  {
+   "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+   "url": "http://arxiv.org/abs/2612.25122v1",
+   "published": "2026-12-15T18:54:04Z",
+   "abstract": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separate transferable capability growth from single-task overfitting, we introduce RoboRSIBench, a benchmark and evaluation framework for embodied RSI. Built on continuous simulation environments, RoboRSIBench comprises 30 dynamic, time-critical, and mobile manipulation tasks across kitchen, biological laboratory, and supermarket domains, organized into a three-tier skill-dependency directed acyclic graph (DAG) with fine-grained physical verification. Under a two-stage Playground-Exam protocol, agents allocate a 6,000-control-step practice budget with"
+  },
+  {
+   "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+   "url": "http://arxiv.org/abs/2612.25112v1",
+   "published": "2026-12-15T18:50:58Z",
+   "abstract": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models such as graph neural networks have been used to solve such problems. However, they often underperform, are bottlenecked by expressiveness, or require significant end-user expertise. Recent advances in prior-data fitted networks on tabular data have revolutionized classification and regression on this similar modality. In this paper, we introduce NeoGFM. It is a transformer-based model with neighbour attention trained on synthetic graph prior that support node and link tasks. We introduce a general graph prior generating scheme that creates diverse graphs with complex interactions between node features, targets and topology. We benchmark on 41 real-world datasets using comprehensive evaluatio"
+  },
+  {
+   "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+   "url": "http://arxiv.org/abs/2612.25108v1",
+   "published": "2026-12-15T18:50:03Z",
+   "abstract": "Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods often suffer from the task oblivion issue, where the accuracy on early arrivals collapses as later task-specific models are merged. In this study, we propose an oblivion-resistant continual merging method called Streaming Subspace Tracking (SST) to overcome this issue. In a \"Merging-then-Reconstruction\" framework, SST maintains a shared cumulative task vector and task-specific compact state matrices for each parameter matrix. When a new model arrives, SST updates these rank-$r$ subspaces of the cumulative task vector and transforms all previously stored state matrices so that their represented task-specific components remain consistent with the updated shared components, allowing early task "
+  },
+  {
+   "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+   "url": "http://arxiv.org/abs/2612.25099v1",
+   "published": "2026-12-15T18:44:49Z",
+   "abstract": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate, obscure the link between evidence and recommendations, and make the reasoning behind generated text difficult to verify. To address these problems, we present CPGLM, a model-independent, agentic prototype for rapid clinical practice guideline drafting. CPGLM connects a search guided by population, intervention, comparator and outcomes (PICO) with a guideline generation pipeline that extracts structured trial evidence from the retrieved studies, derives GRADE-style outcome profiles, identifies minimally important difference (MID) and responder threshold context, constructs Evi"
+  },
+  {
+   "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
+   "url": "http://arxiv.org/abs/2612.25092v1",
+   "published": "2026-12-15T18:43:33Z",
+   "abstract": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary selects very different shares of token occurrences. We instead use five common limits on the share of training-token occurrences assigned to rare types. At 10,000 steps, Standard BPE has larger rare-target gaps than Shifted and boundary-free BPE at every limit, on both corpora and in all three seeds. At the 1\\% limit on TinyStories, the gaps are 2.00, 0.44, and 0.47 nats per selected target, respectively. Both variants nevertheless have larger mean whole-validation per-target gaps at this horizon. On TinyStories spans labeled rare by one tokenizer but frequent by another, the larger gap per sourc"
+  }
+ ]
+}
