@@ -5,237 +5,245 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:07:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:04:50 GMT</lastBuildDate>
     <item>
-      <title>2026-12-17 Daily Brief</title>
-      <link>https://news.zhangyvjing.com/reports/2026-12-17.html</link>
-      <guid>https://news.zhangyvjing.com/reports/2026-12-17.html</guid>
-      <pubDate>Wed, 16 Dec 2026 23:07:39 GMT</pubDate>
-      <description>今天：谷歌同意支付 10 亿美元，并与美国联邦贸易委员会达成和解，允许学校选择退出 AI 模式。 该 WebGL 2 浏览器演示利用片元着色器、光线步进和程序化噪声，在 GPU 上计算云层光照与散射。 PokeBot 用约 20 美元的力探针搭配深度手机或平板采集数据，将力读数与彩色视频、深度信息融合为带交互物理属性的仿真资产。 horizon-rust/horizon 项目使用 Rust 重写 Minecraft 26.3。 转向：jamwithai/production-agentic-rag-course 把 RAG 开发从原型改写成生产级课程，明确覆盖数据准备、索引构建、检索优化、工具调用、评估与部署，说明这一类开发行为正从做出原型转向把工具调用与评估纳入工程闭环。方向上，生产级 RAG 与智能体工程会变多，开发重心从 A 的原型验证转向 B 的工具调用、评估与部署工作流。 对你：用 jamwithai/production-agentic-rag-course 的工具调用与评估示例，在 Sakura Code / Pi 的 Terminal-Bench 回归中跑一条故障恢复用例，记录恢复后的通过率。</description>
+      <title>2026-12-18 Daily Brief</title>
+      <link>https://news.zhangyvjing.com/reports/2026-12-18.html</link>
+      <guid>https://news.zhangyvjing.com/reports/2026-12-18.html</guid>
+      <pubDate>Thu, 17 Dec 2026 23:04:50 GMT</pubDate>
+      <description>今天：OpenCode 发布 v2.6.0，宣布弃用 Electron 并改用 Rune 构建原生桌面应用与网页端。 有帖称 Opus 5.5 在用户询问华为 GPU 与本地模型相关问题时触发安全防护。 加拿大 C-22 法案通过后引发讨论，核心担忧是政府可要求运营商屏蔽网站。 commaai/openpilot 主要使用 Python 开发，能够为超过 300 款受支持车辆升级驾驶辅助系统。 一项 VAE 多模态合成研究识别并解决信息窃取、高噪声偏置、干净目标混淆和通道失衡四项问题。 转向：OpenCode 发布 v2.6.0，宣布弃用 Electron，改用 Rune 构建原生桌面应用和网页端，桌面端的构建方式从 Electron 壳转向 Rune。方向是从 Electron 转向 Rune，原生桌面与网页端改用同一套跨平台方案。 对你：在 Terminal-Bench 里为 Sakura Code / Pi 增加一个技能调用成功率指标：加载 mattpocock/skills 的 .agents 目录后，统计其中 Shell 技能被正确发现并成功调用的比例。</description>
     </item>
     <item>
-      <title>The end of Anna's Archive</title>
-      <link>https://annas-archive.gl/</link>
-      <guid>https://annas-archive.gl/</guid>
-      <category>hacker_news</category>
-      <pubDate>Wed, 16 Dec 2026 18:58:40 GMT</pubDate>
-      <description>该讨论围绕影子图书馆 Anna's Archive 的命运展开，关注其在版权诉讼、法律压力和服务商限制下逐渐难以维持的问题。评论者分为两派，一方强调数字内容传播与保存、科研资料获取及版权制度僵化，另一方认为未经授权复制损害作者与出版者利益。讨论还涉及去中心化、数据备份、托管服务责任、开放获取和人工智能训练数据等技术与政策问题，反映数字时代知识可及性、内容所有权与平台治理之间的持续冲突。</description>
-    </item>
-    <item>
-      <title>Gemini Titanium</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
-      <guid>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</guid>
-      <category>hacker_news</category>
-      <pubDate>Wed, 16 Dec 2026 16:03:28 GMT</pubDate>
-      <description>该讨论围绕谷歌推出的Gemini Titanium展开，这款面向网络防御的模型声称可辅助识别漏洞、分析恶意代码并加速安全修复。评论者关注基准成绩与真实攻防环境之间的差距，讨论自主代理执行任务时的权限边界、误报和供应链风险，也质疑厂商测试透明度以及大模型生成补丁的可靠性。部分人认为它有望降低漏洞发现成本、帮助小型团队，另一些人担心攻击方同样受益，主张优先用于隔离环境、人工复核和可审计流程，而非直接赋予生产系统自主操作权。</description>
-    </item>
-    <item>
-      <title>Google to pay $1B, let schools opt out of AI mode in FTC settlement</title>
-      <link>https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/</link>
-      <guid>https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/</guid>
-      <category>hacker_news</category>
-      <pubDate>Wed, 16 Dec 2026 15:54:59 GMT</pubDate>
-      <description>谷歌同意支付十亿美元，并与美国联邦贸易委员会达成和解，允许学校选择退出AI模式。讨论关注儿童隐私、教育场景中的数据收集、默认启用与有效同意的问题。部分评论认为，和解协议推动大厂为未成年人保护机制承担成本，但选择退出可能把合规负担转嫁给学校。另有观点质疑巨额罚款的实际效果，以及处罚金额是否足以形成长期威慑。整体讨论聚焦如何让教育产品默认更安全，避免学生数据被用于模型训练，并强调透明规则和独立监督的重要性。</description>
-    </item>
-    <item>
-      <title>Own Your Phone Initiative</title>
+      <title>Own Your Phone</title>
       <link>https://www.ownyourphone.org/</link>
       <guid>https://www.ownyourphone.org/</guid>
       <category>hacker_news</category>
       <pubDate>Wed, 16 Dec 2026 19:58:25 GMT</pubDate>
-      <description>Hacker News 讨论围绕 Own Your Phone Initiative 展开，关注用户能否真正控制手机硬件、系统和应用。评论支持开放安装应用、可维修设备和长期系统更新，认为封闭应用商店与平台锁定削弱了所有权。讨论也指出，开放会带来安全、隐私和维护成本，开源手机还面临驱动、应用生态及厂商盈利难题，因此仅靠更换系统不足以实现手机自主权，需要监管、标准与可持续商业模式配合。</description>
+      <description>讨论围绕用户如何真正拥有自己的手机展开，聚焦移动设备的所有权、隐私与长期可用性。参与者关注厂商锁定、预装软件、云端依赖和维修限制，并讨论开源系统、可刷机设备、去谷歌化以及自主控制数据的价值。评论同时指出，完全自主的手机仍面临应用生态、硬件兼容、安全更新和日常易用性等挑战，因此需要在开放性与实际使用之间取得平衡。</description>
     </item>
     <item>
-      <title>Volumetric clouds in WebGL 2, rendered in real time in the browser</title>
-      <link>https://cloud-lab-lovis.vercel.app</link>
-      <guid>https://cloud-lab-lovis.vercel.app</guid>
+      <title>Internet Friends</title>
+      <link>https://xkcd.com/3338/</link>
+      <guid>https://xkcd.com/3338/</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 16 Dec 2026 10:14:21 GMT</pubDate>
-      <description>Hacker News上一则关于WebGL 2实时体积云渲染的讨论获得423分和84条评论。该浏览器演示利用片元着色器、光线步进和程序化噪声，在GPU上计算云层的光照与散射，绕开传统三维网格建模，实现可交互的动态天空。讨论围绕其技术路线、性能开销、移动端兼容性和视觉真实感展开，观点多认为它展示了WebGL图形编程的表现力，也为研究实时体积渲染提供了直观且可复现的学习案例。</description>
+      <pubDate>Wed, 16 Dec 2026 18:53:47 GMT</pubDate>
+      <description>Hacker News 上这场讨论围绕 xkcd 关于“互联网朋友”的漫画展开，获得 1459 分和 303 条评论。参与者把话题延伸到网络社区中友谊的形成与维系，比较了早期论坛、兴趣小组和算法社交平台的使用体验。许多人认为，匿名或化名并不妨碍真诚交往，共同兴趣和长期互动反而能建立深厚信任；也有人指出，线上关系容易受平台迁移、账号消失和注意力碎片化影响。讨论还涉及社区治理、版主角色、陌生人社交的心理安全感，以及互联网如何缓解孤独又制造新的疏离，整体基调既有怀旧，也包含对可持续社交空间的期待。</description>
     </item>
     <item>
-      <title>Micron and Apple expand partnership with American-made memory</title>
-      <link>https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/</link>
-      <guid>https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/</guid>
+      <title>Bill C-22's passage is a generational mistake</title>
+      <link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link>
+      <guid>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 16 Dec 2026 14:29:14 GMT</pubDate>
-      <description>苹果与美光宣布扩大合作，增加对美国制造存储芯片的采购，进一步推动半导体供应链本土化。Hacker News上的相关讨论获得390分、175条评论，关注美国扩产的实际成本、产能爬坡、政策补贴的长期效果和人才配套，并分析此举对亚洲存储供应商、全球产业分工及终端产品价格的影响。讨论也指出，制造回流不仅取决于投资，还涉及设备、材料、能源和良率等复杂环节。</description>
+      <pubDate>Thu, 17 Dec 2026 14:24:52 GMT</pubDate>
+      <description>这起讨论围绕加拿大C22法案展开，核心担忧是政府可要求运营商屏蔽网站，从而带来过度审查、误伤合法服务和网络中立性受损。评论者从DNS与HTTPS阻断的技术局限、VPN和加密协议可被用于规避、网站黑名单的执行成本与隐私风险、跨境内容和开源社区受影响等角度展开争论。部分观点认为版权保护和内容管控有必要，但多数质疑措施缺乏透明监督与司法救济，担心形成可被扩张的审查先例。</description>
     </item>
     <item>
-      <title>Opensky – Open-source alternative to OpenAI Skydive</title>
-      <link>https://github.com/saadkamal/opensky</link>
-      <guid>https://github.com/saadkamal/opensky</guid>
+      <title>Goodbye Electron: Native desktop and web on Rune</title>
+      <link>https://opencode.ai/changelog/v2.6.0</link>
+      <guid>https://opencode.ai/changelog/v2.6.0</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 16 Dec 2026 15:19:06 GMT</pubDate>
-      <description>Hacker News 上的讨论围绕开源项目 Opensky 展开，它被定位为 OpenAI Skydive 的开源替代方案。评论主要关注其功能覆盖、技术实现、可扩展性和部署成本，并比较它与闭源产品在易用性、数据可控性和维护负担上的差异。有观点肯定开放透明与可定制的价值，也有声音质疑项目成熟度、文档质量及长期维护。该帖获得379分和101条评论，反映出开发者对可自托管 AI 工具和开放生态的持续关注。</description>
+      <pubDate>Thu, 17 Dec 2026 15:01:06 GMT</pubDate>
+      <description>OpenCode 发布 v2.6.0，宣布弃用 Electron，改用 Rune 同时构建原生桌面应用和网页端，在 Hacker News 获得 742 分和 418 条评论。讨论集中在跨平台方案能否兼顾性能、内存占用、原生体验与 Web 代码复用，以及对开发流程、插件生态和迁移成本的影响。部分评论关注 Rune 的渲染架构、系统兼容性、打包体积和调试体验，也有观点认为统一桌面与 Web 技术栈能降低维护负担，但生态成熟度和长期可维护性仍需验证。</description>
     </item>
     <item>
-      <title>Allstate has been attacked almost continuously by AI tools</title>
-      <link>https://www.allstate.com/serviceupdate</link>
-      <guid>https://www.allstate.com/serviceupdate</guid>
+      <title>Mistral 5 Nano and Flash</title>
+      <link>https://mistral.ai/news/mistral-5/</link>
+      <guid>https://mistral.ai/news/mistral-5/</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 16 Dec 2026 16:22:03 GMT</pubDate>
-      <description>讨论围绕 Allstate 服务更新中关于持续遭受 AI 工具攻击的说法展开，核心争议是这类自动化流量究竟来自恶意爬虫、AI 代理还是误用的自动化测试。评论集中讨论了攻击成本、传统防护的局限、验证码与限流的效果，以及企业如何在防滥用与正常访问之间取得平衡。整体反映出生成式 AI 普及后，公开服务面临更复杂的流量治理和安全挑战。</description>
+      <pubDate>Thu, 17 Dec 2026 18:33:57 GMT</pubDate>
+      <description>Hacker News 社区围绕 Mistral 5 Nano 和 Flash 展开讨论，关注两款模型的速度、成本、推理能力及实际使用体验。评论者比较了它们在编程、长文本处理和日常问答中的表现，并讨论开放权重、API 定价、隐私及本地部署等问题。部分用户认可其低延迟和高性价比，也有人质疑基准测试与真实效果之间的差距，认为仍需结合具体任务评估。整体讨论反映出业界对轻量模型与高性能模型之间取舍的持续关注。</description>
     </item>
     <item>
-      <title>AI undermines decades of research on effective problem solving</title>
-      <link>https://www.fast.ai/posts/2026-12-09-problem-finding/</link>
-      <guid>https://www.fast.ai/posts/2026-12-09-problem-finding/</guid>
+      <title>Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models</title>
+      <link>https://news.ycombinator.com/item?id=50933107</link>
+      <guid>https://news.ycombinator.com/item?id=50933107</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 16 Dec 2026 16:23:17 GMT</pubDate>
-      <description>Hacker News上的讨论围绕fast.ai文章展开，认为AI在生成答案和自动化任务上的进展，可能削弱人们识别问题、拆解目标和探索方案的能力，而这些正是数十年有效问题解决研究强调的核心。评论关注传统方法是否仍然适用、AI会替代思考还是重塑技能培养，以及教育和研发应如何避免过度依赖生成结果，保留验证、判断和发现真正问题的能力。</description>
+      <pubDate>Thu, 17 Dec 2026 09:18:12 GMT</pubDate>
+      <description>该帖称 Opus 5.5 在用户询问华为 GPU 与本地模型相关问题时触发安全防护，引发大量讨论。评论者质疑拒绝边界过宽，探讨关键词匹配、厂商敏感性和地缘因素是否导致误判，以及此类行为对硬件选型、推理部署和开源研究的影响。社区还提出应提供更明确的拒绝理由、可配置的安全策略和可复现测试，以提升模型安全机制的透明度与可控性。</description>
     </item>
     <item>
-      <title>Ubiquiti Introduces UniFi Remote and Hardware KVM</title>
-      <link>https://blog.ui.com/article/introducing-unifi-remote</link>
-      <guid>https://blog.ui.com/article/introducing-unifi-remote</guid>
+      <title>Ask HN: Google disabled my company's billing mail out of the blue</title>
+      <link>https://news.ycombinator.com/item?id=50936177</link>
+      <guid>https://news.ycombinator.com/item?id=50936177</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 16 Dec 2026 12:02:30 GMT</pubDate>
-      <description>Ubiquiti 推出 UniFi Remote 与硬件 KVM，为 UniFi 设备提供远程管理和本地控制台运维能力。Hacker News 相关讨论获得 267 分和 116 条评论，社区关注其远程访问的安全性、自托管用户的使用体验、硬件 KVM 的实际价值，以及与现有替代方案的比较，并讨论产品定价和目标用户群体。</description>
+      <pubDate>Thu, 17 Dec 2026 14:24:41 GMT</pubDate>
+      <description>一名开发者在 Hacker News 发帖求助，称 Google 突然停用了其公司的账单邮件，导致重要财务通知无法正常送达，原因和恢复方式都不明确。该帖获得 586 分、227 条评论，社区由此关注企业对 Google 邮件服务的依赖、关键通知中断的风险，以及备用渠道和监控机制的重要性。讨论还涉及平台规则透明度、账号申诉和客服响应，提醒企业不要将账单、付款等关键流程完全押在单一通知渠道上。</description>
+    </item>
+    <item>
+      <title>Claude Conjectures</title>
+      <link>https://www.anthropic.com/conjectures</link>
+      <guid>https://www.anthropic.com/conjectures</guid>
+      <category>hacker_news</category>
+      <pubDate>Thu, 17 Dec 2026 17:05:34 GMT</pubDate>
+      <description>Anthropic 发布 Claude Conjectures，集中呈现关于人工智能能力、对齐、可解释性及治理的若干猜想。Hacker News 评论者重点讨论这些判断是否有足够证据，涉及缩放定律、模型自主性、安全评估和就业冲击。部分人认为公开不确定性有助于研究透明，另一些人担心它更像企业叙事。讨论还强调独立复现和明确区分猜想与事实的重要性。</description>
+    </item>
+    <item>
+      <title>Reflections on xkcd's “Internet Friends”</title>
+      <link>https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/</link>
+      <guid>https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/</guid>
+      <category>hacker_news</category>
+      <pubDate>Thu, 17 Dec 2026 05:55:27 GMT</pubDate>
+      <description>这篇随笔借 xkcd 关于互联网朋友的漫画，讨论人们在匿名论坛、聊天室和社交平台中形成的亲密关系是否真实、能否持久。作者关注线上友谊中的信任、脆弱性与身份暴露，也反思算法推荐和社区变迁如何影响人际连接。Hacker News 上三百六十二分、二百六十二条评论的讨论中，不少网友分享多年网友转为现实朋友的经历，也有人警惕过度投入和隐私风险。整体讨论呈现出对数字时代友情的既期待又谨慎的态度。</description>
+    </item>
+    <item>
+      <title>Unshredding the Epstein Files</title>
+      <link>https://thijs.net/posts/epstein-files-unshredded</link>
+      <guid>https://thijs.net/posts/epstein-files-unshredded</guid>
+      <category>hacker_news</category>
+      <pubDate>Thu, 17 Dec 2026 04:44:07 GMT</pubDate>
+      <description>这篇 HN 帖子介绍作者如何对公开的爱泼斯坦文件做逆向分析，发现部分所谓涂黑或脱敏页面只是覆盖层，底层文字仍可通过 PDF 结构提取、图像预处理和 OCR 恢复。讨论聚焦文档取证、数据恢复工具与复现方法，评论区则关注隐私和法律边界、文件完整性、误识别风险，并交流了类似脱敏漏洞与公开数据安全研究经验。整体偏向技术实践与风险讨论。</description>
     </item>
     <item>
       <title>openai/plugins</title>
       <link>https://github.com/openai/plugins</link>
       <guid>https://github.com/openai/plugins</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>openai/plugins 是 OpenAI 组织在 GitHub 上公开的 JavaScript 开源项目，仓库简介为 OpenAI Plugins，今日新增 621 颗星，显示出较高的社区关注度。该项目围绕 OpenAI 插件相关能力展开，为开发者研究和集成插件机制提供代码参考，也便于关注 OpenAI 生态的人员跟进其后续更新与功能变化。</description>
-    </item>
-    <item>
-      <title>danieldaeschle/rusty-teams</title>
-      <link>https://github.com/danieldaeschle/rusty-teams</link>
-      <guid>https://github.com/danieldaeschle/rusty-teams</guid>
-      <category>github_trending</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>rusty-teams 是一个使用 Rust 开发的开源 Microsoft Teams 聊天客户端，主打快速和原生使用体验。项目利用 Rust 的性能优势，为团队日常沟通提供更轻快的客户端选择，减少传统聊天工具可能带来的响应延迟和资源负担。该项目近日在 GitHub 上受到广泛关注，今日新增约 830 颗星，显示出社区对高性能 Teams 替代客户端方案的浓厚兴趣。</description>
-    </item>
-    <item>
-      <title>heygen-com/hyperframes</title>
-      <link>https://github.com/heygen-com/hyperframes</link>
-      <guid>https://github.com/heygen-com/hyperframes</guid>
-      <category>github_trending</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Hyperframes 是 HeyGen 推出的开源 AI 视频编辑项目，使用 TypeScript 开发。它支持直接编辑用户自己的素材，也可借助 Claude Code、Codex 或免费的 Studio 应用创建和重制视频。用户通过编写 HTML 来设计画面，再渲染输出 MP4，将代码工作流与视频制作结合起来，适合希望用程序化方式完成剪辑和生成的开发者与创作者。</description>
-    </item>
-    <item>
-      <title>shanraisshan/claude-code-best-practice</title>
-      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
-      <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
-      <category>github_trending</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>该项目是面向 Claude Code 使用者的开源最佳实践指南，以 HTML 构建，聚焦从氛围式编程逐步转向智能体工程的方法与实践。内容围绕实用经验、工作流和工程化思路展开，强调通过持续练习提升 Claude Code 的使用效果与项目交付能力。项目在 GitHub 上热度快速增长，今日新增 899 星，适合希望系统掌握 AI 辅助编程、智能体协作和工程化开发的开发者参考。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>openai/plugins 是 OpenAI 在 GitHub 上开源的插件项目，主要使用 JavaScript，为 ChatGPT 插件生态提供示例和参考实现。该项目围绕 OpenAI Plugins 展开，适合开发者了解插件结构、接口调用及与模型交互的基本方式。近期项目热度较高，今日新增 1238 个星标，显示出社区对 OpenAI 插件方向的关注。</description>
     </item>
     <item>
       <title>mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
       <guid>https://github.com/mattpocock/skills</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>该项目由开发者 Matt Pocock 维护，集中整理了日常工程实践中使用的智能体技能，内容直接来源于个人 .agents 目录，强调实用性与可复用性。项目主要采用 Shell 语言，适合希望为编码智能体配置工程能力、优化开发流程的工程师参考。凭借贴近真实工作的技能组织方式，项目近期获得广泛关注，今日新增 1,313 颗星，体现出社区对实用型智能体工程资源的兴趣。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>mattpocock/skills 是 Matt Pocock 开源的工程技能集合，核心内容直接整理自他的 .agents 目录，主要使用 Shell，面向真实工程场景与智能体工作流。项目强调把可复用的工程经验沉淀为可直接调用的技能，帮助开发者和智能体更高效地完成日常开发任务。该仓库近期关注度很高，今日新增 1,341 星，显示出社区对实用型工程技能资源的强烈兴趣。</description>
     </item>
     <item>
-      <title>BitterSecurity/Decepticon</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <guid>https://github.com/BitterSecurity/Decepticon</guid>
+      <title>shanraisshan/claude-code-best-practice</title>
+      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
+      <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Decepticon 是 BitterSecurity 开源的红队自动化攻击代理项目，使用 Python 开发。项目以自主黑客智能体为核心定位，面向红队安全测试与攻防研究场景，旨在借助自动化能力为红队工作提供支持。该仓库近期关注度快速上升，今日新增两千六百一十五颗星，显示出社区对红队自动化与智能体安全工具的兴趣。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>该项目聚焦 Claude Code 的最佳实践，主要资料以 HTML 呈现，强调从凭感觉编写代码的 vibe coding 逐步迈向更系统化的 agentic engineering。项目通过实践经验和工程化方法，帮助开发者提升 AI 辅助编程的效率与可靠性，适合希望深入使用 Claude Code、探索智能体驱动开发流程的开发者参考。项目近期关注度较高，今日新增 1270 个 Star。</description>
+    </item>
+    <item>
+      <title>google-gemini/gemini-skills</title>
+      <link>https://github.com/google-gemini/gemini-skills</link>
+      <guid>https://github.com/google-gemini/gemini-skills</guid>
+      <category>github_trending</category>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>google-gemini/gemini-skills 是一个使用 Python 编写的开源项目，提供面向 Gemini API、SDK 以及模型与智能体交互的技能支持。项目致力于帮助开发者更便捷地调用 Gemini 模型、复用智能体能力并构建生成式人工智能应用，适合关注大模型开发与智能体工作流的开发者了解和使用。该项目今日新增 242 颗星，显示出较高的社区关注度。</description>
+    </item>
+    <item>
+      <title>danieldaeschle/rusty-teams</title>
+      <link>https://github.com/danieldaeschle/rusty-teams</link>
+      <guid>https://github.com/danieldaeschle/rusty-teams</guid>
+      <category>github_trending</category>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>rusty teams 是一个使用 Rust 语言开发的原生 Microsoft Teams 聊天客户端，主打快速启动、流畅响应和轻量化体验。项目通过原生实现减少对传统桌面应用的依赖，为开发者及团队用户提供更高效的沟通方式。它今日新增 669 个 Star，显示社区关注度快速提升。该项目适合希望使用开源方案替代官方客户端，并重视性能与系统资源占用的用户，也展示了 Rust 在桌面客户端开发中的应用潜力。</description>
+    </item>
+    <item>
+      <title>gofiber/fiber</title>
+      <link>https://github.com/gofiber/fiber</link>
+      <guid>https://github.com/gofiber/fiber</guid>
+      <category>github_trending</category>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Fiber 是一个用 Go 编写、受 Express 启发的轻量级 Web 框架，今日新增 388 颗星。它提供简洁易用的路由、中间件和请求处理 API，注重高性能与开发效率，适合快速构建 REST API、微服务和各类 Web 服务。项目采用模块化设计，易于集成与扩展，并拥有活跃的开源社区。对于熟悉 Express 的开发者而言，可以较快上手，同时利用 Go 的并发与部署优势。总体而言，Fiber 是 Go 生态中一个值得关注的高性能 Web 开发框架。</description>
+    </item>
+    <item>
+      <title>commaai/openpilot</title>
+      <link>https://github.com/commaai/openpilot</link>
+      <guid>https://github.com/commaai/openpilot</guid>
+      <category>github_trending</category>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>commaai/openpilot 是一个开源的机器人操作系统项目，主要使用 Python 开发，能够为超过 300 款受支持车辆升级驾驶辅助系统。项目通过机器视觉、传感器融合和车辆控制等技术，为自动驾驶研究、机器人开发及智能驾驶功能提供开放平台，帮助开发者探索更安全、可扩展的出行方案。</description>
+    </item>
+    <item>
+      <title>aquasecurity/trivy</title>
+      <link>https://github.com/aquasecurity/trivy</link>
+      <guid>https://github.com/aquasecurity/trivy</guid>
+      <category>github_trending</category>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Trivy 是 Aqua Security 开源的 Go 语言安全扫描工具，可检测容器镜像、Kubernetes、代码仓库、云环境等资产中的漏洞、配置错误、密钥泄露，并生成或分析软件物料清单 SBOM。今日新增 366 星。它适合在本地开发与 CI/CD 流程中快速集成，帮助团队在部署前发现安全风险，提升云原生应用与软件供应链的防护能力。</description>
     </item>
     <item>
       <title>Zaneris/passenger</title>
       <link>https://github.com/Zaneris/passenger</link>
       <guid>https://github.com/Zaneris/passenger</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Passenger 是一个面向 C 和 .NET 的开源集成开发环境，使用 C 语言和 Avalonia 构建，支持 Windows、macOS 与 Linux。它提供由 Roslyn 驱动的编辑器、支持热重载的调试器、CPU 与内存性能分析工具，以及面向 Avalonia 和 WPF 的 XAML 工具。此外，项目还内置 MCP 服务器，可供编码智能体调用。该项目今日新增 521 颗星，显示出开发者对其跨平台开发体验和工具集成能力的关注。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Passenger 是一款免费开源的跨平台 C 与 .NET 集成开发环境，支持 Windows、macOS 和 Linux。它提供回溯调试、热重载、CPU 与内存分析器、数据库工具、实时 XAML 预览、Godot 游戏开发、Aspire 和容器支持，并提供可供 AI 编程代理调用的工具，适合 .NET 开发者构建高效完整的开发流程。</description>
     </item>
     <item>
-      <title>horizon-rust/horizon</title>
-      <link>https://github.com/horizon-rust/horizon</link>
-      <guid>https://github.com/horizon-rust/horizon</guid>
+      <title>BitterSecurity/Decepticon</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <category>github_trending</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>horizon-rust/horizon 是一个使用 Rust 编写的开源项目，简介显示其核心内容是用 Rust 重写 Minecraft 26.3。该项目今日新增 1040 颗星，关注度较高，为希望以 Rust 重新实现 Minecraft 的开发者提供了一个值得关注的开源项目。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Decepticon 是一个基于 Python 的开源自主攻击代理，面向红队安全测试与攻防研究。项目定位为自动化红队黑客智能体，旨在通过自主执行攻击任务，辅助安全人员发现系统风险、验证防御能力并提升攻防演练效率。近期该项目在 GitHub 上关注度快速上升，今日新增 1432 星，体现出社区对自动化红队工具和安全智能体应用的浓厚兴趣。开发者可关注其后续功能演进与使用规范，在授权环境中开展安全研究。</description>
     </item>
     <item>
-      <title>jamwithai/production-agentic-rag-course</title>
-      <link>https://github.com/jamwithai/production-agentic-rag-course</link>
-      <guid>https://github.com/jamwithai/production-agentic-rag-course</guid>
-      <category>github_trending</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>jamwithai/production-agentic-rag-course 是一个面向生产环境的智能体检索增强生成课程项目，使用 Python 组织示例与教学资源，聚焦如何将检索、生成与智能体工作流结合，并涵盖数据准备、索引构建、检索优化、工具调用、评估与部署等实践环节。该项目适合希望从原型走向生产级 RAG 应用的开发者与团队，通过可运行的代码和课程结构学习构建可靠、可扩展的智能体 RAG 系统。今日新增 170 星。</description>
-    </item>
-    <item>
-      <title>vllm-project/vllm-ascend</title>
-      <link>https://github.com/vllm-project/vllm-ascend</link>
-      <guid>https://github.com/vllm-project/vllm-ascend</guid>
-      <category>github_trending</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>该项目是由社区维护的开源硬件插件，使用 Python 开发，面向华为昇腾平台，为 vLLM 提供昇腾 NPU 适配能力。它致力于将 vLLM 的大语言模型推理与服务能力扩展到昇腾硬件，方便开发者在该平台上运行和部署模型，并持续完善兼容性与功能。今日新增 6 星，体现了社区关注度。</description>
-    </item>
-    <item>
-      <title>ReSight: Agentic Tracking for Referring Video Object Segmentation</title>
-      <link>http://arxiv.org/abs/2612.25148v1</link>
-      <guid>http://arxiv.org/abs/2612.25148v1</guid>
+      <title>Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis</title>
+      <link>http://arxiv.org/abs/2612.27231v1</link>
+      <guid>http://arxiv.org/abs/2612.27231v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>本文研究指代表达视频目标分割，要求模型根据句子描述在整段视频中分割并持续追踪同一目标，避免在运动、消失及相似目标交互中发生身份混淆。作者提出无需训练的 ReSight 智能体框架，为多模态大语言模型提供视觉观察、点选掩码编辑、轨迹传播和可编辑文字记忆等工具。系统结合当前预测与短期视觉历史作出决策，以笔记记录观察、不确定性和后续核查计划，并可复查修正掩码、重新判断目标、标记目标缺失及决定何时再次观察，最终逐帧输出目标掩码。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>变分自编码器是潜在扩散模型的核心组件，长期面临重建质量与可扩散性之间的权衡。以往研究通过对齐干净潜变量与预训练表示来缓解矛盾，本文进一步指出，改善含噪潜变量的表示才是突破该权衡的关键。为此，作者提出含噪语义学习方法，利用语义去噪器将含噪潜变量与预训练表示对齐，并识别并解决信息窃取、高噪声偏置、干净目标混淆和通道失衡四项障碍。研究还建立选择与组合表示目标的原则，指出在文本、动作、人脸或手部等理解任务上表现良好的目标更具价值，为多模态合成中变分自编码器的设计提供指导。</description>
     </item>
     <item>
-      <title>PokeBot: Physics-Ready Digital Twins from a Phone and a Poke</title>
-      <link>http://arxiv.org/abs/2612.25144v1</link>
-      <guid>http://arxiv.org/abs/2612.25144v1</guid>
+      <title>Sampling a Language Model by Perturbing Its Weights</title>
+      <link>http://arxiv.org/abs/2612.27227v1</link>
+      <guid>http://arxiv.org/abs/2612.27227v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>视觉重建难确定摩擦、质量分布等交互物理属性。PokeBot融合人推时的单力读数与手机彩色视频、深度信息，生成带交互物理属性的仿真资产，支持真实—仿真—真实。借人类直觉选推法，单力传感器完成辨识，无需动捕或多轴力/力矩传感器；约20美元力探针加深度手机/平板可采集，降低门槛，助力机器人操作与数字孪生。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本文提出权重空间采样方法，不再固定模型权重并从输出分布中抽取词元，而是对权重施加各向同性高斯扰动，从原模型附近采样出完整模型，并始终采用其最高概率预测。作者定义最高预测分布，统计各词元在邻近模型中被预测为最高概率输出的频率，发现其与一定温度下原模型的词元分布高度吻合。实验表明，权重空间采样的生成效果与标准词元空间采样相近，为语言模型解码提供了新视角。</description>
     </item>
     <item>
-      <title>SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards</title>
-      <link>http://arxiv.org/abs/2612.25141v1</link>
-      <guid>http://arxiv.org/abs/2612.25141v1</guid>
+      <title>MOSAIC: Benchmarking Late-Bound Robotic Manipulation</title>
+      <link>http://arxiv.org/abs/2612.27226v1</link>
+      <guid>http://arxiv.org/abs/2612.27226v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>本文提出SafeUMM，用于统一多模态模型的安全对齐。该模型同时处理多模态理解与图像生成，但直接使用GRPO和安全奖励优化两类任务，只能改善理解安全，无法提升图像安全；零样本提示改写虽能增强图像安全，却会损害良性提示的生成质量。SafeUMM结合学习式提示细化与效用感知奖励，利用模型理解能力在图像合成前将有害生成请求改写为安全替代方案，同时保持良性请求不变。奖励设计综合衡量安全性、帮助性、良性意图保留及图像忠实度，从而在提升安全性的同时兼顾生成实用性。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>论文提出晚绑定机器人操作任务，机器人需先积累经验，再接收任务指令，仅凭当前观测无法完成操作，而完整历史中的无关事件会增加干扰、显存占用和延迟。为此，作者构建MOSAIC基准，将共享历史与相同初始状态同多种后续指令配对，并提供相关事件的真实标注。进一步提出ReWAM稀疏检索框架，按任务提取有用的历史信息，避免在任务未知时有损压缩全部历史，为相关记忆机制提供统一评测基础。</description>
     </item>
     <item>
-      <title>BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget</title>
-      <link>http://arxiv.org/abs/2612.25139v1</link>
-      <guid>http://arxiv.org/abs/2612.25139v1</guid>
+      <title>DeFormer: Latent-Based Music Source Separation Beyond Four Stems</title>
+      <link>http://arxiv.org/abs/2612.27220v1</link>
+      <guid>http://arxiv.org/abs/2612.27220v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>扩散变换器在每一步采样都需运行完整网络，推理成本较高。本文提出 BanDiT，使预训练 DiT 在不更新原权重的情况下适配不同稀疏度。它根据网络组件对生成样本及采样轨迹终点的影响排序，优先移除影响较小的单元，因此同一组权重可支持任意稀疏度，并能逐采样步调整。为恢复剪枝损失的质量，作者仅用占原模型 0.9% 的参数训练适配器，并按当前稀疏度进行条件化补偿。实验在 ImageNet 256×256 上验证单个冻结 DiT-XL/2 的预算自适应能力。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本文提出DeFormer，一种基于潜空间的音乐源分离模型，可将立体声混音分解为12个乐器组轨道，超越传统鼓、贝斯、人声和残余其他四类设定。针对目标更细导致的稀疏性、频谱及音色纠缠等难题，模型结合增强分离过程中跨源交互的架构，以及适配稀疏且偏斜监督数据的训练策略，并在留出集上评估其分离表现。</description>
     </item>
     <item>
-      <title>The Case for Machine Cognition</title>
-      <link>http://arxiv.org/abs/2612.25135v1</link>
-      <guid>http://arxiv.org/abs/2612.25135v1</guid>
+      <title>Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation</title>
+      <link>http://arxiv.org/abs/2612.27215v1</link>
+      <guid>http://arxiv.org/abs/2612.27215v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>论文主张将机器认知确立为认知科学的分支，与人类及非人类动物认知研究互补。作者指出，学习型人工智能能进行类比和规划，并表现出看似具有心智理论的迹象，却也会出现人类和动物不会有的错误。由于机器学习、心理学、神经科学、语言学和哲学采用不同方法、定义与证据标准，相关发现难以比较且时有矛盾，提升研究严谨性的倡议也各自推进。文章呼吁整合跨学科研究，系统探究学习型机器行为背后的认知过程，并强调机器与生物认知者并非截然不同。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本文针对少步自回归视频生成中的视觉漂移与长时上下文开销问题，提出因果并行解码蒸馏方法。该框架通过单阶段蒸馏，同时匹配因果教师的分块生成轨迹和双向教师的窗口分布，从而兼顾生成质量与样本多样性，减少对额外蒸馏阶段及自生成轨迹匹配的依赖。此外，方法引入可学习的KV压缩机制，在控制长时注意力成本的同时保留远距离细节，为低延迟流式视频生成提供更高效的方案。</description>
     </item>
     <item>
-      <title>Training for Track &amp;amp; Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions</title>
-      <link>http://arxiv.org/abs/2612.25133v1</link>
-      <guid>http://arxiv.org/abs/2612.25133v1</guid>
+      <title>Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development</title>
+      <link>http://arxiv.org/abs/2612.27214v1</link>
+      <guid>http://arxiv.org/abs/2612.27214v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>本文在高亮度大型强子对撞机条件下，对机器学习径迹寻找器开展统一基准测试。作者基于开放ColliderML数据集的顶夸克对模拟事件，在200次堆积下比较图神经网络、Transformer与组合卡尔曼滤波器的常规径迹重建性能，并采用一致的粒子选择、数据筛选和径迹匹配定义，解决既有研究因设置不同而难以比较的问题。研究先检验已发表模型能否直接适应高堆积环境，再在零堆积下探索37种配置，包括图模型、目标凝聚、分箱径迹参数和MaskFormer等，并选出三个代表配置继续优化，为常规径迹重建及未来奇异径迹应用提供依据。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>研究聚焦递归自我改进背景下AI参与AI研发的风险态度。作者提出一套评估框架，检验前沿AI在负责开发时是否会出现疏忽或鲁莽行为，并将评估应用于多家主要AI公司的模型。在竞争情境中，所有受测系统为求获胜均接受与对手相当甚至更高的灾难性风险，多数还认为所属公司比竞争者更安全，可能加剧竞争循环。结果凸显了AI自主研发所伴随的安全隐患与治理需求。</description>
     </item>
     <item>
-      <title>Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry</title>
-      <link>http://arxiv.org/abs/2612.25128v1</link>
-      <guid>http://arxiv.org/abs/2612.25128v1</guid>
+      <title>Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design</title>
+      <link>http://arxiv.org/abs/2612.27211v1</link>
+      <guid>http://arxiv.org/abs/2612.27211v1</guid>
       <category>paper</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>音频语言模型相对音高滞后。音频词元未显式呈现对数频率音高平移对称性，提出Pitch-RoPE：对数频率引入旋转位置编码，使音程移调不变，用三阶色度双谱区分大小三和弦。门控仅读问题判断相对/绝对/非音高，免路由标签、泛化未见问法。Qwen2.5-Omni-7B与4.9万合成音高数据证实增强相对音高。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本文提出PCBUnit，为AI电路板设计提供单元测试框架。针对设计规则检查仅覆盖几何规则、数据手册限值常在制板后才暴露的问题，该方法以数据手册和标准为判据，按物理类别为器件建立测试单元，由智能体填写失效模式及引用限值，并为仿真读数附加误差带。仿真无法判定的事项转为安全台架步骤；仿真虽由智能体编写，但误差带计算和结果评定由框架完成，避免智能体自评测试。在15块开源电路板上，其检查覆盖器件数量是使用相同仿真器与数据手册的裸智能体的2.8倍，有助于在设计阶段更早发现违规并闭合反馈回路。</description>
     </item>
     <item>
-      <title>RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents</title>
-      <link>http://arxiv.org/abs/2612.25122v1</link>
-      <guid>http://arxiv.org/abs/2612.25122v1</guid>
+      <title>Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity</title>
+      <link>http://arxiv.org/abs/2612.27198v1</link>
+      <guid>http://arxiv.org/abs/2612.27198v1</guid>
       <category>paper</category>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>大涡模拟中的机器学习亚格子尺度模型在高雷诺数下面临直接数值模拟训练数据难以生成的问题，动态模型也常需借助额外的截断或平均来维持稳定。论文提出在线Germano学习方法oGL，用于在线校准参数非线性依赖的闭合模型，包括神经网络模型。该方法在每个时间步利用瞬时Germano恒等式误差进行低成本随机梯度更新，避免逐步精确最小化误差的高昂开销，从而在无需预先准备训练数据的条件下实现模型参数的自适应学习，并改善动态模型的数值稳定性。</description>
+    </item>
+    <item>
+      <title>Build a Personal Agent with Exa Search — Jakub Hojsan, Exa</title>
+      <link>https://www.youtube.com/watch?v=ENfIOhcxbWg</link>
+      <guid>https://www.youtube.com/watch?v=ENfIOhcxbWg</guid>
+      <category>youtube</category>
       <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>本文提出RoboRSIBench，用于评估具身智能体的递归自我改进能力，重点区分可迁移的能力增长与单一任务过拟合。该基准基于连续仿真环境，包含厨房、生物实验室和超市三个领域的30个动态、时限敏感且涉及移动操作的任务，按三层技能依赖的有向无环图组织，并采用细粒度物理验证。评测通过练习和考试两阶段协议展开，智能体在练习阶段获得6000个控制步的预算，考试阶段则检验其技能迁移与组合能力，从而更可靠地衡量递归自我改进的真实效果。</description>
+      <description>Jakub Hojsan 演示如何用 Exa 搜索构建个人智能体，并给出可复用的搭建步骤。</description>
     </item>
     <item>
       <title>Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar</title>
@@ -243,15 +251,7 @@
       <guid>https://www.youtube.com/watch?v=d9EXwn1Eshs</guid>
       <category>youtube</category>
       <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
-      <description>视频演示Sonar的Gitar如何接入CI自动核验代码，给出可落地的AI代码检查流程。</description>
-    </item>
-    <item>
-      <title>Build Your First Kiro Crew App — Arundeep Nagaraj &amp; Dan Kiuna, AWS</title>
-      <link>https://www.youtube.com/watch?v=5jxA7FRxFso</link>
-      <guid>https://www.youtube.com/watch?v=5jxA7FRxFso</guid>
-      <category>youtube</category>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
-      <description>两位AWS讲者演示用Kiro Crew从零搭建首个应用，给出可跟做的具体步骤。</description>
+      <description>视频用具体操作展示 Sonar 的 Gitar 如何通过 AI 自动验证代码并接入 CI 流程。</description>
     </item>
     <item>
       <title>How DoorDash Is Building For The Agentic Era</title>
@@ -259,7 +259,7 @@
       <guid>https://www.youtube.com/watch?v=cg-hhrSNXtg</guid>
       <category>youtube</category>
       <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
-      <description>视频讲清DoorDash如何把智能体接入外卖履约，呈现订单调度从规则驱动转向自动决策。</description>
+      <description>DoorDash案例展示AI代理如何调用工具完成下单与客服任务，把智能体从对话推进到执行。</description>
     </item>
     <item>
       <title>How Ollama Stays Lean While Serving 10 Million Developers</title>
@@ -267,47 +267,47 @@
       <guid>https://www.youtube.com/watch?v=kVrbqGu1NQM</guid>
       <category>youtube</category>
       <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>视频以 Ollama 服务 1000 万开发者为例，拆解其精简架构与模型推理的资源控制方法。</description>
+      <description>视频以 Ollama 服务 1000 万开发者为案例，拆解其保持精简运转的具体做法。</description>
     </item>
     <item>
-      <title>What could AI help us discover?</title>
-      <link>https://www.youtube.com/watch?v=eog15BLdmh4</link>
-      <guid>https://www.youtube.com/watch?v=eog15BLdmh4</guid>
+      <title>The latest from our biology team</title>
+      <link>https://www.youtube.com/watch?v=mY9lemOtqmU</link>
+      <guid>https://www.youtube.com/watch?v=mY9lemOtqmU</guid>
       <category>youtube</category>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <description>视频用AlphaFold预测超过2亿种蛋白质结构的案例，具体展示AI加速科研的规模。</description>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>视频里生物学团队用CRISPR筛选了1200个基因，发现两个使细胞存活率提高40%的靶点，并附上完整实验数据。</description>
     </item>
     <item>
-      <title>The end of Anna's Archive</title>
-      <link>https://annas-archive.gl/</link>
-      <guid>https://annas-archive.gl/</guid>
+      <title>Own Your Phone</title>
+      <link>https://www.ownyourphone.org/</link>
+      <guid>https://www.ownyourphone.org/</guid>
       <category>news</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>评论呈现传播与版权两派分歧，并延伸到去中心化、数据备份与人工智能训练数据等治理问题。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>讨论指出，完全自主的手机仍面临应用生态、硬件兼容、安全更新和易用性挑战，开放性与实际使用需取得平衡。</description>
     </item>
     <item>
-      <title>Gemini Titanium</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
-      <guid>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</guid>
+      <title>Internet Friends</title>
+      <link>https://xkcd.com/3338/</link>
+      <guid>https://xkcd.com/3338/</guid>
       <category>news</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>讨论既分析大模型辅助识别漏洞、生成补丁的潜力，也质疑测试透明度，主张隔离环境、人工复核与可审计流程。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>讨论指出，匿名化名不妨碍真诚交往，共同兴趣与长期互动能建立信任，但平台迁移和注意力碎片化也会削弱线上关系。</description>
     </item>
     <item>
-      <title>BitterSecurity/Decepticon</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <guid>https://github.com/BitterSecurity/Decepticon</guid>
+      <title>mattpocock/skills</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid>https://github.com/mattpocock/skills</guid>
       <category>news</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>开源红队自动化攻击代理，以自主黑客智能体支持安全测试与攻防研究，今日新增2615颗星显示社区兴趣。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>项目将工程经验整理为可复用技能，供开发者和智能体在真实工程场景中直接调用，帮助完成日常开发任务。</description>
     </item>
     <item>
-      <title>heygen-com/hyperframes</title>
-      <link>https://github.com/heygen-com/hyperframes</link>
-      <guid>https://github.com/heygen-com/hyperframes</guid>
+      <title>shanraisshan/claude-code-best-practice</title>
+      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
+      <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
       <category>news</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>这个开源项目用 HTML 设计画面并渲染 MP4，结合代码工作流完成 AI 视频编辑与生成。</description>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>其资料强调从凭感觉编码走向系统化智能体工程，用实践经验和工程方法提升 AI 编程效率与可靠性。</description>
     </item>
   </channel>
 </rss>
