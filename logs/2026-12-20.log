@@ -15,3 +15,8 @@
 [07:03:41] insight 对你 116 字
 [07:03:41] 内容写入 content/2026-12-20.json，共 37 条
 [07:03:41] build rc=0 items: 37 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
+[07:03:44] commit rc=0 [main e8a5b08] daily: 2026-12-20 自动更新
+[07:03:49] push main rc=0    5252cf8..e8a5b08  main -> main
+[07:05:56] 站点验证失败：2026-12-20 未在页面上出现（可能 Pages 还在构建）
+[07:05:56] === 完成，降级项 1 ===
+[07:05:56] 降级明细: 站点未验证×1

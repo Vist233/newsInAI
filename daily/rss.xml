@@ -5,245 +5,238 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:03:41 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:22:45 GMT</lastBuildDate>
     <item>
-      <title>2026-12-20 Daily Brief</title>
-      <link>https://news.zhangyvjing.com/reports/2026-12-20.html</link>
-      <guid>https://news.zhangyvjing.com/reports/2026-12-20.html</guid>
-      <pubDate>Sat, 19 Dec 2026 23:03:41 GMT</pubDate>
-      <description>今天：Tell HN 帖作者报告，Opus 5.5 会拒绝处理任何与生物学沾边的代码。南加州一名警员被检察官指控利用 Flock 车牌识别摄像头系统持续 2 年追踪前妻及其女儿。sickn33 推出的 agentic-awesome-skills 技能库提供超过 3823 个可复用技能，兼容 Claude Code、Codex、Cursor 和 Gemini CLI。HexStrike AI 以 Python 开发为 MCP 服务器，集成并自主调用 150 多种网络安全工具，面向 Claude、GPT、Copilot 等智能体。作者提出 S²-JEPA，在约 96% 稀疏度下依据损失曲率调节稀疏化节奏，并依据编码密度校正优化强度。 转向：mattpocock/skills 将来自 .agents 目录的真实工程技能集合直接交给编码代理复用，而 sickn33/agentic-awesome-skills 的 AAS Core 已提供本地技能目录发现、智能体自主选择和执行计划预览；方向是从单一 .agents 目录内的技能复用转多代理兼容、可发现、可预览的技能编排。 对你：在 Sakura Code 中接入 sickn33/agentic-awesome-skills 的 AAS Core 本地技能目录发现与执行计划预览，并把「工具调用前是否生成执行计划」加入 Terminal-Bench 的判分项。</description>
-    </item>
-    <item>
-      <title>Anthropic is becoming one of the greatest threats to scientific freedom</title>
-      <link>https://twitter.com/mark_k/status/2134189805395120497</link>
-      <guid>https://twitter.com/mark_k/status/2134189805395120497</guid>
-      <category>hacker_news</category>
-      <pubDate>Sat, 19 Dec 2026 14:06:24 GMT</pubDate>
-      <description>该Hacker News讨论热度很高，核心观点认为Anthropic正在成为科学自由的重要威胁。评论者集中质疑其模型安全策略和内容限制是否过度，担心AI公司以安全为名限制学术研究、开放讨论和技术探索。部分发言认为，类似争议也存在于其他前沿AI厂商，但Anthropic因强调负责任的AI而受到更多审视。讨论同时涉及企业透明度、研究伦理、学术开放以及安全与自由之间的平衡，反映出社区对AI治理权集中和科研空间受挤压的普遍担忧。</description>
-    </item>
-    <item>
-      <title>MIT + NO CLAUDE License (MITNC-1.0)</title>
-      <link>https://github.com/the-shop/mitnc</link>
-      <guid>https://github.com/the-shop/mitnc</guid>
-      <category>hacker_news</category>
-      <pubDate>Sat, 19 Dec 2026 16:14:51 GMT</pubDate>
-      <description>该仓库推出 MITNC-1.0，在 MIT 许可证基础上加入限制 Claude 使用相关代码的条款，引发 Hacker News 大量讨论。评论聚焦于它是否仍属于开源、针对特定 AI 工具的限制能否执行、如何区分禁止模型训练与禁止编码助手使用，以及对开发者和下游项目合规的影响。部分观点认为此类条款难以检测和约束，另一些则主张用双许可、自定义条款或社区规范表达对 AI 公司的立场。</description>
-    </item>
-    <item>
-      <title>Wix refunded my com domain transfer, locked my account, and now claims ownership</title>
-      <link>https://news.ycombinator.com/item?id=50962809</link>
-      <guid>https://news.ycombinator.com/item?id=50962809</guid>
-      <category>hacker_news</category>
-      <pubDate>Sat, 19 Dec 2026 08:04:59 GMT</pubDate>
-      <description>这则 Hacker News 讨论围绕一名用户将 .com 域名转出 Wix 的遭遇展开。该用户称 Wix 退回转移费用后锁定账户，并主张拥有域名，引发对注册商权限、ICANN 转移规则、合同条款和用户举证责任的讨论。评论关注账户风控与域名控制权的边界、退款后的责任，以及如何通过证据保全、申诉和投诉维权。讨论获得 1022 分、305 条评论，核心争议是注册商能否在退款和风控后继续控制域名，以及用户能否获得透明且可追责的处理流程。</description>
-    </item>
-    <item>
-      <title>Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code</title>
+      <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
       <link>https://news.ycombinator.com/item?id=50968353</link>
       <guid>https://news.ycombinator.com/item?id=50968353</guid>
       <category>hacker_news</category>
       <pubDate>Sat, 19 Dec 2026 18:29:30 GMT</pubDate>
-      <description>该帖作者报告称，Opus 5.5 会拒绝处理任何与生物学沾边的代码，引发广泛讨论，帖子和评论分别达到871分和297条。评论主要集中在模型生物安全审核是否过严、如何界定“生物学邻近”代码，以及生物信息学、分子模拟和数据分析等合法科研场景是否被误伤。部分参与者认为应改进上下文识别与分类机制，避免过度拒答；另一些观点强调需防范危险用途，并关注此类限制对研究复现、工具开发和日常工作流的实际影响。</description>
+      <description></description>
     </item>
     <item>
-      <title>Tell HN: LinkedIn is resorting to fraud to sell premium</title>
-      <link>https://news.ycombinator.com/item?id=50968901</link>
-      <guid>https://news.ycombinator.com/item?id=50968901</guid>
+      <title>Block Anthropic traffic from your websites</title>
+      <link>https://github.com/LEXUGE/robotic</link>
+      <guid>https://github.com/LEXUGE/robotic</guid>
       <category>hacker_news</category>
-      <pubDate>Sat, 19 Dec 2026 19:18:21 GMT</pubDate>
-      <description>Hacker News上一条高赞帖子指控LinkedIn为推销付费会员采取欺诈式营销，引发289分、47条评论讨论。评论者关注平台如何通过虚假提醒、诱导性通知或误导性页面制造紧迫感，让用户误以为必须升级才能查看关键信息，并质疑此类做法是否损害用户信任。部分讨论延伸到社交平台变现与产品设计的边界，认为平台应避免利用信息不对称施压，企业也需警惕员工个人信息和决策被算法操纵。整体讨论集中批评LinkedIn的推销手段，并反思付费订阅模式下的透明度与伦理问题。</description>
+      <pubDate>Sun, 20 Dec 2026 12:37:23 GMT</pubDate>
+      <description></description>
     </item>
     <item>
-      <title>Self-hosting your own media considered harmful according to YouTube (2025)</title>
-      <link>https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/</link>
-      <guid>https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/</guid>
+      <title>Cloudflare blocks users who try to avoid being fingerprinted</title>
+      <link>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</link>
+      <guid>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</guid>
       <category>hacker_news</category>
-      <pubDate>Sat, 19 Dec 2026 15:58:33 GMT</pubDate>
-      <description>Jeff Geerling 的文章提到，YouTube 将自行托管视频视为可能带来性能、带宽、版权和维护成本的做法，并更倾向使用平台嵌入。Hacker News 上的讨论则关注自托管在隐私、数据控制和避免平台依赖方面的优势，同时权衡转码、存储、CDN、无障碍、版权审核与搜索表现等技术与运营问题。</description>
+      <pubDate>Sun, 20 Dec 2026 11:13:15 GMT</pubDate>
+      <description></description>
     </item>
     <item>
-      <title>1Password to stop using Linux devices after fake job interview led to breach</title>
-      <link>https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</link>
-      <guid>https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</guid>
+      <title>TypeScript's new Content Mapper API is a big deal</title>
+      <link>https://colinhacks.com/essays/typescript-content-mappers</link>
+      <guid>https://colinhacks.com/essays/typescript-content-mappers</guid>
       <category>hacker_news</category>
-      <pubDate>Sat, 19 Dec 2026 15:15:45 GMT</pubDate>
-      <description>该Hacker News讨论围绕1Password在虚假求职面试引发的安全事件后，决定停用公司Linux设备展开。事件可能涉及招聘阶段的社交工程与恶意软件投递，评论区关注企业终端安全策略、招聘流程身份核验、Linux桌面在威胁防护上的差异，以及密码管理器自身如何提升供应链和员工设备管理安全。部分评论讨论零信任、应用沙箱和最小权限是否能降低此类风险，也有观点质疑将问题归因于Linux是否合理，认为核心应是强化人员核验与端点检测。讨论整体体现技术社区对招聘诈骗、企业安全边界和操作系统选择之间关系的持续关注。</description>
+      <pubDate>Sun, 20 Dec 2026 07:48:49 GMT</pubDate>
+      <description></description>
     </item>
     <item>
-      <title>SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say</title>
-      <link>https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege</link>
-      <guid>https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege</guid>
+      <title>Show HN: A web browser for going down rabbit holes</title>
+      <link>https://news.ycombinator.com/item?id=50975131</link>
+      <guid>https://news.ycombinator.com/item?id=50975131</guid>
       <category>hacker_news</category>
-      <pubDate>Sat, 19 Dec 2026 18:23:30 GMT</pubDate>
-      <description>南加州一名警员被检察官指控利用Flock车牌识别摄像头系统持续两年追踪前妻及其女儿。Hacker News讨论集中在这类城市监控技术被执法人员滥用的风险，评论关注访问权限、审计日志、数据保留和共享机制的漏洞，并呼吁强化内部监督与问责。讨论也涉及家庭暴力情境下的隐私安全，以及技术供应商和警方如何在公共安全与个人权利之间建立可信约束。</description>
+      <pubDate>Sun, 20 Dec 2026 09:50:06 GMT</pubDate>
+      <description></description>
     </item>
     <item>
-      <title>What code looks like when you're blind</title>
-      <link>https://quin.fyi/posts/what-code-looks-like.html</link>
-      <guid>https://quin.fyi/posts/what-code-looks-like.html</guid>
+      <title>Ask HN: What are your predictions for 2027?</title>
+      <link>https://news.ycombinator.com/item?id=50977627</link>
+      <guid>https://news.ycombinator.com/item?id=50977627</guid>
       <category>hacker_news</category>
-      <pubDate>Sat, 19 Dec 2026 14:10:05 GMT</pubDate>
-      <description>这篇 Hacker News 讨论围绕盲人开发者如何阅读和编写代码展开，介绍了屏幕阅读器、语音反馈和键盘操作在实际编程中的使用体验。讨论关注缩进、括号匹配和调试信息等视觉元素如何转化为可感知的提示，也指出许多编辑器和终端仍缺乏完善的无障碍支持。评论者分享了辅助工具与工作流，并呼吁重视可访问性设计，让编程工具对视力障碍者更友好。</description>
+      <pubDate>Sun, 20 Dec 2026 15:06:01 GMT</pubDate>
+      <description></description>
     </item>
     <item>
-      <title>Brilliant computer chip Diné weaving</title>
-      <link>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</link>
-      <guid>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</guid>
+      <title>3FS: High Performance Distributed Filesystem</title>
+      <link>https://github.com/deepseek-ai/3fs</link>
+      <guid>https://github.com/deepseek-ai/3fs</guid>
       <category>hacker_news</category>
-      <pubDate>Sat, 19 Dec 2026 17:58:06 GMT</pubDate>
-      <description>这篇讨论围绕一篇芯片逆向分析文章展开，作者将 LM100 芯片版图与 Diné（纳瓦霍）传统编织图案进行对照，从经纬、对称和重复结构切入，讨论芯片布线是否能在视觉与概念上借鉴编织逻辑。HN 上获得111分和15条评论，关注点包括这种跨领域类比是否严谨、逆向分析呈现方式是否便于教学，以及如何用直观图形解释复杂集成电路。</description>
+      <pubDate>Sun, 20 Dec 2026 18:22:56 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>I got a live feed of everyone's Gemini chat titles</title>
+      <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
+      <guid>https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
+      <category>hacker_news</category>
+      <pubDate>Sun, 20 Dec 2026 19:52:05 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>40C3 – Schedule Calendar</title>
+      <link>https://fahrplan.events.ccc.de/congress/2026/fahrplan/</link>
+      <guid>https://fahrplan.events.ccc.de/congress/2026/fahrplan/</guid>
+      <category>hacker_news</category>
+      <pubDate>Sun, 20 Dec 2026 10:20:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Eating blueberries increases blood flow to brain regions linked to cognition</title>
+      <link>https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</link>
+      <guid>https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</guid>
+      <category>hacker_news</category>
+      <pubDate>Sun, 20 Dec 2026 16:57:50 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>google/GNM</title>
       <link>https://github.com/google/GNM</link>
       <guid>https://github.com/google/GNM</guid>
       <category>github_trending</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>google/GNM 是一个使用 Python 开发的开源项目，旨在构建参数化人体模型与感知系统的开放生态，并以 GNM Head 作为起点。该项目今日新增 329 星，受到开发者社区关注。它希望为人体建模、感知算法研究及相关应用开发提供开放基础，便于研究者在统一框架下开展探索与创新。</description>
-    </item>
-    <item>
-      <title>Leonxlnx/cinetic</title>
-      <link>https://github.com/Leonxlnx/cinetic</link>
-      <guid>https://github.com/Leonxlnx/cinetic</guid>
-      <category>github_trending</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Cinetic 是一个使用 TypeScript 开发的开源项目，专注于通过代码生成电影感发布影片与动态视觉设计，并由编程智能体参与创意导演。它面向开发者、设计师和产品团队，适合快速制作产品发布短片、品牌动画与演示内容。项目今日新增约 1319 星，反映出社区对代码驱动影视创作和智能体辅助动效制作的关注。</description>
-    </item>
-    <item>
-      <title>sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
-      <category>github_trending</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>该项目是一个面向多种 AI 编程助手的开源技能库，提供超过 3823 个可复用技能，兼容 Claude Code、Codex、Cursor 和 Gemini CLI。其 AAS Core 支持本地技能目录发现、由智能体自主选择技能以及执行计划预览，并提供命令行、MCP 和插件等接入方式。项目主要使用 Python，今日新增 83 星，适合希望扩展智能体能力并规范技能调用流程的开发者。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>HiveForensics-AI/knolo-core</title>
       <link>https://github.com/HiveForensics-AI/knolo-core</link>
       <guid>https://github.com/HiveForensics-AI/knolo-core</guid>
       <category>github_trending</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>knolo-core 是一个面向 AI 智能体的开源知识共享框架，使用 JavaScript 开发。它把知识封装成可携带且可验证的 Knowledge Image，通过摘要锁定版本，并借助 MCP 在本地挂载使用，同时能够证明推理或执行过程中实际使用了哪些知识。项目坚持本地优先和确定性设计，不依赖向量数据库，适合需要可信知识交换与来源追溯的多智能体协作场景。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
-      <title>mattpocock/skills</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <guid>https://github.com/mattpocock/skills</guid>
+      <title>Leonxlnx/cinetic</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <guid>https://github.com/Leonxlnx/cinetic</guid>
       <category>github_trending</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>mattpocock/skills 是 Matt Pocock 开源的一套面向真实工程实践的技能集合，主要使用 Shell 编写，内容直接来自他的 .agents 目录。项目提供可复用的技能与工作流模板，帮助开发者和 AI 编码代理更高效地处理实际工程任务。该仓库今日新增 1170 个星标，受到开发者社区关注。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
-      <title>commaai/openpilot</title>
-      <link>https://github.com/commaai/openpilot</link>
-      <guid>https://github.com/commaai/openpilot</guid>
+      <title>ag-ui-protocol/ag-ui</title>
+      <link>https://github.com/ag-ui-protocol/ag-ui</link>
+      <guid>https://github.com/ag-ui-protocol/ag-ui</guid>
       <category>github_trending</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>commaai/openpilot 是一个用 Python 编写的开源机器人操作系统项目，面向自动驾驶与驾驶辅助领域，为相关研究、开发和定制提供软件基础。它目前能够为超过三百款受支持汽车升级驾驶辅助系统，在开源社区中关注度较高，今日新增三百八十三个星标。项目通过开放的软件与硬件生态，帮助开发者研究、扩展和定制车辆辅助驾驶能力，并为机器人应用提供可复用的平台。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
-      <title>fastrepl/anarlog</title>
-      <link>https://github.com/fastrepl/anarlog</link>
-      <guid>https://github.com/fastrepl/anarlog</guid>
+      <title>1jehuang/jcode</title>
+      <link>https://github.com/1jehuang/jcode</link>
+      <guid>https://github.com/1jehuang/jcode</guid>
       <category>github_trending</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>fastrepl/anarlog 是一个用 Rust 开发的开源本地优先 AI 会议笔记工具，主打私密会议记录，不依赖会议机器人，数据保存在本地 SQLite 中，并支持用户自带密钥调用模型。它采用原生 Rust/GPUI 技术栈，可作为 Granola 的替代方案，今日新增 598 颗星，适合重视隐私与本地存储的用户。</description>
-    </item>
-    <item>
-      <title>NVIDIA/physicsnemo</title>
-      <link>https://github.com/NVIDIA/physicsnemo</link>
-      <guid>https://github.com/NVIDIA/physicsnemo</guid>
-      <category>github_trending</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>NVIDIA/physicsnemo 是 NVIDIA 开源的 PhysicsNeMo 框架，主要使用 Python 语言开发，旨在为科研人员和开发者提供研究、实现、训练及部署先进物理人工智能模型的支持。该项目聚焦 Physics-AI 领域，推动物理知识与机器学习结合，适用于科学计算、工程仿真等场景的模型开发与应用。今日新增 305 星，体现出社区对该项目的较高关注度。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>antirez/ds4</title>
       <link>https://github.com/antirez/ds4</link>
       <guid>https://github.com/antirez/ds4</guid>
       <category>github_trending</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>antirez/ds4 是一个使用 C 语言开发的开源项目，提供 DeepSeek 4 Flash 和 PRO 的本地推理引擎，支持 Metal、CUDA 和 ROCm，可在苹果、英伟达及 AMD 硬件平台上运行。项目适合关注本地大语言模型部署的开发者研究与使用，近期热度增长较快，今日新增 95 颗星。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
-      <title>0x4m4/hexstrike-ai</title>
-      <link>https://github.com/0x4m4/hexstrike-ai</link>
-      <guid>https://github.com/0x4m4/hexstrike-ai</guid>
+      <title>sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
       <category>github_trending</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>HexStrike AI 是一个用 Python 开发的高级 MCP 服务器，面向 Claude、GPT、Copilot 等 AI 智能体，集成并自主调用 150 多种网络安全工具，支持自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。项目旨在打通大语言模型与真实攻防安全能力，让智能体通过统一接口完成复杂安全任务，提升安全研究和红队验证的效率。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>google-research/harness2</title>
+      <link>https://github.com/google-research/harness2</link>
+      <guid>https://github.com/google-research/harness2</guid>
+      <category>github_trending</category>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>SnailSploit/Claude-Red</title>
+      <link>https://github.com/SnailSploit/Claude-Red</link>
+      <guid>https://github.com/SnailSploit/Claude-Red</guid>
+      <category>github_trending</category>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>fastrepl/anarlog</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <guid>https://github.com/fastrepl/anarlog</guid>
+      <category>github_trending</category>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>On Post-Hoc Dimensionality Reduction of Text Embeddings</title>
       <link>http://arxiv.org/abs/2612.29450v1</link>
       <guid>http://arxiv.org/abs/2612.29450v1</guid>
       <category>paper</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>文本嵌入是现代自然语言处理的核心表示，广泛用于检索、聚类、分类和语义搜索，但其数百或数千维的规模带来显著的存储与效率挑战。本文系统研究了多种现代嵌入骨干模型、压缩比例和下游任务下的后处理降维方法，并提出GeoPres，一种简单灵活的线性降维方法，通过直接训练线性映射来保持成对距离，从而显式保留嵌入的空间几何结构。实验从粗粒度和细粒度两个层面刻画了不同降维方法的性能特征与取舍，并揭示哪些下游任务更适合使用压缩后的文本嵌入。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>Self-Sparsifying Representations in Joint-Embedding Predictive Architectures</title>
       <link>http://arxiv.org/abs/2612.29447v1</link>
       <guid>http://arxiv.org/abs/2612.29447v1</guid>
       <category>paper</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>本文研究联合嵌入预测架构中的表示稀疏化。作者发现，极高稀疏度下性能下降主要源于优化代价，而非稀疏编码本身的限制，因为过度稀疏会削弱梯度并阻碍早期有效特征形成。为此提出S²-JEPA，根据损失曲率调节稀疏化节奏，并依据编码密度校正优化强度，在无需标签或参考运行的情况下自适应学习。在约96%稀疏度下，该方法相比固定稀疏训练将冻结编码器和稀疏投影器准确率最高提升14.4和14.5个百分点，在CIFAR-100与STL-10上超过稠密模型，并在ImageNet-100上保留97.2%的准确率。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring</title>
       <link>http://arxiv.org/abs/2612.29444v1</link>
       <guid>http://arxiv.org/abs/2612.29444v1</guid>
       <category>paper</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>视频世界模型采样需要大量昂贵的神经网络评估，缓存虽能跳过部分计算，但近似输出会改变后续轨迹，且跳过时误差无法观测。本文提出无需训练的缺陷自适应重锚控制器DARC，将每次新评估同时用作预测锚点和反馈，结合隐状态与时间步几何，根据调用前预测误差校准，并在累计暴露表明继续预测不可靠时重新锚定。该方法在跳过步骤不增加神经网络评估，不改变原生调度与求解器，其路由信号比已有缓存更紧密跟踪复用误差。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>Joint Discrete Diffusion</title>
       <link>http://arxiv.org/abs/2612.29437v1</link>
       <guid>http://arxiv.org/abs/2612.29437v1</guid>
       <category>paper</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>该论文提出联合离散扩散模型JoDD，在冻结的扩散骨干上增加小型线性链条件随机场头，以精确建模缺失词元的联合分布，并支持全词表归一化、边缘化与采样。为降低计算开销，作者采用低秩上下文参数化成对转移，同时提出reveal-all目标，一次对所有缺失词元评分，缓解传统小规模揭示ELBO训练中相邻词元共同出现不足、依赖监督较弱的问题，从而改善低步数生成质量。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes</title>
       <link>http://arxiv.org/abs/2612.29435v1</link>
       <guid>http://arxiv.org/abs/2612.29435v1</guid>
       <category>paper</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>本文提出WalshDeg2，用二阶沃尔什振幅平方及正值尾部重加权学习到的乘积分布，联合建模视觉令牌的比特依赖，避免低估常见令牌概率。每个上下文分支一次前向即可计算精确似然，采样复杂度为O(Mk²)。两个冻结Imagenette上下文中，四通道取得独立比特到比特自回归验证NLL增益的74%，高于参数匹配伯努利混合的28%。冻结BitDance B和H上的门控八通道头，在RTX 4090上单图生成比官方20步扩散快约4倍，ImageNet-1k FID仅增加约1点。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>Hybrid Analytic Differentiability for Physics Simulation</title>
       <link>http://arxiv.org/abs/2612.29429v1</link>
       <guid>http://arxiv.org/abs/2612.29429v1</guid>
       <category>paper</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>本文针对GPU批量可微物理仿真中自动微分常需平滑处理、改动动力学或积分器并扭曲正向仿真的问题，提出混合解析微分框架。该方法利用MuJoCo软接触与软约束将原问题化为无约束凸优化的性质，对约束求解的解析导数进行反向传播，而非展开固定次数的迭代。由此直接刻画最终解对输入参数的梯度，避免追踪求解路径，降低随迭代次数增长的内存开销，同时减少对原仿真的修改并提高梯度稳定性。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation</title>
       <link>http://arxiv.org/abs/2612.29424v1</link>
       <guid>http://arxiv.org/abs/2612.29424v1</guid>
       <category>paper</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>真实视频制作要求智能体完成理解多模态素材、规划剪辑、调用代码或编辑工具并渲染成片的闭环，而现有基准往往只考察孤立视觉子任务、短片扩散编辑或文本代理。本文提出FrontierCutBench端到端基准，包含225项真实任务和9个类别，覆盖日常后期以及前沿Code2Video与程序化创作，并支持可编辑项目交付和可分析评估。任务按真实值确定度分为三层：L1通过程序化精确目标评测确定性任务，L2结合参考检查与独立缺陷扣分评价参考引导任务，L3采用基于证据且经人类判断校准的评分准则评估开放任务。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding</title>
       <link>http://arxiv.org/abs/2612.29421v1</link>
       <guid>http://arxiv.org/abs/2612.29421v1</guid>
       <category>paper</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>现有三维点云编码器通常采用体素或最远点采样等固定几何先验划分令牌，导致区域令牌数量由尺寸而非内容复杂度决定。本文研究令牌选择对三维场景自监督表征学习的影响，提出无标签的ATOM自适应令牌方法。轻量模型根据周围点预测被掩码点，并在预测变化明显处设置令牌边界，使均匀表面使用较少令牌，复杂区域分配更多令牌。掩码自编码器采用独立体素掩码，避免位置信息泄漏。该方法在分割等任务上取得有竞争力的表现。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>Build a Personal Agent with Exa Search — Jakub Hojsan, Exa</title>
       <link>https://www.youtube.com/watch?v=ENfIOhcxbWg</link>
       <guid>https://www.youtube.com/watch?v=ENfIOhcxbWg</guid>
       <category>youtube</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Jakub Hojsan 讲解如何用 Exa Search 为个人智能体接入实时网页检索。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar</title>
@@ -251,7 +244,7 @@
       <guid>https://www.youtube.com/watch?v=d9EXwn1Eshs</guid>
       <category>youtube</category>
       <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
-      <description>泰勒·卢特雷尔-威廉姆斯演示Sonar的Gitar如何把AI代码验证接入CI，并展示配置流程。</description>
+      <description></description>
     </item>
     <item>
       <title>How DoorDash Is Building For The Agentic Era</title>
@@ -259,7 +252,7 @@
       <guid>https://www.youtube.com/watch?v=cg-hhrSNXtg</guid>
       <category>youtube</category>
       <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
-      <description>视频里DoorDash把商户、商品与订单数据统一建模，展示AI代理如何据此完成选餐和下单。</description>
+      <description></description>
     </item>
     <item>
       <title>How Ollama Stays Lean While Serving 10 Million Developers</title>
@@ -267,7 +260,7 @@
       <guid>https://www.youtube.com/watch?v=kVrbqGu1NQM</guid>
       <category>youtube</category>
       <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Ollama用精简团队服务1000万开发者，视频具体拆解其开源社区协作和极简架构如何压低运营成本。</description>
+      <description></description>
     </item>
     <item>
       <title>The latest from our biology team</title>
@@ -275,39 +268,39 @@
       <guid>https://www.youtube.com/watch?v=mY9lemOtqmU</guid>
       <category>youtube</category>
       <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>视频里生物团队用单细胞RNA测序对比两种细胞，能直接看到哪些基因被激活。</description>
+      <description></description>
     </item>
     <item>
-      <title>Anthropic is becoming one of the greatest threats to scientific freedom</title>
-      <link>https://twitter.com/mark_k/status/2134189805395120497</link>
-      <guid>https://twitter.com/mark_k/status/2134189805395120497</guid>
+      <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
+      <link>https://news.ycombinator.com/item?id=50968353</link>
+      <guid>https://news.ycombinator.com/item?id=50968353</guid>
       <category>news</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>讨论质疑Anthropic安全策略与内容限制是否过度，担忧学术研究、开放讨论和技术探索被压缩。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
-      <title>MIT + NO CLAUDE License (MITNC-1.0)</title>
-      <link>https://github.com/the-shop/mitnc</link>
-      <guid>https://github.com/the-shop/mitnc</guid>
+      <title>Block Anthropic traffic from your websites</title>
+      <link>https://github.com/LEXUGE/robotic</link>
+      <guid>https://github.com/LEXUGE/robotic</guid>
       <category>news</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>它在 MIT 许可证上加入限制 Claude 使用的条款，引发对开源定义、可执行性及下游合规的讨论。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
       <title>Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <category>news</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>它用TypeScript生成电影感视觉，并让编程智能体参与创意导演，可制作产品短片和品牌动画。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
     <item>
-      <title>mattpocock/skills</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <guid>https://github.com/mattpocock/skills</guid>
+      <title>google/GNM</title>
+      <link>https://github.com/google/GNM</link>
+      <guid>https://github.com/google/GNM</guid>
       <category>news</category>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>项目以 Shell 为主，内容直接来自作者的 .agents 目录，提供可复用技能与工作流模板。</description>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
     </item>
   </channel>
 </rss>
