@@ -5,101 +5,85 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:08:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:23:31 GMT</lastBuildDate>
     <item>
-      <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
-      <link>https://news.ycombinator.com/item?id=50968353</link>
-      <guid>https://news.ycombinator.com/item?id=50968353</guid>
+      <title>Opus 5.6 and Sonnet 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
       <category>hacker_news</category>
-      <pubDate>Sat, 19 Dec 2026 18:29:30 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 19:36:02 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Block Anthropic traffic from your websites</title>
-      <link>https://github.com/LEXUGE/robotic</link>
-      <guid>https://github.com/LEXUGE/robotic</guid>
+      <title>Pi Roam</title>
+      <link>https://pi.dev/roam</link>
+      <guid>https://pi.dev/roam</guid>
       <category>hacker_news</category>
-      <pubDate>Sun, 20 Dec 2026 12:37:23 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 17:05:56 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Cloudflare blocks users who try to avoid being fingerprinted</title>
-      <link>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</link>
-      <guid>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</guid>
+      <title>There's currently no reason to use Fable 5.2 or Opus 5.5</title>
+      <link>https://micjm.com/blog/fable-5-2-and-opus-5-5/</link>
+      <guid>https://micjm.com/blog/fable-5-2-and-opus-5-5/</guid>
       <category>hacker_news</category>
-      <pubDate>Sun, 20 Dec 2026 11:13:15 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 18:04:34 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>TypeScript's new Content Mapper API is a big deal</title>
-      <link>https://colinhacks.com/essays/typescript-content-mappers</link>
-      <guid>https://colinhacks.com/essays/typescript-content-mappers</guid>
+      <title>Working on Servo and improving the web platform for everyone</title>
+      <link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
+      <guid>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</guid>
       <category>hacker_news</category>
-      <pubDate>Sun, 20 Dec 2026 07:48:49 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 09:47:28 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Show HN: A web browser for going down rabbit holes</title>
-      <link>https://news.ycombinator.com/item?id=50975131</link>
-      <guid>https://news.ycombinator.com/item?id=50975131</guid>
+      <title>Don't cancel your subscriptions, open-source your traces</title>
+      <link>https://www.jonat.li/writing/share-your-traces</link>
+      <guid>https://www.jonat.li/writing/share-your-traces</guid>
       <category>hacker_news</category>
-      <pubDate>Sun, 20 Dec 2026 09:50:06 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:45:25 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Ask HN: What are your predictions for 2027?</title>
-      <link>https://news.ycombinator.com/item?id=50977627</link>
-      <guid>https://news.ycombinator.com/item?id=50977627</guid>
+      <title>GPT‑Ada helps physicists make progress on decades-old problems</title>
+      <link>https://openai.com/index/gpt-ada-physics/</link>
+      <guid>https://openai.com/index/gpt-ada-physics/</guid>
       <category>hacker_news</category>
-      <pubDate>Sun, 20 Dec 2026 15:06:01 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 13:56:21 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>I got a live feed of everyone's Gemini chat titles</title>
-      <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
-      <guid>https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
+      <title>Google Antigravity on Android and iOS</title>
+      <link>https://antigravity.google/blog/antigravity-mobile/</link>
+      <guid>https://antigravity.google/blog/antigravity-mobile/</guid>
       <category>hacker_news</category>
-      <pubDate>Sun, 20 Dec 2026 19:52:05 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 17:48:14 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>3FS: High Performance Distributed Filesystem</title>
-      <link>https://github.com/deepseek-ai/3fs</link>
-      <guid>https://github.com/deepseek-ai/3fs</guid>
+      <title>Brain adapts to robotic 'Third Thumb' almost instantly, study finds</title>
+      <link>https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</link>
+      <guid>https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</guid>
       <category>hacker_news</category>
-      <pubDate>Sun, 20 Dec 2026 18:22:56 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 12:54:46 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>40C3 – Schedule Calendar</title>
-      <link>https://fahrplan.events.ccc.de/congress/2026/fahrplan/</link>
-      <guid>https://fahrplan.events.ccc.de/congress/2026/fahrplan/</guid>
+      <title>Darktable 5.8.0</title>
+      <link>https://www.darktable.org/2026/12/darktable-5.8.0-released/</link>
+      <guid>https://www.darktable.org/2026/12/darktable-5.8.0-released/</guid>
       <category>hacker_news</category>
-      <pubDate>Sun, 20 Dec 2026 10:20:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 14:25:54 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Eating blueberries increases blood flow to brain regions linked to cognition</title>
-      <link>https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</link>
-      <guid>https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</guid>
+      <title>4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
+      <link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link>
+      <guid>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</guid>
       <category>hacker_news</category>
-      <pubDate>Sun, 20 Dec 2026 16:57:50 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>google/GNM</title>
-      <link>https://github.com/google/GNM</link>
-      <guid>https://github.com/google/GNM</guid>
-      <category>github_trending</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>HiveForensics-AI/knolo-core</title>
-      <link>https://github.com/HiveForensics-AI/knolo-core</link>
-      <guid>https://github.com/HiveForensics-AI/knolo-core</guid>
-      <category>github_trending</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 15:50:02 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -107,55 +91,31 @@
       <link>https://github.com/Leonxlnx/cinetic</link>
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <category>github_trending</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>ag-ui-protocol/ag-ui</title>
-      <link>https://github.com/ag-ui-protocol/ag-ui</link>
-      <guid>https://github.com/ag-ui-protocol/ag-ui</guid>
+      <title>google/GNM</title>
+      <link>https://github.com/google/GNM</link>
+      <guid>https://github.com/google/GNM</guid>
       <category>github_trending</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>1jehuang/jcode</title>
-      <link>https://github.com/1jehuang/jcode</link>
-      <guid>https://github.com/1jehuang/jcode</guid>
+      <title>openhackai/OpenHack</title>
+      <link>https://github.com/openhackai/OpenHack</link>
+      <guid>https://github.com/openhackai/OpenHack</guid>
       <category>github_trending</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>antirez/ds4</title>
-      <link>https://github.com/antirez/ds4</link>
-      <guid>https://github.com/antirez/ds4</guid>
+      <title>debpalash/VoiceStudio</title>
+      <link>https://github.com/debpalash/VoiceStudio</link>
+      <guid>https://github.com/debpalash/VoiceStudio</guid>
       <category>github_trending</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
-      <category>github_trending</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>google-research/harness2</title>
-      <link>https://github.com/google-research/harness2</link>
-      <guid>https://github.com/google-research/harness2</guid>
-      <category>github_trending</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>SnailSploit/Claude-Red</title>
-      <link>https://github.com/SnailSploit/Claude-Red</link>
-      <guid>https://github.com/SnailSploit/Claude-Red</guid>
-      <category>github_trending</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -163,71 +123,111 @@
       <link>https://github.com/fastrepl/anarlog</link>
       <guid>https://github.com/fastrepl/anarlog</guid>
       <category>github_trending</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>On Post-Hoc Dimensionality Reduction of Text Embeddings</title>
-      <link>http://arxiv.org/abs/2612.29450v1</link>
-      <guid>http://arxiv.org/abs/2612.29450v1</guid>
-      <category>paper</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <title>HKUDS/Vibe-Trading</title>
+      <link>https://github.com/HKUDS/Vibe-Trading</link>
+      <guid>https://github.com/HKUDS/Vibe-Trading</guid>
+      <category>github_trending</category>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Self-Sparsifying Representations in Joint-Embedding Predictive Architectures</title>
-      <link>http://arxiv.org/abs/2612.29447v1</link>
-      <guid>http://arxiv.org/abs/2612.29447v1</guid>
-      <category>paper</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <title>NVIDIA/garak</title>
+      <link>https://github.com/NVIDIA/garak</link>
+      <guid>https://github.com/NVIDIA/garak</guid>
+      <category>github_trending</category>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring</title>
-      <link>http://arxiv.org/abs/2612.29444v1</link>
-      <guid>http://arxiv.org/abs/2612.29444v1</guid>
-      <category>paper</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <title>scenario-labs/skills</title>
+      <link>https://github.com/scenario-labs/skills</link>
+      <guid>https://github.com/scenario-labs/skills</guid>
+      <category>github_trending</category>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Joint Discrete Diffusion</title>
-      <link>http://arxiv.org/abs/2612.29437v1</link>
-      <guid>http://arxiv.org/abs/2612.29437v1</guid>
-      <category>paper</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <title>affaan-m/ECC</title>
+      <link>https://github.com/affaan-m/ECC</link>
+      <guid>https://github.com/affaan-m/ECC</guid>
+      <category>github_trending</category>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes</title>
-      <link>http://arxiv.org/abs/2612.29435v1</link>
-      <guid>http://arxiv.org/abs/2612.29435v1</guid>
-      <category>paper</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <title>1jehuang/jcode</title>
+      <link>https://github.com/1jehuang/jcode</link>
+      <guid>https://github.com/1jehuang/jcode</guid>
+      <category>github_trending</category>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Hybrid Analytic Differentiability for Physics Simulation</title>
-      <link>http://arxiv.org/abs/2612.29429v1</link>
-      <guid>http://arxiv.org/abs/2612.29429v1</guid>
+      <title>CaRP: Confidence and Reliability in Parsing</title>
+      <link>http://arxiv.org/abs/2612.31361v1</link>
+      <guid>http://arxiv.org/abs/2612.31361v1</guid>
       <category>paper</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation</title>
-      <link>http://arxiv.org/abs/2612.29424v1</link>
-      <guid>http://arxiv.org/abs/2612.29424v1</guid>
+      <title>WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion</title>
+      <link>http://arxiv.org/abs/2612.31360v1</link>
+      <guid>http://arxiv.org/abs/2612.31360v1</guid>
       <category>paper</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding</title>
-      <link>http://arxiv.org/abs/2612.29421v1</link>
-      <guid>http://arxiv.org/abs/2612.29421v1</guid>
+      <title>Optimal Sequential Calibration</title>
+      <link>http://arxiv.org/abs/2612.31356v1</link>
+      <guid>http://arxiv.org/abs/2612.31356v1</guid>
       <category>paper</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts</title>
+      <link>http://arxiv.org/abs/2612.31348v1</link>
+      <guid>http://arxiv.org/abs/2612.31348v1</guid>
+      <category>paper</category>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning</title>
+      <link>http://arxiv.org/abs/2612.31345v1</link>
+      <guid>http://arxiv.org/abs/2612.31345v1</guid>
+      <category>paper</category>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall</title>
+      <link>http://arxiv.org/abs/2612.31335v1</link>
+      <guid>http://arxiv.org/abs/2612.31335v1</guid>
+      <category>paper</category>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones</title>
+      <link>http://arxiv.org/abs/2612.31333v1</link>
+      <guid>http://arxiv.org/abs/2612.31333v1</guid>
+      <category>paper</category>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions</title>
+      <link>http://arxiv.org/abs/2612.31328v1</link>
+      <guid>http://arxiv.org/abs/2612.31328v1</guid>
+      <category>paper</category>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -271,19 +271,19 @@
       <description></description>
     </item>
     <item>
-      <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
-      <link>https://news.ycombinator.com/item?id=50968353</link>
-      <guid>https://news.ycombinator.com/item?id=50968353</guid>
+      <title>Opus 5.6 and Sonnet 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
       <category>news</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Block Anthropic traffic from your websites</title>
-      <link>https://github.com/LEXUGE/robotic</link>
-      <guid>https://github.com/LEXUGE/robotic</guid>
+      <title>Pi Roam</title>
+      <link>https://pi.dev/roam</link>
+      <guid>https://pi.dev/roam</guid>
       <category>news</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -291,7 +291,7 @@
       <link>https://github.com/Leonxlnx/cinetic</link>
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <category>news</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -299,7 +299,7 @@
       <link>https://github.com/google/GNM</link>
       <guid>https://github.com/google/GNM</guid>
       <category>news</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
   </channel>
