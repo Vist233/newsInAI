@@ -3,87 +3,87 @@
   {
    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
    "url": "https://news.ycombinator.com/item?id=50968353",
-   "points": 1807,
-   "comments": 540,
+   "points": 1812,
+   "comments": 541,
    "published": "2026-12-19T18:29:30+00:00",
    "hn_id": "50968353"
   },
   {
    "title": "Block Anthropic traffic from your websites",
    "url": "https://github.com/LEXUGE/robotic",
-   "points": 1321,
-   "comments": 566,
+   "points": 1345,
+   "comments": 573,
    "published": "2026-12-20T12:37:23+00:00",
    "hn_id": "50976255"
   },
   {
    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-   "points": 623,
-   "comments": 317,
+   "points": 635,
+   "comments": 320,
    "published": "2026-12-20T11:13:15+00:00",
    "hn_id": "50975635"
   },
   {
    "title": "TypeScript's new Content Mapper API is a big deal",
    "url": "https://colinhacks.com/essays/typescript-content-mappers",
-   "points": 521,
-   "comments": 133,
+   "points": 528,
+   "comments": 136,
    "published": "2026-12-20T07:48:49+00:00",
    "hn_id": "50974454"
   },
   {
    "title": "Show HN: A web browser for going down rabbit holes",
    "url": "https://news.ycombinator.com/item?id=50975131",
-   "points": 383,
-   "comments": 172,
+   "points": 394,
+   "comments": 176,
    "published": "2026-12-20T09:50:06+00:00",
    "hn_id": "50975131"
   },
   {
    "title": "Ask HN: What are your predictions for 2027?",
    "url": "https://news.ycombinator.com/item?id=50977627",
-   "points": 291,
-   "comments": 697,
+   "points": 319,
+   "comments": 765,
    "published": "2026-12-20T15:06:01+00:00",
    "hn_id": "50977627"
   },
   {
-   "title": "3FS: High Performance Distributed Filesystem",
-   "url": "https://github.com/deepseek-ai/3fs",
-   "points": 222,
-   "comments": 45,
-   "published": "2026-12-20T18:22:56+00:00",
-   "hn_id": "50979897"
-  },
-  {
    "title": "I got a live feed of everyone's Gemini chat titles",
    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "points": 217,
-   "comments": 60,
+   "points": 293,
+   "comments": 91,
    "published": "2026-12-20T19:52:05+00:00",
    "hn_id": "50980867"
   },
   {
+   "title": "3FS: High Performance Distributed Filesystem",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "points": 231,
+   "comments": 47,
+   "published": "2026-12-20T18:22:56+00:00",
+   "hn_id": "50979897"
+  },
+  {
    "title": "40C3 – Schedule Calendar",
    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-   "points": 201,
-   "comments": 36,
+   "points": 210,
+   "comments": 38,
    "published": "2026-12-20T10:20:00+00:00",
    "hn_id": "50975293"
   },
   {
    "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
    "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-   "points": 174,
-   "comments": 66,
+   "points": 187,
+   "comments": 67,
    "published": "2026-12-20T16:57:50+00:00",
    "hn_id": "50978800"
   },
   {
    "title": "A 17 year old macOS bug",
    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-   "points": 110,
+   "points": 121,
    "comments": 15,
    "published": "2026-12-20T18:11:16+00:00",
    "hn_id": "50979750"
@@ -91,7 +91,7 @@
   {
    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
    "url": "https://luxir.org/",
-   "points": 82,
+   "points": 93,
    "comments": 16,
    "published": "2026-12-20T17:54:24+00:00",
    "hn_id": "50979538"

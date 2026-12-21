@@ -102,9 +102,9 @@
    "kind": "hacker_news",
    "source_id": "hn",
    "source_name": "Hacker News",
-   "title": "3FS: High Performance Distributed Filesystem",
-   "url": "https://github.com/deepseek-ai/3fs",
-   "published": "2026-12-20T18:22:56+00:00",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "published": "2026-12-20T19:52:05+00:00",
    "summary": "",
    "categories": [
     "hn"
@@ -115,9 +115,9 @@
    "kind": "hacker_news",
    "source_id": "hn",
    "source_name": "Hacker News",
-   "title": "I got a live feed of everyone's Gemini chat titles",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "published": "2026-12-20T19:52:05+00:00",
+   "title": "3FS: High Performance Distributed Filesystem",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "published": "2026-12-20T18:22:56+00:00",
    "summary": "",
    "categories": [
     "hn"
@@ -390,7 +390,7 @@
    "source_name": "AI Engineer",
    "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
    "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
-   "published": "2026-12-21",
+   "published": "2026-12-17",
    "summary": "",
    "categories": [
     "video"

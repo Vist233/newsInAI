@@ -5,7 +5,7 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:22:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:08:32 GMT</lastBuildDate>
     <item>
       <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
       <link>https://news.ycombinator.com/item?id=50968353</link>
@@ -55,19 +55,19 @@
       <description></description>
     </item>
     <item>
-      <title>3FS: High Performance Distributed Filesystem</title>
-      <link>https://github.com/deepseek-ai/3fs</link>
-      <guid>https://github.com/deepseek-ai/3fs</guid>
-      <category>hacker_news</category>
-      <pubDate>Sun, 20 Dec 2026 18:22:56 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
       <title>I got a live feed of everyone's Gemini chat titles</title>
       <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
       <guid>https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
       <category>hacker_news</category>
       <pubDate>Sun, 20 Dec 2026 19:52:05 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>3FS: High Performance Distributed Filesystem</title>
+      <link>https://github.com/deepseek-ai/3fs</link>
+      <guid>https://github.com/deepseek-ai/3fs</guid>
+      <category>hacker_news</category>
+      <pubDate>Sun, 20 Dec 2026 18:22:56 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -235,7 +235,7 @@
       <link>https://www.youtube.com/watch?v=ENfIOhcxbWg</link>
       <guid>https://www.youtube.com/watch?v=ENfIOhcxbWg</guid>
       <category>youtube</category>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
