@@ -3,96 +3,96 @@
   {
    "title": "Opus 5.6 and Sonnet 5.6",
    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "points": 790,
-   "comments": 874,
+   "points": 853,
+   "comments": 974,
    "published": "2026-12-21T19:36:02+00:00",
    "hn_id": "50995718"
   },
   {
    "title": "Pi Roam",
    "url": "https://pi.dev/roam",
-   "points": 603,
-   "comments": 178,
+   "points": 634,
+   "comments": 185,
    "published": "2026-12-21T17:05:56+00:00",
    "hn_id": "50993391"
   },
   {
-   "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-   "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-   "points": 582,
-   "comments": 307,
-   "published": "2026-12-21T18:04:34+00:00",
-   "hn_id": "50994244"
+   "title": "OpenAI Voyager",
+   "url": "https://openai.com/index/voyager/",
+   "points": 503,
+   "comments": 369,
+   "published": "2026-12-21T13:58:01+00:00",
+   "hn_id": "50990681"
+  },
+  {
+   "title": "Don't cancel your subscriptions, open-source your traces",
+   "url": "https://www.jonat.li/writing/share-your-traces",
+   "points": 435,
+   "comments": 116,
+   "published": "2026-12-21T20:45:25+00:00",
+   "hn_id": "50997088"
   },
   {
    "title": "Working on Servo and improving the web platform for everyone",
    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-   "points": 410,
+   "points": 413,
    "comments": 129,
    "published": "2026-12-21T09:47:28+00:00",
    "hn_id": "50988234"
   },
   {
-   "title": "Don't cancel your subscriptions, open-source your traces",
-   "url": "https://www.jonat.li/writing/share-your-traces",
-   "points": 335,
-   "comments": 92,
-   "published": "2026-12-21T20:45:25+00:00",
-   "hn_id": "50997088"
-  },
-  {
-   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics/",
-   "points": 307,
-   "comments": 140,
-   "published": "2026-12-21T13:56:21+00:00",
-   "hn_id": "50990663"
-  },
-  {
    "title": "Google Antigravity on Android and iOS",
    "url": "https://antigravity.google/blog/antigravity-mobile/",
-   "points": 301,
-   "comments": 105,
+   "points": 323,
+   "comments": 113,
    "published": "2026-12-21T17:48:14+00:00",
    "hn_id": "50994007"
   },
   {
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "points": 315,
+   "comments": 147,
+   "published": "2026-12-21T13:56:21+00:00",
+   "hn_id": "50990663"
+  },
+  {
    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-   "points": 296,
-   "comments": 114,
+   "points": 303,
+   "comments": 117,
    "published": "2026-12-21T12:54:46+00:00",
    "hn_id": "50989948"
   },
   {
-   "title": "Darktable 5.8.0",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "points": 258,
+   "comments": 33,
+   "published": "2026-12-21T19:52:37+00:00",
+   "hn_id": "50996047"
+  },
+  {
+   "title": "Darktable 5.8",
    "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-   "points": 251,
-   "comments": 62,
+   "points": 256,
+   "comments": 63,
    "published": "2026-12-21T14:25:54+00:00",
    "hn_id": "50991037"
   },
   {
    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-   "points": 246,
-   "comments": 75,
+   "points": 252,
+   "comments": 83,
    "published": "2026-12-21T15:50:02+00:00",
    "hn_id": "50992330"
   },
   {
-   "title": "The Anti-Singularity",
-   "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-   "points": 210,
-   "comments": 100,
-   "published": "2026-12-21T14:56:45+00:00",
-   "hn_id": "50991498"
-  },
-  {
-   "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+   "title": "A protein-folding expert would like a word with mathematicians",
    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-   "points": 201,
-   "comments": 121,
+   "points": 206,
+   "comments": 127,
    "published": "2026-12-21T14:31:34+00:00",
    "hn_id": "50991112"
   }

@@ -5,7 +5,7 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:23:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:08:11 GMT</lastBuildDate>
     <item>
       <title>Opus 5.6 and Sonnet 5.6</title>
       <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
@@ -23,19 +23,11 @@
       <description></description>
     </item>
     <item>
-      <title>There's currently no reason to use Fable 5.2 or Opus 5.5</title>
-      <link>https://micjm.com/blog/fable-5-2-and-opus-5-5/</link>
-      <guid>https://micjm.com/blog/fable-5-2-and-opus-5-5/</guid>
+      <title>OpenAI Voyager</title>
+      <link>https://openai.com/index/voyager/</link>
+      <guid>https://openai.com/index/voyager/</guid>
       <category>hacker_news</category>
-      <pubDate>Mon, 21 Dec 2026 18:04:34 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Working on Servo and improving the web platform for everyone</title>
-      <link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
-      <guid>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</guid>
-      <category>hacker_news</category>
-      <pubDate>Mon, 21 Dec 2026 09:47:28 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 13:58:01 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -47,11 +39,11 @@
       <description></description>
     </item>
     <item>
-      <title>GPT‑Ada helps physicists make progress on decades-old problems</title>
-      <link>https://openai.com/index/gpt-ada-physics/</link>
-      <guid>https://openai.com/index/gpt-ada-physics/</guid>
+      <title>Working on Servo and improving the web platform for everyone</title>
+      <link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
+      <guid>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</guid>
       <category>hacker_news</category>
-      <pubDate>Mon, 21 Dec 2026 13:56:21 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 09:47:28 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -63,6 +55,14 @@
       <description></description>
     </item>
     <item>
+      <title>GPT‑Ada helps physicists make progress on decades-old problems</title>
+      <link>https://openai.com/index/gpt-ada-physics/</link>
+      <guid>https://openai.com/index/gpt-ada-physics/</guid>
+      <category>hacker_news</category>
+      <pubDate>Mon, 21 Dec 2026 13:56:21 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
       <title>Brain adapts to robotic 'Third Thumb' almost instantly, study finds</title>
       <link>https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</link>
       <guid>https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</guid>
@@ -71,19 +71,19 @@
       <description></description>
     </item>
     <item>
-      <title>Darktable 5.8.0</title>
+      <title>Upload your agent logs to accelerate open-source LLM research</title>
+      <link>https://commontraces.org/</link>
+      <guid>https://commontraces.org/</guid>
+      <category>hacker_news</category>
+      <pubDate>Mon, 21 Dec 2026 19:52:37 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Darktable 5.8</title>
       <link>https://www.darktable.org/2026/12/darktable-5.8.0-released/</link>
       <guid>https://www.darktable.org/2026/12/darktable-5.8.0-released/</guid>
       <category>hacker_news</category>
       <pubDate>Mon, 21 Dec 2026 14:25:54 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
-      <link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link>
-      <guid>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</guid>
-      <category>hacker_news</category>
-      <pubDate>Mon, 21 Dec 2026 15:50:02 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -243,6 +243,14 @@
       <link>https://www.youtube.com/watch?v=d9EXwn1Eshs</link>
       <guid>https://www.youtube.com/watch?v=d9EXwn1Eshs</guid>
       <category>youtube</category>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Build Your First Kiro Crew App — Arundeep Nagaraj &amp; Dan Kiuna, AWS</title>
+      <link>https://www.youtube.com/watch?v=5jxA7FRxFso</link>
+      <guid>https://www.youtube.com/watch?v=5jxA7FRxFso</guid>
+      <category>youtube</category>
       <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
@@ -260,14 +268,6 @@
       <guid>https://www.youtube.com/watch?v=kVrbqGu1NQM</guid>
       <category>youtube</category>
       <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>The latest from our biology team</title>
-      <link>https://www.youtube.com/watch?v=mY9lemOtqmU</link>
-      <guid>https://www.youtube.com/watch?v=mY9lemOtqmU</guid>
-      <category>youtube</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
