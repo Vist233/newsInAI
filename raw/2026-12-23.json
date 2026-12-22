@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "points": 1226,
+   "comments": 502,
+   "published": "2026-12-22T07:21:28+00:00",
+   "hn_id": "51002896"
+  },
+  {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "points": 1163,
+   "comments": 236,
+   "published": "2026-12-22T15:58:09+00:00",
+   "hn_id": "51008586"
+  },
+  {
+   "title": "Starship Caught",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "points": 715,
+   "comments": 391,
+   "published": "2026-12-22T19:46:26+00:00",
+   "hn_id": "51012156"
+  },
+  {
+   "title": "Linux on Apple Silicon M1-M6",
+   "url": "https://aurorasilicon.org/",
+   "points": 683,
+   "comments": 583,
+   "published": "2026-12-22T13:38:26+00:00",
+   "hn_id": "51006486"
+  },
+  {
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "points": 599,
+   "comments": 260,
+   "published": "2026-12-22T17:21:32+00:00",
+   "hn_id": "51009951"
+  },
+  {
+   "title": "Endometriosis: A cancer-like phenomenon",
+   "url": "https://www.intechopen.com/chapters/1241764",
+   "points": 464,
+   "comments": 147,
+   "published": "2026-12-22T14:08:25+00:00",
+   "hn_id": "51006911"
+  },
+  {
+   "title": "Bosch launches official heat pump APIs for local and remote access",
+   "url": "https://developer.bosch-homecomfortgroup.com/",
+   "points": 443,
+   "comments": 237,
+   "published": "2026-12-22T11:36:06+00:00",
+   "hn_id": "51005157"
+  },
+  {
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "url": "https://news.ycombinator.com/item?id=51008888",
+   "points": 270,
+   "comments": 33,
+   "published": "2026-12-22T16:16:01+00:00",
+   "hn_id": "51008888"
+  },
+  {
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "points": 239,
+   "comments": 81,
+   "published": "2026-12-22T20:33:31+00:00",
+   "hn_id": "51012951"
+  },
+  {
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "points": 231,
+   "comments": 115,
+   "published": "2026-12-22T18:00:00+00:00",
+   "hn_id": "51010557"
+  },
+  {
+   "title": "Blood – Programming Language",
+   "url": "https://github.com/anomalyco/blood",
+   "points": 215,
+   "comments": 95,
+   "published": "2026-12-22T20:37:35+00:00",
+   "hn_id": "51013015"
+  },
+  {
+   "title": "New York governor vetoes threat to the open web",
+   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+   "points": 194,
+   "comments": 36,
+   "published": "2026-12-21T22:11:36+00:00",
+   "hn_id": "50998293"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "NVIDIA/NOCA",
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "language": "Python",
+   "stars_today": "2,494",
+   "url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+   "repo": "google/GNM",
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "language": "Python",
+   "stars_today": "2,300",
+   "url": "https://github.com/google/GNM"
+  },
+  {
+   "repo": "deepseek-ai/3FS",
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "language": "C++",
+   "stars_today": "568",
+   "url": "https://github.com/deepseek-ai/3FS"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "language": "Python",
+   "stars_today": "457",
+   "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+   "repo": "google/skills",
+   "desc": "Agent Skills for Google products and technologies",
+   "language": "Python",
+   "stars_today": "109",
+   "url": "https://github.com/google/skills"
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "language": "Python",
+   "stars_today": "829",
+   "url": "https://github.com/HKUDS/Vibe-Trading"
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "desc": "the LLM vulnerability scanner",
+   "language": "Python",
+   "stars_today": "1,024",
+   "url": "https://github.com/NVIDIA/garak"
+  },
+  {
+   "repo": "google-research/harness2",
+   "desc": "",
+   "language": "Python",
+   "stars_today": "516",
+   "url": "https://github.com/google-research/harness2"
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+   "language": "Go",
+   "stars_today": "55",
+   "url": "https://github.com/alibaba/open-code-review"
+  },
+  {
+   "repo": "openhackai/OpenHack",
+   "desc": "The #1 Open Source Pentest Harness",
+   "language": "TypeScript",
+   "stars_today": "1,088",
+   "url": "https://github.com/openhackai/OpenHack"
+  }
+ ],
+ "papers": [
+  {
+   "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+   "url": "http://arxiv.org/abs/2612.35528v1",
+   "published": "2026-12-21T18:59:59Z",
+   "abstract": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines "
+  },
+  {
+   "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+   "url": "http://arxiv.org/abs/2612.35527v1",
+   "published": "2026-12-21T18:59:57Z",
+   "abstract": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path. Meanwhile,"
+  },
+  {
+   "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+   "url": "http://arxiv.org/abs/2612.35519v1",
+   "published": "2026-12-21T18:59:27Z",
+   "abstract": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unified recipe for training looped LLMs. OmegaLoop is built on the insight that intermediate states across loops can not only lay the foundation for progressively accurate predictions, but also be reused to accelerate decoding. To support incremental refinement across loops while keeping cross-loop transi"
+  },
+  {
+   "title": "Signals and Limits of Black-Box Text Watermark Detection",
+   "url": "http://arxiv.org/abs/2612.35509v1",
+   "published": "2026-12-21T18:58:36Z",
+   "abstract": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a model to choose a fruit in sentences such as \"I ate 1111 ___.\" A watermark that biases the next token using recent context can make the same digits favor the same fruit across verbs. SRI measures this agreement relative to variation across verbs. We show that the resulting threshold can conceal a watermark even with unlimited repetitions. On Qwen3-4B, SynthID changed fruit probabilities but fell below the threshold for 12 of 20 key mixtures. On Gemma 2-2B, intrinsic prefix preferences produced three false positives in twelve unwatermarked tests. We then applied SRI to Gemini and Claude. At tempera"
+  },
+  {
+   "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+   "url": "http://arxiv.org/abs/2612.35501v1",
+   "published": "2026-12-21T18:56:08Z",
+   "abstract": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent the computation of a pretrained transformer as a directed weighted graph. In this graph, nodes represent selected attention heads and feed-forward neurons, while edges represent their forward interactions. We begin by testing whether these computation graphs contain sufficient information to distinguish behavioral classes without access to the original input text. Across three datasets and multiple transformer backbon"
+  },
+  {
+   "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+   "url": "http://arxiv.org/abs/2612.35488v1",
+   "published": "2026-12-21T18:53:11Z",
+   "abstract": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V designs at 45 nm and 7 nm, outperforming both baselines on all five PPA metrics with zero DRC and DRV violations. Our tools meet setup timing in 12 of 14 cases, compared with 10 for the commercial flow. (2) Cross-stage co-optimization. Building the tool in a single codebase allows the agent to jointly opt"
+  },
+  {
+   "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+   "url": "http://arxiv.org/abs/2612.35479v1",
+   "published": "2026-12-21T18:50:39Z",
+   "abstract": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a framework for recursive self-improvement (RSI) in which one model plays three nested roles -- it solves a task, improves the solver, and improves the improver. $R^3$ turns weight-space programming on itself, making the ability to improve models an explicit target of evolution. The editor that best repairs the solver rewrites its own weights to produce the next generation. We instantiate all three roles with Qwen3.8-27B. Over three generations, mean repair scores on MATH-Hard and BBH rise by 56.8% on the selection panel and by 8.3% with fresh sampling seeds, while the editor's own thinking-mode accu"
+  },
+  {
+   "title": "SyncStream: Implicit Two-View Video Streaming",
+   "url": "http://arxiv.org/abs/2612.35477v1",
+   "published": "2026-12-21T18:50:11Z",
+   "abstract": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which existing streaming methods treat separately. It reconstructs no scene geometry at inference: a 3D network is used only in training, to reward the relative pose of the generated views. Training combines DMD distillation from a bidirectional two-view teacher with GRPO on the relative pose reward. With fixed cameras, the student has lower pose error than its teacher and produces an 81-frame two-view video 24x faster, and the reward, although defined on the first frame only, improves pose accuracy over the whole video. On text-to-multi-view generation, SyncStream is more pose-accurate than "
+  },
+  {
+   "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+   "url": "http://arxiv.org/abs/2612.35476v1",
+   "published": "2026-12-21T18:49:51Z",
+   "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9$ pp HarmBench across three seeds) where static localization baselines stall ($\\le +2.1$ pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero valid patches, Qwen3.8-27B erases $+44.2$ pp of its own refusals and 510B-class DeepSeek-V4.1-Fla"
+  },
+  {
+   "title": "scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python",
+   "url": "http://arxiv.org/abs/2612.35475v1",
+   "published": "2026-12-21T18:49:24Z",
+   "abstract": "scikit-bayes provides a range of semi-naive Bayesian network classifiers in Python that conform to the scikit-learn API. They rely on reducing the estimation of all conditionals given attribute parents to Naive Bayes on suitably relabelled data, so that continuous attributes can keep Gaussian conditionals whatever the order. On this basis, scikit-bayes implements the Averaged n-Dependence Estimators (AnDE) of all orders, the Averaged n-Join Estimators (AnJE) that replace their arithmetic mean with a geometric one, the Tree-Augmented Naive Bayes (TAN) and the k-Dependence Bayesian classifier (KDB), each with hybrid versions whose discriminative weights are estimated at up to four levels of specificity. Also included are a Naive Bayes for attributes of mixed types and the discretisation algorithm of Fayyad and Irani. scikit-bayes complies with the scikit-learn test suite for all estimators"
+  },
+  {
+   "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+   "url": "http://arxiv.org/abs/2612.35473v1",
+   "published": "2026-12-21T18:49:04Z",
+   "abstract": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while holding the underlying game structure and incentives fixed. In particular, models with stronger reasoning capabilities alter their interactive strategies in response to role naming without compromising negotiation performance, whereas smaller models are more sensitive to role construction. Nevertheless, agents' private scratchpads reveal measurable negative sentiments towards other agents. Our results highlight role framing and model choice as consequential design decisions in LLM-based social simulation and emphasize that only outcome-oriented metrics, such as"
+  },
+  {
+   "title": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
+   "url": "http://arxiv.org/abs/2612.35469v1",
+   "published": "2026-12-21T18:48:15Z",
+   "abstract": "Spatially-varying imaging operators arise naturally in many computational imaging systems, including miniaturized microscopes, metalenses, and atmospheric turbulence, where the point spread function (PSF) varies across the field of view. Accurately modeling such operators is critical for high-quality image reconstruction, yet the full operator is prohibitively expensive to store and apply explicitly. Existing approaches approximate operators using a large number of masked convolutions or (nonlinear) deep networks. We propose learning a compressed hierarchical matrix (H-matrix) representation of the spatially-varying operator directly from paired measurement and ground-truth image data, without requiring explicit per-pixel PSF measurement or analytical operator knowledge. The H-matrix partitions the operator by spatial separation between input and output regions, where numerous well-separ"
+  }
+ ]
+}
