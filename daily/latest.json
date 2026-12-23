@@ -27,23 +27,6 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "published": "2026-12-22T07:21:28+00:00",
-      "summary": "",
-      "raw_text": "",
-      "categories": [
-        "hn"
-      ],
-      "priority": "normal",
-      "image_url": "",
-      "rank": 0,
-      "_number": "01"
-    },
-    {
-      "kind": "hacker_news",
-      "source_id": "hn",
-      "source_name": "Hacker News",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
       "published": "2026-12-22T15:58:09+00:00",
@@ -55,7 +38,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "02"
+      "_number": "01"
     },
     {
       "kind": "hacker_news",
@@ -72,7 +55,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "03"
+      "_number": "02"
     },
     {
       "kind": "hacker_news",
@@ -89,24 +72,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "04"
-    },
-    {
-      "kind": "hacker_news",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "published": "2026-12-22T17:21:32+00:00",
-      "summary": "",
-      "raw_text": "",
-      "categories": [
-        "hn"
-      ],
-      "priority": "normal",
-      "image_url": "",
-      "rank": 0,
-      "_number": "05"
+      "_number": "03"
     },
     {
       "kind": "hacker_news",
@@ -123,7 +89,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "06"
+      "_number": "04"
     },
     {
       "kind": "hacker_news",
@@ -140,7 +106,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "07"
+      "_number": "05"
     },
     {
       "kind": "hacker_news",
@@ -157,7 +123,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "08"
+      "_number": "06"
     },
     {
       "kind": "hacker_news",
@@ -174,7 +140,24 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "09"
+      "_number": "07"
+    },
+    {
+      "kind": "hacker_news",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "published": "2026-12-22T19:28:08+00:00",
+      "summary": "",
+      "raw_text": "",
+      "categories": [
+        "hn"
+      ],
+      "priority": "normal",
+      "image_url": "",
+      "rank": 0,
+      "_number": "08"
     },
     {
       "kind": "hacker_news",
@@ -183,6 +166,23 @@
       "title": "Anthropic is speedrunning the \"trust\" problem",
       "url": "https://news.ycombinator.com/item?id=51010557",
       "published": "2026-12-22T18:00:00+00:00",
+      "summary": "",
+      "raw_text": "",
+      "categories": [
+        "hn"
+      ],
+      "priority": "normal",
+      "image_url": "",
+      "rank": 0,
+      "_number": "09"
+    },
+    {
+      "kind": "hacker_news",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "title": "Blood – Programming Language",
+      "url": "https://github.com/anomalyco/blood",
+      "published": "2026-12-22T20:37:35+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -505,7 +505,7 @@
       "source_name": "AI Engineer",
       "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
       "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
-      "published": "2026-12-17",
+      "published": "2026-12-23",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -522,7 +522,7 @@
       "source_name": "AI Engineer",
       "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
       "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
-      "published": "2026-12-16",
+      "published": "2026-12-23",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -536,10 +536,44 @@
     {
       "kind": "youtube",
       "source_id": "yt",
+      "source_name": "AI Engineer",
+      "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+      "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
+      "published": "2026-12-23",
+      "summary": "",
+      "raw_text": "",
+      "categories": [
+        "video"
+      ],
+      "priority": "normal",
+      "image_url": "https://i.ytimg.com/vi/5jxA7FRxFso/hqdefault.jpg",
+      "rank": 0,
+      "_number": "03"
+    },
+    {
+      "kind": "youtube",
+      "source_id": "yt",
+      "source_name": "AI Engineer",
+      "title": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0",
+      "published": "2026-12-23",
+      "summary": "",
+      "raw_text": "",
+      "categories": [
+        "video"
+      ],
+      "priority": "normal",
+      "image_url": "https://i.ytimg.com/vi/bQp756z71R0/hqdefault.jpg",
+      "rank": 0,
+      "_number": "04"
+    },
+    {
+      "kind": "youtube",
+      "source_id": "yt",
       "source_name": "Y Combinator",
       "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
       "url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
-      "published": "2026-12-22",
+      "published": "2026-12-23",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -548,48 +582,14 @@
       "priority": "normal",
       "image_url": "https://i.ytimg.com/vi/EgWnOHcr_XQ/hqdefault.jpg",
       "rank": 0,
-      "_number": "03"
-    },
-    {
-      "kind": "youtube",
-      "source_id": "yt",
-      "source_name": "Y Combinator",
-      "title": "How DoorDash Is Building For The Agentic Era",
-      "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
-      "published": "2026-12-15",
-      "summary": "",
-      "raw_text": "",
-      "categories": [
-        "video"
-      ],
-      "priority": "normal",
-      "image_url": "https://i.ytimg.com/vi/cg-hhrSNXtg/hqdefault.jpg",
-      "rank": 0,
-      "_number": "04"
-    },
-    {
-      "kind": "youtube",
-      "source_id": "yt",
-      "source_name": "Anthropic",
-      "title": "The latest from our biology team",
-      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
-      "published": "2026-12-17",
-      "summary": "",
-      "raw_text": "",
-      "categories": [
-        "video"
-      ],
-      "priority": "normal",
-      "image_url": "https://i.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
-      "rank": 0,
       "_number": "05"
     },
     {
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
       "published": "2026-12-23",
       "summary": "",
       "raw_text": "",
@@ -605,8 +605,8 @@
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "published": "2026-12-23",
       "summary": "",
       "raw_text": "",

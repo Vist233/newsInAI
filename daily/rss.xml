@@ -5,15 +5,7 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:23:35 GMT</lastBuildDate>
-    <item>
-      <title>Ask HN: Where did you move to from Claude Code</title>
-      <link>https://news.ycombinator.com/item?id=51002896</link>
-      <guid>https://news.ycombinator.com/item?id=51002896</guid>
-      <category>hacker_news</category>
-      <pubDate>Tue, 22 Dec 2026 07:21:28 GMT</pubDate>
-      <description></description>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 00:07:56 GMT</lastBuildDate>
     <item>
       <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
       <link>https://mistral.ai/news/mistral-discovery/</link>
@@ -36,14 +28,6 @@
       <guid>https://aurorasilicon.org/</guid>
       <category>hacker_news</category>
       <pubDate>Tue, 22 Dec 2026 13:38:26 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Claude Opus 5.6 requires data retention by default</title>
-      <link>https://claude.com/changelog/claude-opus-5-6-data-retention</link>
-      <guid>https://claude.com/changelog/claude-opus-5-6-data-retention</guid>
-      <category>hacker_news</category>
-      <pubDate>Tue, 22 Dec 2026 17:21:32 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -79,11 +63,27 @@
       <description></description>
     </item>
     <item>
+      <title>I do not consent to be governed by AI corporations</title>
+      <link>https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/</link>
+      <guid>https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/</guid>
+      <category>hacker_news</category>
+      <pubDate>Tue, 22 Dec 2026 19:28:08 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
       <title>Anthropic is speedrunning the "trust" problem</title>
       <link>https://news.ycombinator.com/item?id=51010557</link>
       <guid>https://news.ycombinator.com/item?id=51010557</guid>
       <category>hacker_news</category>
       <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Blood – Programming Language</title>
+      <link>https://github.com/anomalyco/blood</link>
+      <guid>https://github.com/anomalyco/blood</guid>
+      <category>hacker_news</category>
+      <pubDate>Tue, 22 Dec 2026 20:37:35 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -235,7 +235,7 @@
       <link>https://www.youtube.com/watch?v=ENfIOhcxbWg</link>
       <guid>https://www.youtube.com/watch?v=ENfIOhcxbWg</guid>
       <category>youtube</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -243,7 +243,23 @@
       <link>https://www.youtube.com/watch?v=d9EXwn1Eshs</link>
       <guid>https://www.youtube.com/watch?v=d9EXwn1Eshs</guid>
       <category>youtube</category>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Build Your First Kiro Crew App — Arundeep Nagaraj &amp; Dan Kiuna, AWS</title>
+      <link>https://www.youtube.com/watch?v=5jxA7FRxFso</link>
+      <guid>https://www.youtube.com/watch?v=5jxA7FRxFso</guid>
+      <category>youtube</category>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog</title>
+      <link>https://www.youtube.com/watch?v=bQp756z71R0</link>
+      <guid>https://www.youtube.com/watch?v=bQp756z71R0</guid>
+      <category>youtube</category>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -251,30 +267,6 @@
       <link>https://www.youtube.com/watch?v=EgWnOHcr_XQ</link>
       <guid>https://www.youtube.com/watch?v=EgWnOHcr_XQ</guid>
       <category>youtube</category>
-      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>How DoorDash Is Building For The Agentic Era</title>
-      <link>https://www.youtube.com/watch?v=cg-hhrSNXtg</link>
-      <guid>https://www.youtube.com/watch?v=cg-hhrSNXtg</guid>
-      <category>youtube</category>
-      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>The latest from our biology team</title>
-      <link>https://www.youtube.com/watch?v=mY9lemOtqmU</link>
-      <guid>https://www.youtube.com/watch?v=mY9lemOtqmU</guid>
-      <category>youtube</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Ask HN: Where did you move to from Claude Code</title>
-      <link>https://news.ycombinator.com/item?id=51002896</link>
-      <guid>https://news.ycombinator.com/item?id=51002896</guid>
-      <category>news</category>
       <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
@@ -282,6 +274,14 @@
       <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
       <link>https://mistral.ai/news/mistral-discovery/</link>
       <guid>https://mistral.ai/news/mistral-discovery/</guid>
+      <category>news</category>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Starship Caught</title>
+      <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
+      <guid>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</guid>
       <category>news</category>
       <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>

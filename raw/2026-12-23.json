@@ -1,100 +1,100 @@
 {
  "hacker_news": [
   {
-   "title": "Ask HN: Where did you move to from Claude Code",
-   "url": "https://news.ycombinator.com/item?id=51002896",
-   "points": 1226,
-   "comments": 502,
-   "published": "2026-12-22T07:21:28+00:00",
-   "hn_id": "51002896"
-  },
-  {
    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
    "url": "https://mistral.ai/news/mistral-discovery/",
-   "points": 1163,
-   "comments": 236,
+   "points": 1211,
+   "comments": 248,
    "published": "2026-12-22T15:58:09+00:00",
    "hn_id": "51008586"
   },
   {
    "title": "Starship Caught",
    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-   "points": 715,
-   "comments": 391,
+   "points": 813,
+   "comments": 465,
    "published": "2026-12-22T19:46:26+00:00",
    "hn_id": "51012156"
   },
   {
    "title": "Linux on Apple Silicon M1-M6",
    "url": "https://aurorasilicon.org/",
-   "points": 683,
-   "comments": 583,
+   "points": 706,
+   "comments": 599,
    "published": "2026-12-22T13:38:26+00:00",
    "hn_id": "51006486"
   },
   {
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "points": 599,
-   "comments": 260,
-   "published": "2026-12-22T17:21:32+00:00",
-   "hn_id": "51009951"
-  },
-  {
    "title": "Endometriosis: A cancer-like phenomenon",
    "url": "https://www.intechopen.com/chapters/1241764",
-   "points": 464,
-   "comments": 147,
+   "points": 473,
+   "comments": 150,
    "published": "2026-12-22T14:08:25+00:00",
    "hn_id": "51006911"
   },
   {
    "title": "Bosch launches official heat pump APIs for local and remote access",
    "url": "https://developer.bosch-homecomfortgroup.com/",
-   "points": 443,
-   "comments": 237,
+   "points": 450,
+   "comments": 239,
    "published": "2026-12-22T11:36:06+00:00",
    "hn_id": "51005157"
   },
   {
    "title": "Tell HN: Upvote interesting stories on /newest",
    "url": "https://news.ycombinator.com/item?id=51008888",
-   "points": 270,
-   "comments": 33,
+   "points": 333,
+   "comments": 39,
    "published": "2026-12-22T16:16:01+00:00",
    "hn_id": "51008888"
   },
   {
    "title": "OpenRouter Introduces \"Verified ZDR\"",
    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-   "points": 239,
-   "comments": 81,
+   "points": 284,
+   "comments": 108,
    "published": "2026-12-22T20:33:31+00:00",
    "hn_id": "51012951"
   },
   {
+   "title": "I do not consent to be governed by AI corporations",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "points": 263,
+   "comments": 71,
+   "published": "2026-12-22T19:28:08+00:00",
+   "hn_id": "51011848"
+  },
+  {
    "title": "Anthropic is speedrunning the \"trust\" problem",
    "url": "https://news.ycombinator.com/item?id=51010557",
-   "points": 231,
-   "comments": 115,
+   "points": 249,
+   "comments": 133,
    "published": "2026-12-22T18:00:00+00:00",
    "hn_id": "51010557"
   },
   {
    "title": "Blood – Programming Language",
    "url": "https://github.com/anomalyco/blood",
-   "points": 215,
-   "comments": 95,
+   "points": 244,
+   "comments": 118,
    "published": "2026-12-22T20:37:35+00:00",
    "hn_id": "51013015"
   },
   {
    "title": "New York governor vetoes threat to the open web",
    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-   "points": 194,
-   "comments": 36,
+   "points": 225,
+   "comments": 47,
    "published": "2026-12-21T22:11:36+00:00",
    "hn_id": "50998293"
+  },
+  {
+   "title": "AI is worse for the climate than previously known",
+   "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+   "points": 198,
+   "comments": 114,
+   "published": "2026-12-22T21:02:33+00:00",
+   "hn_id": "51013474"
   }
  ],
  "github_trending": [

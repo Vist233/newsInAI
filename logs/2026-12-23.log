@@ -160,3 +160,166 @@
 [07:23:35] insight 对你 0 字
 [07:23:35] 内容写入 content/2026-12-23.json，共 37 条
 [07:23:35] build rc=0 items: 37 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
+[07:23:38] commit rc=0 [main 36bbc4e] daily: 2026-12-23 自动更新（29 处降级）
+[07:23:43] push main rc=0    7ba872e..36bbc4e  main -> main
+[07:25:51] 站点验证失败：2026-12-23 未在页面上出现（可能 Pages 还在构建）
+[07:25:51] === 完成，降级项 30 ===
+[07:25:51] 降级明细: HN 摘要缺失×10, GH 摘要缺失×10, 论文摘要缺失×8, Insight 今日未过校验×1, 站点未验证×1
+[07:45:22] === 开始 2026-12-23 ===
+[07:45:28] collect rc=0 写入 /mnt/d/Basic/newsInAI/raw/2026-12-23.json
+[07:45:36]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:45:36]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:45:43]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:45:43]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:45:50]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:45:50]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:45:50]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:45:57]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:45:57]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:45:57]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:45:57]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:04]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:04]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:05]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:05]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:11]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:12]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:12]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:12]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:19]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:19]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:19]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:19]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:19] 并发摘要 28 条（4 路）用时 51s
+[07:46:19] HN 10 条，摘要成功 0
+[07:46:19] GH 10 条，摘要成功 0
+[07:46:19] 论文 8 篇，摘要成功 0
+[07:46:26]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:36]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:50]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:46:59]   自愈失败 [hn] Mistral Discovery: Frontier AI in th
+[07:47:06]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:47:16]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:47:29]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:47:38]   自愈失败 [hn] Starship Caught
+[07:47:45]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:47:55]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:48:08]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:48:17]   自愈失败 [hn] Linux on Apple Silicon M1-M6
+[07:48:25]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:48:35]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:48:48]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:48:57]   自愈失败 [hn] Endometriosis: A cancer-like phenome
+[07:49:04]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:49:14]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:49:27]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:49:36]   自愈失败 [hn] Bosch launches official heat pump AP
+[07:49:43]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:49:54]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:50:07]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:50:16]   自愈失败 [hn] Tell HN: Upvote interesting stories 
+[07:50:23]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:50:33]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:50:46]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:50:55]   自愈失败 [hn] OpenRouter Introduces "Verified ZDR"
+[07:51:02]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:51:13]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:51:26]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:51:35]   自愈失败 [hn] I do not consent to be governed by A
+[07:51:42]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:51:52]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:52:05]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:52:14]   自愈失败 [hn] Anthropic is speedrunning the "trust
+[07:52:21]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:52:32]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:52:45]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:52:54]   自愈失败 [hn] Blood – Programming Language
+[07:53:01]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:53:11]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:53:24]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:53:33]   自愈失败 [gh] NVIDIA/NOCA
+[07:53:40]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:53:50]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:54:04]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:54:13]   自愈失败 [gh] google/GNM
+[07:54:20]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:54:30]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:54:43]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:54:52]   自愈失败 [gh] deepseek-ai/3FS
+[07:54:59]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:55:09]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:55:22]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:55:31]   自愈失败 [gh] kalil0321/reverse-api-engineer
+[07:55:39]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:55:49]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:56:02]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:56:11]   自愈失败 [gh] google/skills
+[07:56:18]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:56:28]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:56:41]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:56:50]   自愈失败 [gh] HKUDS/Vibe-Trading
+[07:56:57]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:57:07]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:57:21]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:57:30]   自愈失败 [gh] NVIDIA/garak
+[07:57:37]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:57:47]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:58:00]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:58:09]   自愈失败 [gh] google-research/harness2
+[07:58:16]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:58:26]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:58:40]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:58:49]   自愈失败 [gh] alibaba/open-code-review
+[07:58:56]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:59:06]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:59:19]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:59:28]   自愈失败 [gh] openhackai/OpenHack
+[07:59:36]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:59:46]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[07:59:59]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:00:08]   自愈失败 [paper] Atlas: Persistent Spatial Memory for
+[08:00:15]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:00:25]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:00:38]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:00:47]   自愈失败 [paper] StrideKV: Accelerating Batched Long-
+[08:00:55]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:01:05]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:01:18]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:01:27]   自愈失败 [paper] OmegaLoop: Towards Scalable Deep Loo
+[08:01:34]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:01:44]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:01:57]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:02:06]   自愈失败 [paper] Signals and Limits of Black-Box Text
+[08:02:13]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:02:23]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:02:37]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:02:46]   自愈失败 [paper] Graph2Rule: Learning Behavioral Rule
+[08:02:53]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:03:03]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:03:16]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:03:25]   自愈失败 [paper] LLM Agents Can Beat Commercial EDA T
+[08:03:32]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:03:42]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:03:55]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:04:04]   自愈失败 [paper] $R^3$ = RSI Freedom? One Model, Thre
+[08:04:12]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:04:22]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:04:35]   摘要失败 HTTPError: HTTP Error 503: Service Unavailable
+[08:04:44]   自愈失败 [paper] SyncStream: Implicit Two-View Video 
+[08:04:44] 自愈后仍有 28 条缺摘要（已尽力，不阻断发布）
+[08:06:30] 视频 5 条
+[08:06:51] 精选 4 条
+[08:06:59] insight 今天 第1次失败 HTTPError
+[08:07:06] insight 今天 第2次失败 HTTPError
+[08:07:13] insight 今天 第3次失败 HTTPError
+[08:07:13] insight 今天 0 字
+[08:07:20] insight 转向 第1次失败 HTTPError
+[08:07:27] insight 转向 第2次失败 HTTPError
+[08:07:34] insight 转向 第3次失败 HTTPError
+[08:07:34] insight 转向 0 字
+[08:07:42] insight 对你 第1次失败 HTTPError
+[08:07:49] insight 对你 第2次失败 HTTPError
+[08:07:56] insight 对你 第3次失败 HTTPError
+[08:07:56] insight 对你 0 字
+[08:07:56] 内容写入 content/2026-12-23.json，共 37 条
+[08:07:56] build rc=0 items: 37 | kinds: ['github_trending', 'hacker_news', 'news', 'paper', 'youtube']
