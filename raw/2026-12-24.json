@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "points": 806,
+   "comments": 118,
+   "published": "2026-12-23T17:13:48+00:00",
+   "hn_id": "51025885"
+  },
+  {
+   "title": "Undocumented Hacker News Features",
+   "url": "https://github.com/minimaxir/hacker-news-undocumented",
+   "points": 512,
+   "comments": 157,
+   "published": "2026-12-23T13:18:34+00:00",
+   "hn_id": "51022690"
+  },
+  {
+   "title": "Moonshot Kimi 3.2 Flash",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "points": 460,
+   "comments": 151,
+   "published": "2026-12-23T06:27:34+00:00",
+   "hn_id": "51019176"
+  },
+  {
+   "title": "Baldur's Gate II",
+   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+   "points": 319,
+   "comments": 165,
+   "published": "2026-12-23T07:10:24+00:00",
+   "hn_id": "51019482"
+  },
+  {
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "points": 288,
+   "comments": 140,
+   "published": "2026-12-23T17:46:50+00:00",
+   "hn_id": "51026332"
+  },
+  {
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "url": "https://github.com/erfanzar/inferrex",
+   "points": 288,
+   "comments": 81,
+   "published": "2026-12-23T13:43:24+00:00",
+   "hn_id": "51022963"
+  },
+  {
+   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+   "url": "https://yle.fi/a/74-20263893",
+   "points": 277,
+   "comments": 292,
+   "published": "2026-12-23T14:00:19+00:00",
+   "hn_id": "51023153"
+  },
+  {
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "points": 259,
+   "comments": 103,
+   "published": "2026-12-23T16:29:20+00:00",
+   "hn_id": "51025260"
+  },
+  {
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "points": 239,
+   "comments": 106,
+   "published": "2026-12-23T19:26:21+00:00",
+   "hn_id": "51027707"
+  },
+  {
+   "title": "The UK Web Archive: continuing our work behind the scenes",
+   "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+   "points": 114,
+   "comments": 16,
+   "published": "2026-12-23T12:33:51+00:00",
+   "hn_id": "51022194"
+  },
+  {
+   "title": "Companies Race to Make Their Cochlear Implants Invisible",
+   "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+   "points": 112,
+   "comments": 78,
+   "published": "2026-12-23T12:36:47+00:00",
+   "hn_id": "51022222"
+  },
+  {
+   "title": "What happened to SkyMall's IP addresses?",
+   "url": "https://quin.fyi/posts/skymall.html",
+   "points": 101,
+   "comments": 30,
+   "published": "2026-12-23T17:58:39+00:00",
+   "hn_id": "51026488"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "NVIDIA/NOCA",
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "language": "Python",
+   "stars_today": "2,976",
+   "url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+   "repo": "google/GNM",
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "language": "Python",
+   "stars_today": "1,059",
+   "url": "https://github.com/google/GNM"
+  },
+  {
+   "repo": "deepseek-ai/3FS",
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "language": "C++",
+   "stars_today": "494",
+   "url": "https://github.com/deepseek-ai/3FS"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "language": "Python",
+   "stars_today": "851",
+   "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+   "repo": "google/skills",
+   "desc": "Agent Skills for Google products and technologies",
+   "language": "Python",
+   "stars_today": "430",
+   "url": "https://github.com/google/skills"
+  },
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "desc": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "language": "Python",
+   "stars_today": "539",
+   "url": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "language": "Python",
+   "stars_today": "744",
+   "url": "https://github.com/HKUDS/Vibe-Trading"
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "desc": "the LLM vulnerability scanner",
+   "language": "Python",
+   "stars_today": "508",
+   "url": "https://github.com/NVIDIA/garak"
+  },
+  {
+   "repo": "google-research/harness2",
+   "desc": "",
+   "language": "Python",
+   "stars_today": "839",
+   "url": "https://github.com/google-research/harness2"
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+   "language": "Go",
+   "stars_today": "419",
+   "url": "https://github.com/alibaba/open-code-review"
+  }
+ ],
+ "papers": [
+  {
+   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+   "url": "http://arxiv.org/abs/2612.37744v1",
+   "published": "2026-12-22T18:59:11Z",
+   "abstract": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teach"
+  },
+  {
+   "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+   "url": "http://arxiv.org/abs/2612.37735v1",
+   "published": "2026-12-22T18:57:35Z",
+   "abstract": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limited. This study presents a unified framework for demographic bias assessment and mitigation using 84,000 images generated from 420 occupational prompts across four T2I models. Gender, age, and racial representation are assessed using DeepFace, FairFace, and zero-shot CLIP, supported by human validation. Prompt-based and embedding-based approaches are evaluated for gender debiasing. Baseline result"
+  },
+  {
+   "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+   "url": "http://arxiv.org/abs/2612.37731v1",
+   "published": "2026-12-22T18:56:53Z",
+   "abstract": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy with undefined behavior. We formulate this two-level orchestration problem and present FARM, a decoupled compiler-testing framework combining soft-doubling Thompson Sampling, validity-gated scheduling, event-triggered builder callbacks, and four-level lazy online deduplication. Across 28 paired dual"
+  },
+  {
+   "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+   "url": "http://arxiv.org/abs/2612.37726v1",
+   "published": "2026-12-22T18:55:53Z",
+   "abstract": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to ICLR from 2017 to 2027 and track how the toolkit researchers use to solve technical challenges evolves over time. Surprisingly, decades-old statistical techniques such as Holm correction spiked in 2027 as sharply as recent breakthroughs like agent harnesses. Unlike 99% of spiking tools in past years, however, 30% of tools in 2027 cannot be traced to a recent paper that popularized them, suggesting that LLMs recommended them. We find that the 28 tools that don't originate from recent work are a core contribution in 10% of the papers that use them. Our find"
+  },
+  {
+   "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+   "url": "http://arxiv.org/abs/2612.37718v1",
+   "published": "2026-12-22T18:53:32Z",
+   "abstract": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histories with age-indexed population templates through a weighted maximum mean discrepancy criterion between kernel mean embeddings, allowing timing information to arise from changes in the biomarker distribution rather than only from mean trajectories. We establish identification and consistency results, characterize the prediction information gap created by an unknown origin, and derive finite-history bounds showing how biomarker timing information, template accuracy, within-subject dependence, and "
+  },
+  {
+   "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+   "url": "http://arxiv.org/abs/2612.37709v1",
+   "published": "2026-12-22T18:51:19Z",
+   "abstract": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verify the current proposal and draft next-round proposals in a single forward pass. Our framework equips the frozen target model with a LoRA adapter that enables parallel token drafting. Our key insight is that features already produced during drafting, such as draft confidence, can predict likely acceptance lengths, enabling provisional next-round drafting to proceed in parallel with exact verification. A lightweight micro-verifier estimates token-level acceptance probabilities from these features, guiding prefix selection for *selective next-round drafting* within the same forward pass as exact verification. Exact target verification determines which tok"
+  },
+  {
+   "title": "VoxWM: A Self-Evolving Voxel World Model",
+   "url": "http://arxiv.org/abs/2612.37697v1",
+   "published": "2026-12-22T18:44:22Z",
+   "abstract": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by"
+  },
+  {
+   "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
+   "url": "http://arxiv.org/abs/2612.37681v1",
+   "published": "2026-12-22T18:38:49Z",
+   "abstract": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to place interacting transmitters directly from the city map, so that a new map needs no search beyond ranking a shortlist of candidates. We study adding a transmitter next to an existing one whose radio map is known (conditional placement) and placing two transmitters jointly. For 60,000 urban maps, exhaustive search with a learned propagation model provides optimal reference deployments under coverage, signal-to-interference-plus-noise ratio (SINR) and capacity objectives. In conditional placement, predicting each site's objective value reaches 98.6% of the optimum. Joint placement has too many pairs for such a prediction, but each site has a value: the best objective of a"
+  },
+  {
+   "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
+   "url": "http://arxiv.org/abs/2612.37678v1",
+   "published": "2026-12-22T18:37:30Z",
+   "abstract": "A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to a convolutional network that also receives a heterogeneous coefficient field. At each of five resolutions, we map the signed displacement from the source to each feature location into channelwise multipliers. We compare this construction with broadcasting a learned source vector at the same five sites in a quarter-turn equivariant architecture. We train separate models for first-arrival traveltimes and steady heat conduction. When both the OpenFWI velocity family and source region change, relative conditioning reduces mean absolute traveltime error by 35.2% and 22.8% in the two transfer directions, averaged over three training seeds. For heat conduction, a single training seed gives mean relative $L^2$ errors of 6.560% versus 7.40"
+  },
+  {
+   "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+   "url": "http://arxiv.org/abs/2612.37674v1",
+   "published": "2026-12-22T18:36:09Z",
+   "abstract": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochastic games with imperfect information, augmented with records of agents' perceptions. We separate causal contribution, measured by a Shapley-style counterfactual measure applied to policies and to individual acts on a realised run, from blameworthiness, determined defeasibly by an external adjudicator. The adjudicator observes the run and the recovered records, but not the agents' sensors, and assesses causation, fault (whether a foreseeably safer act was available), and foreseeability at each decision point. Conflicting records induce alternative scenarios, and the verdict is responsible, contested, or not responsi"
+  },
+  {
+   "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+   "url": "http://arxiv.org/abs/2612.37670v1",
+   "published": "2026-12-22T18:35:22Z",
+   "abstract": "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model depths differ. To relax this constraint, we extend these methods with a weighted formulation that assigns correspondence weights between source and target layers. For each target layer, these weights combine representations from different source layers for alignment and their corresponding layer-wise task vectors for transfer. To jointly estimate these weights, we propose Optimal Transport Layer Alignment (OTLA), a training-free method that casts layer correspondence estimation as a relaxed optimal transport problem. Using a small unlabeled calibration set, OTLA defines a transport cost combin"
+  },
+  {
+   "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+   "url": "http://arxiv.org/abs/2612.37660v1",
+   "published": "2026-12-22T18:26:51Z",
+   "abstract": "Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data distribution and filter out-of-distribution (OOD) proxy samples, adding a distribution-learning stage whose cost grows from linear to cubic with the number of samples, overloading resource-constrained edge platforms. We propose Fed-OOD, which applies post-hoc OOD detection to proxy data, removing the distribution-learning stage and reducing the filtering overhead by reusing each client's own outputs. Across model initialization regimes and extreme data and model heterogeneity, Fed-OOD achieves the highest performance in 14 of 20 settings compared to baseline methods, while on-device profiling on an NVIDIA Jetson AGX Orin shows Fed-OOD filtering consumes substantially fewer"
+  }
+ ]
+}
