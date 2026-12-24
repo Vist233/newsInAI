@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "points": 1323,
+   "comments": 163,
+   "published": "2026-12-23T17:13:48+00:00",
+   "hn_id": "51025885"
+  },
+  {
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "points": 1023,
+   "comments": 629,
+   "published": "2026-12-24T11:33:09+00:00",
+   "hn_id": "51036170"
+  },
+  {
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "points": 740,
+   "comments": 279,
+   "published": "2026-12-23T19:17:45+00:00",
+   "hn_id": "51027595"
+  },
+  {
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "points": 707,
+   "comments": 225,
+   "published": "2026-12-24T15:58:26+00:00",
+   "hn_id": "51039205"
+  },
+  {
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "points": 593,
+   "comments": 968,
+   "published": "2026-12-24T11:23:22+00:00",
+   "hn_id": "51036098"
+  },
+  {
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "points": 392,
+   "comments": 156,
+   "published": "2026-12-24T20:02:13+00:00",
+   "hn_id": "51042083"
+  },
+  {
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "points": 368,
+   "comments": 172,
+   "published": "2026-12-24T15:42:51+00:00",
+   "hn_id": "51039008"
+  },
+  {
+   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+   "points": 207,
+   "comments": 93,
+   "published": "2026-12-24T10:20:46+00:00",
+   "hn_id": "51035653"
+  },
+  {
+   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "url": "https://mackgrenfell.com/berlin-wall",
+   "points": 191,
+   "comments": 78,
+   "published": "2026-12-24T11:07:04+00:00",
+   "hn_id": "51035998"
+  },
+  {
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+   "points": 154,
+   "comments": 66,
+   "published": "2026-12-24T17:05:01+00:00",
+   "hn_id": "51040075"
+  },
+  {
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "points": 142,
+   "comments": 14,
+   "published": "2026-12-24T19:48:05+00:00",
+   "hn_id": "51041924"
+  },
+  {
+   "title": "Show HN: Say Sans – see how English sounds",
+   "url": "https://adam.am/saysans/",
+   "points": 129,
+   "comments": 77,
+   "published": "2026-12-23T20:34:29+00:00",
+   "hn_id": "51028540"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "language": "Python",
+   "stars_today": "1,267",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "language": "JavaScript",
+   "stars_today": "550",
+   "url": "https://github.com/google-gemini/demolab"
+  },
+  {
+   "repo": "google/skills",
+   "desc": "Agent Skills for Google products and technologies",
+   "language": "Python",
+   "stars_today": "265",
+   "url": "https://github.com/google/skills"
+  },
+  {
+   "repo": "NVIDIA/NOCA",
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "language": "Python",
+   "stars_today": "1,654",
+   "url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+   "repo": "earendil-works/pi",
+   "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "language": "TypeScript",
+   "stars_today": "424",
+   "url": "https://github.com/earendil-works/pi"
+  },
+  {
+   "repo": "stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "language": "TypeScript",
+   "stars_today": "3,015",
+   "url": "https://github.com/stablyai/orca"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "language": "Python",
+   "stars_today": "1,391",
+   "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+   "repo": "f/prompts.chat",
+   "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+   "language": "MDX",
+   "stars_today": "146",
+   "url": "https://github.com/f/prompts.chat"
+  },
+  {
+   "repo": "hacksider/Deep-Live-Cam",
+   "desc": "real time face swap and one-click video deepfake with only a single image",
+   "language": "Python",
+   "stars_today": "447",
+   "url": "https://github.com/hacksider/Deep-Live-Cam"
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+   "language": "Go",
+   "stars_today": "440",
+   "url": "https://github.com/alibaba/open-code-review"
+  }
+ ],
+ "papers": [
+  {
+   "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+   "url": "http://arxiv.org/abs/2612.39769v1",
+   "published": "2026-12-23T18:59:57Z",
+   "abstract": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-alone form, they no longer recognize the studies, and several obey an authority that they refused before. Embedding strengthens these human-like tendencies, such as following others when the correct an"
+  },
+  {
+   "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+   "url": "http://arxiv.org/abs/2612.39768v1",
+   "published": "2026-12-23T18:59:52Z",
+   "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflect"
+  },
+  {
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "url": "http://arxiv.org/abs/2612.39766v1",
+   "published": "2026-12-23T18:59:41Z",
+   "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to imp"
+  },
+  {
+   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+   "url": "http://arxiv.org/abs/2612.39754v1",
+   "published": "2026-12-23T18:58:02Z",
+   "abstract": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to others can conflict. Without a policy, all ten models we test tend to do more than the user needs. A policy in the system prompt moves them toward the operator's line, but even the best model misses it in about one of four such requests. A light harness, in which the model first extracts the facts of the"
+  },
+  {
+   "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+   "url": "http://arxiv.org/abs/2612.39749v1",
+   "published": "2026-12-23T18:56:11Z",
+   "abstract": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9,000 versus 18,000), our double-precision energy was 3.333 mHa (2.09 kcal/mol) below the previous best. For two spin configurations, the basis reached the energies of published localized orbitals at 3.0-4.5 times smaller D, or 1-4% of the operations per pass under cubic scaling. At D = 2,800, energie"
+  },
+  {
+   "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+   "url": "http://arxiv.org/abs/2612.39747v1",
+   "published": "2026-12-23T18:54:28Z",
+   "abstract": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its inter-arrival-time statistics contain that packet's absolute Unix time. This affects 38-75% of flows. Re-extracting a day of CIC-IDS2017 from packets reproduces the leak, and patching only this fault removes it. On identical splits with leaky and fixed features, the leak distorts results in both directions. At a 1% false-positive rate, XGBoost's detection of unseen attacks rises from 13.7% to 58."
+  },
+  {
+   "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+   "url": "http://arxiv.org/abs/2612.39744v1",
+   "published": "2026-12-23T18:53:43Z",
+   "abstract": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation. Training is made efficient by a scalable off-policy actor-critic variant that exploits privileged information without imitation, and by a flow-matching particle filter trained from single-step objectives. Information-seeking behaviour emerges from the task reward alone, where the policy seeks disambig"
+  },
+  {
+   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+   "url": "http://arxiv.org/abs/2612.39741v1",
+   "published": "2026-12-23T18:53:21Z",
+   "abstract": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: \\textit{(i)} apparent sparsity under low-precision representation, and \\textit{(ii)} substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by this observation, we propose DESA (\\textbf{D}elivered-\\textbf{E}nergy \\textbf{S}pec"
+  },
+  {
+   "title": "The Harness: One Agent Harness for Anything that Acts",
+   "url": "http://arxiv.org/abs/2612.39739v1",
+   "published": "2026-12-23T18:52:51Z",
+   "abstract": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodiment. Every decision is ordered code, then learned policy, then language model: the model writes programs that perceive, act, and check their own results; programs call learned action models as bounded skills; agent-written guards react at every step without querying the model; and a fixed shield checks every command. Models, skills, tools, embodiments, and benchmarks enter through configuration. In "
+  },
+  {
+   "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+   "url": "http://arxiv.org/abs/2612.39729v1",
+   "published": "2026-12-23T18:48:25Z",
+   "abstract": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, concurrency, synchronization, and placement. Existing solutions lack visibility into cross-chiplet interactions, overlook physical resource boundaries, or fail to isolate shared resources. In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical link asymmetry, and insufficient die-level isolation. Based on these findings, we propose t"
+  },
+  {
+   "title": "A harness for evaluating coding agents that build surrogate models",
+   "url": "http://arxiv.org/abs/2612.39727v1",
+   "published": "2026-12-23T18:47:43Z",
+   "abstract": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensive scientific machine learning tasks. Evaluation of these agents needs careful consideration and formalism since an agent may choose to read its grader, reuse earlier work or score itself on data of its own choosing. Our contribution is a harness for agentic surrogate modeling, the fixed code around the agent, which we define mathematically using the category-theoretic formalism Harn. The definiti"
+  },
+  {
+   "title": "Axisymmetry-informed Neural Operators",
+   "url": "http://arxiv.org/abs/2612.39725v1",
+   "published": "2026-12-23T18:46:55Z",
+   "abstract": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a complementary principle: directly constructing neural operators from known physical response structures. We instantiate this principle through axisymmetry, a common physical structure in which system responses are organized around a distinguished axis. Starting from an axisymmetric Green's function, we derive its corresponding operator solution, which admits a structured spectral convolution characterized by a preferred axis and Legendre polynomials while retaining grid-invariance. This leads to the proposed Axisymmetry-informed Neural Operator (AsiNO). Across spherical physical dynamics, geophy"
+  }
+ ]
+}
