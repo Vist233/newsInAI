@@ -3,79 +3,87 @@
   {
    "title": "Shellvetica",
    "url": "https://eieio.games/shellvetica/",
-   "points": 806,
-   "comments": 118,
+   "points": 868,
+   "comments": 126,
    "published": "2026-12-23T17:13:48+00:00",
    "hn_id": "51025885"
   },
   {
    "title": "Undocumented Hacker News Features",
    "url": "https://github.com/minimaxir/hacker-news-undocumented",
-   "points": 512,
-   "comments": 157,
+   "points": 524,
+   "comments": 158,
    "published": "2026-12-23T13:18:34+00:00",
    "hn_id": "51022690"
   },
   {
    "title": "Moonshot Kimi 3.2 Flash",
    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-   "points": 460,
-   "comments": 151,
+   "points": 467,
+   "comments": 155,
    "published": "2026-12-23T06:27:34+00:00",
    "hn_id": "51019176"
   },
   {
    "title": "Baldur's Gate II",
    "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-   "points": 319,
-   "comments": 165,
+   "points": 322,
+   "comments": 168,
    "published": "2026-12-23T07:10:24+00:00",
    "hn_id": "51019482"
   },
   {
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "points": 310,
+   "comments": 135,
+   "published": "2026-12-23T19:26:21+00:00",
+   "hn_id": "51027707"
+  },
+  {
    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "points": 288,
-   "comments": 140,
+   "points": 303,
+   "comments": 150,
    "published": "2026-12-23T17:46:50+00:00",
    "hn_id": "51026332"
   },
   {
    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
    "url": "https://github.com/erfanzar/inferrex",
-   "points": 288,
-   "comments": 81,
+   "points": 293,
+   "comments": 84,
    "published": "2026-12-23T13:43:24+00:00",
    "hn_id": "51022963"
   },
   {
    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
    "url": "https://yle.fi/a/74-20263893",
-   "points": 277,
-   "comments": 292,
+   "points": 291,
+   "comments": 312,
    "published": "2026-12-23T14:00:19+00:00",
    "hn_id": "51023153"
   },
   {
    "title": "Beating optimized CUDA with ordinary Rust",
    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-   "points": 259,
-   "comments": 103,
+   "points": 272,
+   "comments": 111,
    "published": "2026-12-23T16:29:20+00:00",
    "hn_id": "51025260"
   },
   {
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "url": "https://news.ycombinator.com/item?id=51027707",
-   "points": 239,
-   "comments": 106,
-   "published": "2026-12-23T19:26:21+00:00",
-   "hn_id": "51027707"
+   "title": "Ask HN: Books where one page holds what took you years to learn?",
+   "url": "https://news.ycombinator.com/item?id=51028704",
+   "points": 124,
+   "comments": 117,
+   "published": "2026-12-23T20:49:18+00:00",
+   "hn_id": "51028704"
   },
   {
    "title": "The UK Web Archive: continuing our work behind the scenes",
    "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-   "points": 114,
+   "points": 117,
    "comments": 16,
    "published": "2026-12-23T12:33:51+00:00",
    "hn_id": "51022194"
@@ -83,90 +91,82 @@
   {
    "title": "Companies Race to Make Their Cochlear Implants Invisible",
    "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-   "points": 112,
-   "comments": 78,
+   "points": 113,
+   "comments": 81,
    "published": "2026-12-23T12:36:47+00:00",
    "hn_id": "51022222"
-  },
-  {
-   "title": "What happened to SkyMall's IP addresses?",
-   "url": "https://quin.fyi/posts/skymall.html",
-   "points": 101,
-   "comments": 30,
-   "published": "2026-12-23T17:58:39+00:00",
-   "hn_id": "51026488"
   }
  ],
  "github_trending": [
   {
-   "repo": "NVIDIA/NOCA",
-   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "repo": "mlflow/mlflow",
+   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
    "language": "Python",
-   "stars_today": "2,976",
-   "url": "https://github.com/NVIDIA/NOCA"
+   "stars_today": "14",
+   "url": "https://github.com/mlflow/mlflow"
   },
   {
-   "repo": "google/GNM",
-   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "repo": "pydantic/pydantic",
+   "desc": "Data validation using Python type hints",
    "language": "Python",
-   "stars_today": "1,059",
-   "url": "https://github.com/google/GNM"
+   "stars_today": "32",
+   "url": "https://github.com/pydantic/pydantic"
   },
   {
-   "repo": "deepseek-ai/3FS",
-   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-   "language": "C++",
-   "stars_today": "494",
-   "url": "https://github.com/deepseek-ai/3FS"
+   "repo": "apache/kafka",
+   "desc": "Apache Kafka - A distributed event streaming platform",
+   "language": "Java",
+   "stars_today": "11",
+   "url": "https://github.com/apache/kafka"
   },
   {
-   "repo": "kalil0321/reverse-api-engineer",
-   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-   "language": "Python",
-   "stars_today": "851",
-   "url": "https://github.com/kalil0321/reverse-api-engineer"
+   "repo": "solidjs/solid",
+   "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+   "language": "TypeScript",
+   "stars_today": "",
+   "url": "https://github.com/solidjs/solid"
   },
   {
-   "repo": "google/skills",
-   "desc": "Agent Skills for Google products and technologies",
-   "language": "Python",
-   "stars_today": "430",
-   "url": "https://github.com/google/skills"
+   "repo": "sveltejs/svelte",
+   "desc": "web development for the rest of us",
+   "language": "JavaScript",
+   "stars_today": "18",
+   "url": "https://github.com/sveltejs/svelte"
   },
   {
-   "repo": "sickn33/agentic-awesome-skills",
-   "desc": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-   "language": "Python",
-   "stars_today": "539",
-   "url": "https://github.com/sickn33/agentic-awesome-skills"
-  },
-  {
-   "repo": "HKUDS/Vibe-Trading",
-   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-   "language": "Python",
-   "stars_today": "744",
-   "url": "https://github.com/HKUDS/Vibe-Trading"
-  },
-  {
-   "repo": "NVIDIA/garak",
-   "desc": "the LLM vulnerability scanner",
-   "language": "Python",
-   "stars_today": "508",
-   "url": "https://github.com/NVIDIA/garak"
-  },
-  {
-   "repo": "google-research/harness2",
-   "desc": "",
-   "language": "Python",
-   "stars_today": "839",
-   "url": "https://github.com/google-research/harness2"
-  },
-  {
-   "repo": "alibaba/open-code-review",
-   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+   "repo": "golang/go",
+   "desc": "The Go programming language",
    "language": "Go",
-   "stars_today": "419",
-   "url": "https://github.com/alibaba/open-code-review"
+   "stars_today": "45",
+   "url": "https://github.com/golang/go"
+  },
+  {
+   "repo": "dmlc/xgboost",
+   "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+   "language": "C++",
+   "stars_today": "5",
+   "url": "https://github.com/dmlc/xgboost"
+  },
+  {
+   "repo": "vllm-project/vllm",
+   "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+   "language": "Python",
+   "stars_today": "55",
+   "url": "https://github.com/vllm-project/vllm"
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+   "language": "TypeScript",
+   "stars_today": "137",
+   "url": "https://github.com/n8n-io/n8n"
+  },
+  {
+   "repo": "electron/electron",
+   "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+   "language": "C++",
+   "stars_today": "43",
+   "url": "https://github.com/electron/electron"
   }
  ],
  "papers": [

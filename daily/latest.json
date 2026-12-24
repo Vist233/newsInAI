@@ -95,6 +95,23 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "published": "2026-12-23T19:26:21+00:00",
+      "summary": "",
+      "raw_text": "",
+      "categories": [
+        "hn"
+      ],
+      "priority": "normal",
+      "image_url": "",
+      "rank": 0,
+      "_number": "05"
+    },
+    {
+      "kind": "hacker_news",
+      "source_id": "hn",
+      "source_name": "Hacker News",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "published": "2026-12-23T17:46:50+00:00",
@@ -106,7 +123,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "05"
+      "_number": "06"
     },
     {
       "kind": "hacker_news",
@@ -123,7 +140,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "06"
+      "_number": "07"
     },
     {
       "kind": "hacker_news",
@@ -140,7 +157,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "07"
+      "_number": "08"
     },
     {
       "kind": "hacker_news",
@@ -157,32 +174,15 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "08"
-    },
-    {
-      "kind": "hacker_news",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "published": "2026-12-23T19:26:21+00:00",
-      "summary": "",
-      "raw_text": "",
-      "categories": [
-        "hn"
-      ],
-      "priority": "normal",
-      "image_url": "",
-      "rank": 0,
       "_number": "09"
     },
     {
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "The UK Web Archive: continuing our work behind the scenes",
-      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-      "published": "2026-12-23T12:33:51+00:00",
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "url": "https://news.ycombinator.com/item?id=51028704",
+      "published": "2026-12-23T20:49:18+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -197,8 +197,8 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
+      "title": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
       "published": "2026-12-24",
       "summary": "",
       "raw_text": "",
@@ -214,8 +214,8 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "google/GNM",
-      "url": "https://github.com/google/GNM",
+      "title": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
       "published": "2026-12-24",
       "summary": "",
       "raw_text": "",
@@ -231,13 +231,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
+      "title": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
       "published": "2026-12-24",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "C++"
+        "Java"
       ],
       "priority": "normal",
       "image_url": "",
@@ -248,13 +248,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "title": "solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
       "published": "2026-12-24",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "Python"
+        "TypeScript"
       ],
       "priority": "normal",
       "image_url": "",
@@ -265,13 +265,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "google/skills",
-      "url": "https://github.com/google/skills",
+      "title": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
       "published": "2026-12-24",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "Python"
+        "JavaScript"
       ],
       "priority": "normal",
       "image_url": "",
@@ -282,13 +282,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "title": "golang/go",
+      "url": "https://github.com/golang/go",
       "published": "2026-12-24",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "Python"
+        "Go"
       ],
       "priority": "normal",
       "image_url": "",
@@ -299,13 +299,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "title": "dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
       "published": "2026-12-24",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "Python"
+        "C++"
       ],
       "priority": "normal",
       "image_url": "",
@@ -316,8 +316,8 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
+      "title": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
       "published": "2026-12-24",
       "summary": "",
       "raw_text": "",
@@ -333,13 +333,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "google-research/harness2",
-      "url": "https://github.com/google-research/harness2",
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
       "published": "2026-12-24",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "Python"
+        "TypeScript"
       ],
       "priority": "normal",
       "image_url": "",
@@ -350,13 +350,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
+      "title": "electron/electron",
+      "url": "https://github.com/electron/electron",
       "published": "2026-12-24",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "Go"
+        "C++"
       ],
       "priority": "normal",
       "image_url": "",
@@ -505,7 +505,7 @@
       "source_name": "AI Engineer",
       "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
       "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
-      "published": "2026-12-17",
+      "published": "2026-12-24",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -622,8 +622,8 @@
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
+      "title": "golang/go",
+      "url": "https://github.com/golang/go",
       "published": "2026-12-24",
       "summary": "",
       "raw_text": "",
@@ -639,8 +639,8 @@
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "google/GNM",
-      "url": "https://github.com/google/GNM",
+      "title": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
       "published": "2026-12-24",
       "summary": "",
       "raw_text": "",

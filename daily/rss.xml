@@ -5,7 +5,7 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:23:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:08:01 GMT</lastBuildDate>
     <item>
       <title>Shellvetica</title>
       <link>https://eieio.games/shellvetica/</link>
@@ -36,6 +36,14 @@
       <guid>https://www.filfre.net/2026/12/baldurs-gate-ii/</guid>
       <category>hacker_news</category>
       <pubDate>Wed, 23 Dec 2026 07:10:24 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
+      <link>https://news.ycombinator.com/item?id=51027707</link>
+      <guid>https://news.ycombinator.com/item?id=51027707</guid>
+      <category>hacker_news</category>
+      <pubDate>Wed, 23 Dec 2026 19:26:21 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -71,97 +79,89 @@
       <description></description>
     </item>
     <item>
-      <title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
-      <link>https://news.ycombinator.com/item?id=51027707</link>
-      <guid>https://news.ycombinator.com/item?id=51027707</guid>
+      <title>Ask HN: Books where one page holds what took you years to learn?</title>
+      <link>https://news.ycombinator.com/item?id=51028704</link>
+      <guid>https://news.ycombinator.com/item?id=51028704</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 23 Dec 2026 19:26:21 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:49:18 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>The UK Web Archive: continuing our work behind the scenes</title>
-      <link>https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</link>
-      <guid>https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</guid>
-      <category>hacker_news</category>
-      <pubDate>Wed, 23 Dec 2026 12:33:51 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>NVIDIA/NOCA</title>
-      <link>https://github.com/NVIDIA/NOCA</link>
-      <guid>https://github.com/NVIDIA/NOCA</guid>
+      <title>mlflow/mlflow</title>
+      <link>https://github.com/mlflow/mlflow</link>
+      <guid>https://github.com/mlflow/mlflow</guid>
       <category>github_trending</category>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>google/GNM</title>
-      <link>https://github.com/google/GNM</link>
-      <guid>https://github.com/google/GNM</guid>
+      <title>pydantic/pydantic</title>
+      <link>https://github.com/pydantic/pydantic</link>
+      <guid>https://github.com/pydantic/pydantic</guid>
       <category>github_trending</category>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>deepseek-ai/3FS</title>
-      <link>https://github.com/deepseek-ai/3FS</link>
-      <guid>https://github.com/deepseek-ai/3FS</guid>
+      <title>apache/kafka</title>
+      <link>https://github.com/apache/kafka</link>
+      <guid>https://github.com/apache/kafka</guid>
       <category>github_trending</category>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>kalil0321/reverse-api-engineer</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
+      <title>solidjs/solid</title>
+      <link>https://github.com/solidjs/solid</link>
+      <guid>https://github.com/solidjs/solid</guid>
       <category>github_trending</category>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>google/skills</title>
-      <link>https://github.com/google/skills</link>
-      <guid>https://github.com/google/skills</guid>
+      <title>sveltejs/svelte</title>
+      <link>https://github.com/sveltejs/svelte</link>
+      <guid>https://github.com/sveltejs/svelte</guid>
       <category>github_trending</category>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
+      <title>golang/go</title>
+      <link>https://github.com/golang/go</link>
+      <guid>https://github.com/golang/go</guid>
       <category>github_trending</category>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>HKUDS/Vibe-Trading</title>
-      <link>https://github.com/HKUDS/Vibe-Trading</link>
-      <guid>https://github.com/HKUDS/Vibe-Trading</guid>
+      <title>dmlc/xgboost</title>
+      <link>https://github.com/dmlc/xgboost</link>
+      <guid>https://github.com/dmlc/xgboost</guid>
       <category>github_trending</category>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>NVIDIA/garak</title>
-      <link>https://github.com/NVIDIA/garak</link>
-      <guid>https://github.com/NVIDIA/garak</guid>
+      <title>vllm-project/vllm</title>
+      <link>https://github.com/vllm-project/vllm</link>
+      <guid>https://github.com/vllm-project/vllm</guid>
       <category>github_trending</category>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>google-research/harness2</title>
-      <link>https://github.com/google-research/harness2</link>
-      <guid>https://github.com/google-research/harness2</guid>
+      <title>n8n-io/n8n</title>
+      <link>https://github.com/n8n-io/n8n</link>
+      <guid>https://github.com/n8n-io/n8n</guid>
       <category>github_trending</category>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>alibaba/open-code-review</title>
-      <link>https://github.com/alibaba/open-code-review</link>
-      <guid>https://github.com/alibaba/open-code-review</guid>
+      <title>electron/electron</title>
+      <link>https://github.com/electron/electron</link>
+      <guid>https://github.com/electron/electron</guid>
       <category>github_trending</category>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
@@ -235,7 +235,7 @@
       <link>https://www.youtube.com/watch?v=ENfIOhcxbWg</link>
       <guid>https://www.youtube.com/watch?v=ENfIOhcxbWg</guid>
       <category>youtube</category>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -287,17 +287,17 @@
       <description></description>
     </item>
     <item>
-      <title>NVIDIA/NOCA</title>
-      <link>https://github.com/NVIDIA/NOCA</link>
-      <guid>https://github.com/NVIDIA/NOCA</guid>
+      <title>golang/go</title>
+      <link>https://github.com/golang/go</link>
+      <guid>https://github.com/golang/go</guid>
       <category>news</category>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>google/GNM</title>
-      <link>https://github.com/google/GNM</link>
-      <guid>https://github.com/google/GNM</guid>
+      <title>pydantic/pydantic</title>
+      <link>https://github.com/pydantic/pydantic</link>
+      <guid>https://github.com/pydantic/pydantic</guid>
       <category>news</category>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
