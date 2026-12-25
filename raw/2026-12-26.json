@@ -1,0 +1,246 @@
+{
+ "hacker_news": [
+  {
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
+   "points": 542,
+   "comments": 180,
+   "published": "2026-12-25T13:35:44+00:00",
+   "hn_id": "51049398"
+  },
+  {
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "points": 534,
+   "comments": 170,
+   "published": "2026-12-25T18:01:56+00:00",
+   "hn_id": "51052051"
+  },
+  {
+   "title": "Found a backdoor on my NixOS laptop",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "points": 476,
+   "comments": 367,
+   "published": "2026-12-25T14:59:10+00:00",
+   "hn_id": "51050196"
+  },
+  {
+   "title": "Inference Cooperative",
+   "url": "https://docs.inference.coop/",
+   "points": 250,
+   "comments": 94,
+   "published": "2026-12-25T15:49:54+00:00",
+   "hn_id": "51050669"
+  },
+  {
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "points": 227,
+   "comments": 159,
+   "published": "2026-12-25T15:34:21+00:00",
+   "hn_id": "51050528"
+  },
+  {
+   "title": "Jev 1.16",
+   "url": "https://typesafe.ai/blog/jev-1-16",
+   "points": 118,
+   "comments": 65,
+   "published": "2026-12-25T19:15:02+00:00",
+   "hn_id": "51052794"
+  },
+  {
+   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+   "points": 111,
+   "comments": 39,
+   "published": "2026-12-25T14:05:26+00:00",
+   "hn_id": "51049698"
+  },
+  {
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "points": 101,
+   "comments": 74,
+   "published": "2026-12-25T19:58:31+00:00",
+   "hn_id": "51053188"
+  },
+  {
+   "title": "Challenging projects every programmer should try (2019)",
+   "url": "https://austinhenley.com/blog/challengingprojects.html",
+   "points": 97,
+   "comments": 45,
+   "published": "2026-12-25T18:26:27+00:00",
+   "hn_id": "51052301"
+  },
+  {
+   "title": "C-Portify: USB-B to USB-C conversion kit",
+   "url": "https://github.com/1c3d1v3r/C-Portify",
+   "points": 89,
+   "comments": 15,
+   "published": "2026-12-25T09:12:35+00:00",
+   "hn_id": "51047663"
+  },
+  {
+   "title": "Hy4.1 Flash",
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "points": 82,
+   "comments": 9,
+   "published": "2026-12-25T19:50:33+00:00",
+   "hn_id": "51053113"
+  },
+  {
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "points": 74,
+   "comments": 0,
+   "published": "2026-12-25T18:32:19+00:00",
+   "hn_id": "51052363"
+  }
+ ],
+ "github_trending": [
+  {
+   "repo": "Thysrael/Horizon",
+   "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+   "language": "Python",
+   "stars_today": "1,026",
+   "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "language": "Dart",
+   "stars_today": "2,386",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go"
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "language": "JavaScript",
+   "stars_today": "882",
+   "url": "https://github.com/google-gemini/demolab"
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+   "language": "Go",
+   "stars_today": "455",
+   "url": "https://github.com/alibaba/open-code-review"
+  },
+  {
+   "repo": "mlflow/mlflow",
+   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "language": "Python",
+   "stars_today": "95",
+   "url": "https://github.com/mlflow/mlflow"
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "language": "Python",
+   "stars_today": "1,963",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "language": "Python",
+   "stars_today": "1,522",
+   "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+   "language": "C",
+   "stars_today": "293",
+   "url": "https://github.com/Gamer92000/echo-dot-assist"
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-TUI",
+   "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+   "language": "TypeScript",
+   "stars_today": "55",
+   "url": "https://github.com/ccch1mneyyy/dsh-TUI"
+  },
+  {
+   "repo": "pydantic/monty",
+   "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
+   "language": "Rust",
+   "stars_today": "281",
+   "url": "https://github.com/pydantic/monty"
+  }
+ ],
+ "papers": [
+  {
+   "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+   "url": "http://arxiv.org/abs/2612.41455v1",
+   "published": "2026-12-24T18:59:54Z",
+   "abstract": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent genera"
+  },
+  {
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+   "url": "http://arxiv.org/abs/2612.41454v1",
+   "published": "2026-12-24T18:59:52Z",
+   "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under"
+  },
+  {
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "http://arxiv.org/abs/2612.41450v1",
+   "published": "2026-12-24T18:59:37Z",
+   "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final h"
+  },
+  {
+   "title": "Strongly Language-Centric Causal World Models",
+   "url": "http://arxiv.org/abs/2612.41447v1",
+   "published": "2026-12-24T18:59:21Z",
+   "abstract": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interl"
+  },
+  {
+   "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+   "url": "http://arxiv.org/abs/2612.41437v1",
+   "published": "2026-12-24T18:58:11Z",
+   "abstract": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimizati"
+  },
+  {
+   "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+   "url": "http://arxiv.org/abs/2612.41435v1",
+   "published": "2026-12-24T18:57:07Z",
+   "abstract": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the next and from one campaign to the next. Ramulus determined the worst-case stretch factor of planar Delaunay triangulations, a problem that had been open for nearly four decades. The best known bounds were 1.5932 from below and 1.5949 from above. Ramulus proved in two different ways that the value is "
+  },
+  {
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+   "url": "http://arxiv.org/abs/2612.41432v1",
+   "published": "2026-12-24T18:56:31Z",
+   "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work "
+  },
+  {
+   "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+   "url": "http://arxiv.org/abs/2612.41429v1",
+   "published": "2026-12-24T18:55:20Z",
+   "abstract": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing 19 open-weight models with their backbones. For six, we read an option's probability before and after one detail changes; for backbone preference, models judge blind pairs from their backbone and an unrelated model. Tests, requests, and judgments are available as DECIBEL. Overall, decision models favor the first open-ended answer, follow authority statements, and prefer their backbone's answers; o"
+  },
+  {
+   "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+   "url": "http://arxiv.org/abs/2612.41428v1",
+   "published": "2026-12-24T18:55:17Z",
+   "abstract": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs. Unlike cost-aware methods such as MO-CAPO, which rely on template-based crossover and rephrasing, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across three tasks and two open-weight models show that all three MO-GEPA variants achieve better noisy R2 (nR2) and "
+  },
+  {
+   "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+   "url": "http://arxiv.org/abs/2612.41423v1",
+   "published": "2026-12-24T18:54:27Z",
+   "abstract": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate"
+  },
+  {
+   "title": "Learning to Trade Efficiently with Financial World Models",
+   "url": "http://arxiv.org/abs/2612.41421v1",
+   "published": "2026-12-24T18:52:48Z",
+   "abstract": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computationally advantageous even without improving the signal-to-noise ratio of the task-specific objective. We introduce LeJEPA-WM, a financial world model that autoregressively predicts pretrained, frozen market representations, and subsequently train a lightweight policy head to maximize portfolio Sharpe rat"
+  },
+  {
+   "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+   "url": "http://arxiv.org/abs/2612.41420v1",
+   "published": "2026-12-24T18:52:35Z",
+   "abstract": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\\log t)/t$ for both deterministic and stochastic subgradients."
+  }
+ ]
+}

@@ -5,93 +5,101 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:07:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:22:55 GMT</lastBuildDate>
     <item>
-      <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
-      <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
-      <guid>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</guid>
+      <title>The Grug Brained Developer (2022)</title>
+      <link>https://grugbrain.dev/</link>
+      <guid>https://grugbrain.dev/</guid>
       <category>hacker_news</category>
-      <pubDate>Thu, 24 Dec 2026 11:33:09 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 13:35:44 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Open-source AI backers are organizing for a Washington fight</title>
-      <link>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</link>
-      <guid>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</guid>
+      <title>Freenet 1.0</title>
+      <link>https://freenet.org/about/news/freenet-1-0/</link>
+      <guid>https://freenet.org/about/news/freenet-1-0/</guid>
       <category>hacker_news</category>
-      <pubDate>Wed, 23 Dec 2026 19:17:45 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:01:56 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Tell HN: Merry Christmas</title>
-      <link>https://news.ycombinator.com/item?id=51039205</link>
-      <guid>https://news.ycombinator.com/item?id=51039205</guid>
+      <title>Found a backdoor on my NixOS laptop</title>
+      <link>https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793</link>
+      <guid>https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793</guid>
       <category>hacker_news</category>
-      <pubDate>Thu, 24 Dec 2026 15:58:26 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 14:59:10 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Dutch court orders Meta to halt sales of smart glasses in the Netherlands</title>
-      <link>https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/</link>
-      <guid>https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/</guid>
+      <title>Inference Cooperative</title>
+      <link>https://docs.inference.coop/</link>
+      <guid>https://docs.inference.coop/</guid>
       <category>hacker_news</category>
-      <pubDate>Thu, 24 Dec 2026 11:23:22 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 15:49:54 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>OpenAI Codex now refuses to compose original music via MIDI, notation, and code</title>
-      <link>https://github.com/openai/codex/issues/70477</link>
-      <guid>https://github.com/openai/codex/issues/70477</guid>
+      <title>Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
+      <link>https://news.ycombinator.com/item?id=51050528</link>
+      <guid>https://news.ycombinator.com/item?id=51050528</guid>
       <category>hacker_news</category>
-      <pubDate>Thu, 24 Dec 2026 20:02:13 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 15:34:21 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
-      <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
-      <guid>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</guid>
+      <title>Jev 1.16</title>
+      <link>https://typesafe.ai/blog/jev-1-16</link>
+      <guid>https://typesafe.ai/blog/jev-1-16</guid>
       <category>hacker_news</category>
-      <pubDate>Thu, 24 Dec 2026 15:42:51 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 19:15:02 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>New technology can diagnose four deadly diseases in an hour with little blood</title>
-      <link>https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/</link>
-      <guid>https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/</guid>
+      <title>Ladybird 2026.52.0 (alpha); password manager improvements, among others</title>
+      <link>https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0</link>
+      <guid>https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0</guid>
       <category>hacker_news</category>
-      <pubDate>Thu, 24 Dec 2026 10:20:46 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 14:05:26 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Backdoor in upstream anacron since Dec 2025</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
-      <guid>https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
+      <title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
+      <link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
+      <guid>https://twitter.com/_sholtodouglas/status/2136543791209455758</guid>
       <category>hacker_news</category>
-      <pubDate>Thu, 24 Dec 2026 19:48:05 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 19:58:31 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti</title>
-      <link>https://mackgrenfell.com/berlin-wall</link>
-      <guid>https://mackgrenfell.com/berlin-wall</guid>
+      <title>Challenging projects every programmer should try (2019)</title>
+      <link>https://austinhenley.com/blog/challengingprojects.html</link>
+      <guid>https://austinhenley.com/blog/challengingprojects.html</guid>
       <category>hacker_news</category>
-      <pubDate>Thu, 24 Dec 2026 11:07:04 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:26:27 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>The CIA Station in Mexico: The Last JFK Assassination Records Secrets</title>
-      <link>https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records</link>
-      <guid>https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records</guid>
+      <title>C-Portify: USB-B to USB-C conversion kit</title>
+      <link>https://github.com/1c3d1v3r/C-Portify</link>
+      <guid>https://github.com/1c3d1v3r/C-Portify</guid>
       <category>hacker_news</category>
-      <pubDate>Thu, 24 Dec 2026 17:05:01 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 09:12:35 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
+      <title>Thysrael/Horizon</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <guid>https://github.com/Thysrael/Horizon</guid>
       <category>github_trending</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>ccch1mneyyy/dsh-Go</title>
+      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+      <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
+      <category>github_trending</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -99,63 +107,7 @@
       <link>https://github.com/google-gemini/demolab</link>
       <guid>https://github.com/google-gemini/demolab</guid>
       <category>github_trending</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>google/skills</title>
-      <link>https://github.com/google/skills</link>
-      <guid>https://github.com/google/skills</guid>
-      <category>github_trending</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>NVIDIA/NOCA</title>
-      <link>https://github.com/NVIDIA/NOCA</link>
-      <guid>https://github.com/NVIDIA/NOCA</guid>
-      <category>github_trending</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>earendil-works/pi</title>
-      <link>https://github.com/earendil-works/pi</link>
-      <guid>https://github.com/earendil-works/pi</guid>
-      <category>github_trending</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>stablyai/orca</title>
-      <link>https://github.com/stablyai/orca</link>
-      <guid>https://github.com/stablyai/orca</guid>
-      <category>github_trending</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>kalil0321/reverse-api-engineer</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
-      <category>github_trending</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>f/prompts.chat</title>
-      <link>https://github.com/f/prompts.chat</link>
-      <guid>https://github.com/f/prompts.chat</guid>
-      <category>github_trending</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>hacksider/Deep-Live-Cam</title>
-      <link>https://github.com/hacksider/Deep-Live-Cam</link>
-      <guid>https://github.com/hacksider/Deep-Live-Cam</guid>
-      <category>github_trending</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -163,71 +115,119 @@
       <link>https://github.com/alibaba/open-code-review</link>
       <guid>https://github.com/alibaba/open-code-review</guid>
       <category>github_trending</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work</title>
-      <link>http://arxiv.org/abs/2612.39769v1</link>
-      <guid>http://arxiv.org/abs/2612.39769v1</guid>
-      <category>paper</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <title>mlflow/mlflow</title>
+      <link>https://github.com/mlflow/mlflow</link>
+      <guid>https://github.com/mlflow/mlflow</guid>
+      <category>github_trending</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula</title>
-      <link>http://arxiv.org/abs/2612.39768v1</link>
-      <guid>http://arxiv.org/abs/2612.39768v1</guid>
-      <category>paper</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
+      <category>github_trending</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</title>
-      <link>http://arxiv.org/abs/2612.39766v1</link>
-      <guid>http://arxiv.org/abs/2612.39766v1</guid>
-      <category>paper</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <title>kalil0321/reverse-api-engineer</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
+      <category>github_trending</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict</title>
-      <link>http://arxiv.org/abs/2612.39754v1</link>
-      <guid>http://arxiv.org/abs/2612.39754v1</guid>
-      <category>paper</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <title>Gamer92000/echo-dot-assist</title>
+      <link>https://github.com/Gamer92000/echo-dot-assist</link>
+      <guid>https://github.com/Gamer92000/echo-dot-assist</guid>
+      <category>github_trending</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis</title>
-      <link>http://arxiv.org/abs/2612.39749v1</link>
-      <guid>http://arxiv.org/abs/2612.39749v1</guid>
-      <category>paper</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <title>ccch1mneyyy/dsh-TUI</title>
+      <link>https://github.com/ccch1mneyyy/dsh-TUI</link>
+      <guid>https://github.com/ccch1mneyyy/dsh-TUI</guid>
+      <category>github_trending</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact</title>
-      <link>http://arxiv.org/abs/2612.39747v1</link>
-      <guid>http://arxiv.org/abs/2612.39747v1</guid>
-      <category>paper</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <title>pydantic/monty</title>
+      <link>https://github.com/pydantic/monty</link>
+      <guid>https://github.com/pydantic/monty</guid>
+      <category>github_trending</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses</title>
-      <link>http://arxiv.org/abs/2612.39744v1</link>
-      <guid>http://arxiv.org/abs/2612.39744v1</guid>
+      <title>WorldShop: Training-Free Scene Editing for Interactive World Models</title>
+      <link>http://arxiv.org/abs/2612.41455v1</link>
+      <guid>http://arxiv.org/abs/2612.41455v1</guid>
       <category>paper</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts</title>
-      <link>http://arxiv.org/abs/2612.39741v1</link>
-      <guid>http://arxiv.org/abs/2612.39741v1</guid>
+      <title>WAM Beats VLA on Most Tasks in a Controlled Comparison</title>
+      <link>http://arxiv.org/abs/2612.41454v1</link>
+      <guid>http://arxiv.org/abs/2612.41454v1</guid>
       <category>paper</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
+      <link>http://arxiv.org/abs/2612.41450v1</link>
+      <guid>http://arxiv.org/abs/2612.41450v1</guid>
+      <category>paper</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Strongly Language-Centric Causal World Models</title>
+      <link>http://arxiv.org/abs/2612.41447v1</link>
+      <guid>http://arxiv.org/abs/2612.41447v1</guid>
+      <category>paper</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</title>
+      <link>http://arxiv.org/abs/2612.41437v1</link>
+      <guid>http://arxiv.org/abs/2612.41437v1</guid>
+      <category>paper</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure</title>
+      <link>http://arxiv.org/abs/2612.41435v1</link>
+      <guid>http://arxiv.org/abs/2612.41435v1</guid>
+      <category>paper</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
+      <link>http://arxiv.org/abs/2612.41432v1</link>
+      <guid>http://arxiv.org/abs/2612.41432v1</guid>
+      <category>paper</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Auditing LLM-as-a-Judge Biases in Decision Models</title>
+      <link>http://arxiv.org/abs/2612.41429v1</link>
+      <guid>http://arxiv.org/abs/2612.41429v1</guid>
+      <category>paper</category>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -271,35 +271,35 @@
       <description></description>
     </item>
     <item>
-      <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
-      <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
-      <guid>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</guid>
+      <title>The Grug Brained Developer (2022)</title>
+      <link>https://grugbrain.dev/</link>
+      <guid>https://grugbrain.dev/</guid>
       <category>news</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Open-source AI backers are organizing for a Washington fight</title>
-      <link>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</link>
-      <guid>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</guid>
+      <title>Freenet 1.0</title>
+      <link>https://freenet.org/about/news/freenet-1-0/</link>
+      <guid>https://freenet.org/about/news/freenet-1-0/</guid>
       <category>news</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>stablyai/orca</title>
-      <link>https://github.com/stablyai/orca</link>
-      <guid>https://github.com/stablyai/orca</guid>
+      <title>ccch1mneyyy/dsh-Go</title>
+      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+      <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
       <category>news</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>NVIDIA/NOCA</title>
-      <link>https://github.com/NVIDIA/NOCA</link>
-      <guid>https://github.com/NVIDIA/NOCA</guid>
+      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
       <category>news</category>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
   </channel>
