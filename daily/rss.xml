@@ -5,15 +5,7 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:22:23 GMT</lastBuildDate>
-    <item>
-      <title>Shellvetica</title>
-      <link>https://eieio.games/shellvetica/</link>
-      <guid>https://eieio.games/shellvetica/</guid>
-      <category>hacker_news</category>
-      <pubDate>Wed, 23 Dec 2026 17:13:48 GMT</pubDate>
-      <description></description>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 00:07:54 GMT</lastBuildDate>
     <item>
       <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
       <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
@@ -68,6 +60,14 @@
       <guid>https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/</guid>
       <category>hacker_news</category>
       <pubDate>Thu, 24 Dec 2026 10:20:46 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Backdoor in upstream anacron since Dec 2025</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
+      <guid>https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
+      <category>hacker_news</category>
+      <pubDate>Thu, 24 Dec 2026 19:48:05 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -271,17 +271,17 @@
       <description></description>
     </item>
     <item>
-      <title>Shellvetica</title>
-      <link>https://eieio.games/shellvetica/</link>
-      <guid>https://eieio.games/shellvetica/</guid>
+      <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
+      <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
+      <guid>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</guid>
       <category>news</category>
       <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
-      <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
-      <guid>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</guid>
+      <title>Open-source AI backers are organizing for a Washington fight</title>
+      <link>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</link>
+      <guid>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</guid>
       <category>news</category>
       <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>

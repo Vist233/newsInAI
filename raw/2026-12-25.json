@@ -1,100 +1,100 @@
 {
  "hacker_news": [
   {
-   "title": "Shellvetica",
-   "url": "https://eieio.games/shellvetica/",
-   "points": 1323,
-   "comments": 163,
-   "published": "2026-12-23T17:13:48+00:00",
-   "hn_id": "51025885"
-  },
-  {
    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "points": 1023,
-   "comments": 629,
+   "points": 1048,
+   "comments": 637,
    "published": "2026-12-24T11:33:09+00:00",
    "hn_id": "51036170"
   },
   {
    "title": "Open-source AI backers are organizing for a Washington fight",
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "points": 740,
-   "comments": 279,
+   "points": 824,
+   "comments": 296,
    "published": "2026-12-23T19:17:45+00:00",
    "hn_id": "51027595"
   },
   {
    "title": "Tell HN: Merry Christmas",
    "url": "https://news.ycombinator.com/item?id=51039205",
-   "points": 707,
-   "comments": 225,
+   "points": 739,
+   "comments": 233,
    "published": "2026-12-24T15:58:26+00:00",
    "hn_id": "51039205"
   },
   {
    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "points": 593,
-   "comments": 968,
+   "points": 615,
+   "comments": 978,
    "published": "2026-12-24T11:23:22+00:00",
    "hn_id": "51036098"
   },
   {
    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
    "url": "https://github.com/openai/codex/issues/70477",
-   "points": 392,
-   "comments": 156,
+   "points": 424,
+   "comments": 178,
    "published": "2026-12-24T20:02:13+00:00",
    "hn_id": "51042083"
   },
   {
    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "points": 368,
-   "comments": 172,
+   "points": 381,
+   "comments": 182,
    "published": "2026-12-24T15:42:51+00:00",
    "hn_id": "51039008"
   },
   {
    "title": "New technology can diagnose four deadly diseases in an hour with little blood",
    "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-   "points": 207,
-   "comments": 93,
+   "points": 212,
+   "comments": 97,
    "published": "2026-12-24T10:20:46+00:00",
    "hn_id": "51035653"
   },
   {
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "points": 198,
+   "comments": 37,
+   "published": "2026-12-24T19:48:05+00:00",
+   "hn_id": "51041924"
+  },
+  {
    "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
    "url": "https://mackgrenfell.com/berlin-wall",
-   "points": 191,
-   "comments": 78,
+   "points": 197,
+   "comments": 80,
    "published": "2026-12-24T11:07:04+00:00",
    "hn_id": "51035998"
   },
   {
    "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-   "points": 154,
-   "comments": 66,
+   "points": 168,
+   "comments": 69,
    "published": "2026-12-24T17:05:01+00:00",
    "hn_id": "51040075"
   },
   {
-   "title": "Backdoor in upstream anacron since Dec 2025",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "points": 142,
-   "comments": 14,
-   "published": "2026-12-24T19:48:05+00:00",
-   "hn_id": "51041924"
-  },
-  {
    "title": "Show HN: Say Sans – see how English sounds",
    "url": "https://adam.am/saysans/",
-   "points": 129,
-   "comments": 77,
+   "points": 142,
+   "comments": 81,
    "published": "2026-12-23T20:34:29+00:00",
    "hn_id": "51028540"
+  },
+  {
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "points": 139,
+   "comments": 227,
+   "published": "2026-12-23T23:50:16+00:00",
+   "hn_id": "51030842"
   }
  ],
  "github_trending": [

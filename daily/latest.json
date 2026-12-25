@@ -27,23 +27,6 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "published": "2026-12-23T17:13:48+00:00",
-      "summary": "",
-      "raw_text": "",
-      "categories": [
-        "hn"
-      ],
-      "priority": "normal",
-      "image_url": "",
-      "rank": 0,
-      "_number": "01"
-    },
-    {
-      "kind": "hacker_news",
-      "source_id": "hn",
-      "source_name": "Hacker News",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "published": "2026-12-24T11:33:09+00:00",
@@ -55,7 +38,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "02"
+      "_number": "01"
     },
     {
       "kind": "hacker_news",
@@ -72,7 +55,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "03"
+      "_number": "02"
     },
     {
       "kind": "hacker_news",
@@ -89,7 +72,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "04"
+      "_number": "03"
     },
     {
       "kind": "hacker_news",
@@ -106,7 +89,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "05"
+      "_number": "04"
     },
     {
       "kind": "hacker_news",
@@ -123,7 +106,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "06"
+      "_number": "05"
     },
     {
       "kind": "hacker_news",
@@ -140,7 +123,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "07"
+      "_number": "06"
     },
     {
       "kind": "hacker_news",
@@ -149,6 +132,23 @@
       "title": "New technology can diagnose four deadly diseases in an hour with little blood",
       "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
       "published": "2026-12-24T10:20:46+00:00",
+      "summary": "",
+      "raw_text": "",
+      "categories": [
+        "hn"
+      ],
+      "priority": "normal",
+      "image_url": "",
+      "rank": 0,
+      "_number": "07"
+    },
+    {
+      "kind": "hacker_news",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "published": "2026-12-24T19:48:05+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -588,8 +588,8 @@
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "published": "2026-12-25",
       "summary": "",
       "raw_text": "",
@@ -605,8 +605,8 @@
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "published": "2026-12-25",
       "summary": "",
       "raw_text": "",
