@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-27",
+ "summary": "",
+ "movie": {
+  "title": "Moneyball",
+  "year": 2011,
+  "director": "Bennett Miller",
+  "reason": "旧评价体系失灵时，怎么用证据重新决定下注",
+  "tags": [
+   "film"
+  ]
+ },
+ "book": {
+  "title": "The Craft of Research",
+  "author": "Wayne C. Booth 等",
+  "chapter": "Making Good Arguments",
+  "reason": "论点、理由、证据、反驳拆成可检查的结构",
+  "tags": [
+   "book"
+  ]
+ },
+ "items": [
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Tell HN: Everyone is building something and no one is using anything",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "published": "2026-12-26T15:10:46+00:00",
+   "summary": "",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "published": "2026-12-26T16:19:19+00:00",
+   "summary": "",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "If using Opus 5.6, check your projects and skills with a different provider",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "published": "2026-12-26T15:33:02+00:00",
+   "summary": "",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Simpler, Faster, Alternative to Nix",
+   "url": "https://namios.dev/#",
+   "published": "2026-12-26T13:08:10+00:00",
+   "summary": "",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "published": "2026-12-26T10:26:18+00:00",
+   "summary": "",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "The bitter lesson of biology: Compute doesn’t always win",
+   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "published": "2026-12-26T14:51:39+00:00",
+   "summary": "",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+   "published": "2026-12-26T00:31:37+00:00",
+   "summary": "",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Roughly Here: Finds where you are from network delay alone",
+   "url": "https://roughlyhere.com/",
+   "published": "2026-12-25T20:55:43+00:00",
+   "summary": "",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "published": "2026-12-26T06:21:09+00:00",
+   "summary": "",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+   "published": "2026-12-26T06:07:48+00:00",
+   "summary": "",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "google/or-tools",
+   "url": "https://github.com/google/or-tools",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "C++"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "anthropics/claude-code-action",
+   "url": "https://github.com/anthropics/claude-code-action",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "TypeScript"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "TypeScript"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "Go"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "JavaScript"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "future-agi/future-agi",
+   "url": "https://github.com/future-agi/future-agi",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+   "url": "http://arxiv.org/abs/2612.41455v1",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+   "url": "http://arxiv.org/abs/2612.41454v1",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "http://arxiv.org/abs/2612.41450v1",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Strongly Language-Centric Causal World Models",
+   "url": "http://arxiv.org/abs/2612.41447v1",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+   "url": "http://arxiv.org/abs/2612.41437v1",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+   "url": "http://arxiv.org/abs/2612.41435v1",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+   "url": "http://arxiv.org/abs/2612.41432v1",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+   "url": "http://arxiv.org/abs/2612.41429v1",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "AI Engineer",
+   "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+   "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
+   "published": "2026-12-17",
+   "summary": "",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/ENfIOhcxbWg/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "AI Engineer",
+   "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+   "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+   "published": "2026-12-16",
+   "summary": "",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/d9EXwn1Eshs/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "Y Combinator",
+   "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
+   "url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
+   "published": "2026-12-22",
+   "summary": "",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/EgWnOHcr_XQ/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "Y Combinator",
+   "title": "How DoorDash Is Building For The Agentic Era",
+   "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
+   "published": "2026-12-15",
+   "summary": "",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/cg-hhrSNXtg/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "Anthropic",
+   "title": "The latest from our biology team",
+   "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+   "published": "2026-12-17",
+   "summary": "",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "Tell HN: Everyone is building something and no one is using anything",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "published": "2026-12-27",
+   "summary": "",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  }
+ ]
+}

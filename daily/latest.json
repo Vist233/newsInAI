@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "summary": "",
   "movie": {
-    "title": "Zodiac",
-    "year": 2007,
-    "director": "David Fincher",
-    "reason": "讲证据链与偏执式核验，适合信息过载时看",
+    "title": "Moneyball",
+    "year": 2011,
+    "director": "Bennett Miller",
+    "reason": "旧评价体系失灵时，怎么用证据重新决定下注",
     "tags": [
       "film"
     ],
     "image_url": ""
   },
   "book": {
-    "title": "A Philosophy of Software Design",
-    "author": "John Ousterhout",
-    "chapter": "Chapter 2: The Nature of Complexity",
-    "reason": "把复杂度当成要管理的对象，而不是代码行数",
+    "title": "The Craft of Research",
+    "author": "Wayne C. Booth 等",
+    "chapter": "Making Good Arguments",
+    "reason": "论点、理由、证据、反驳拆成可检查的结构",
     "tags": [
       "book"
     ]
@@ -27,9 +27,9 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "published": "2026-12-25T18:01:56+00:00",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "published": "2026-12-26T15:10:46+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -44,9 +44,9 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "published": "2026-12-25T13:35:44+00:00",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "published": "2026-12-26T16:19:19+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -61,9 +61,9 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Found a backdoor on my NixOS laptop",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "published": "2026-12-25T14:59:10+00:00",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "published": "2026-12-26T15:33:02+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -78,9 +78,9 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "published": "2026-12-25T15:49:54+00:00",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "published": "2026-12-26T13:08:10+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -95,9 +95,9 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "published": "2026-12-25T15:34:21+00:00",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "published": "2026-12-26T10:26:18+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -112,9 +112,9 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "published": "2026-12-25T19:58:31+00:00",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "published": "2026-12-26T14:51:39+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -129,9 +129,9 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Jev 1.16",
-      "url": "https://typesafe.ai/blog/jev-1-16",
-      "published": "2026-12-25T19:15:02+00:00",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "published": "2026-12-26T00:31:37+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -146,9 +146,9 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-      "published": "2026-12-25T14:05:26+00:00",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
+      "published": "2026-12-25T20:55:43+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -163,9 +163,9 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "published": "2026-12-25T18:26:27+00:00",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "published": "2026-12-26T06:21:09+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -180,9 +180,9 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "C-Portify: USB-B to USB-C conversion kit",
-      "url": "https://github.com/1c3d1v3r/C-Portify",
-      "published": "2026-12-25T09:12:35+00:00",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "published": "2026-12-26T06:07:48+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -199,7 +199,7 @@
       "source_name": "GitHub Trending",
       "title": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -214,13 +214,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "published": "2026-12-26",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "Dart"
+        "Python"
       ],
       "priority": "normal",
       "image_url": "",
@@ -231,13 +231,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "published": "2026-12-26",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "JavaScript"
+        "Python"
       ],
       "priority": "normal",
       "image_url": "",
@@ -248,13 +248,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "published": "2026-12-26",
+      "title": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "Go"
+        "C++"
       ],
       "priority": "normal",
       "image_url": "",
@@ -265,9 +265,9 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "published": "2026-12-26",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -282,13 +282,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "published": "2026-12-26",
+      "title": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "Python"
+        "TypeScript"
       ],
       "priority": "normal",
       "image_url": "",
@@ -299,13 +299,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "published": "2026-12-26",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "Python"
+        "TypeScript"
       ],
       "priority": "normal",
       "image_url": "",
@@ -316,13 +316,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "Gamer92000/echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "published": "2026-12-26",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "C"
+        "Go"
       ],
       "priority": "normal",
       "image_url": "",
@@ -333,13 +333,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "ccch1mneyyy/dsh-TUI",
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "published": "2026-12-26",
+      "title": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "TypeScript"
+        "JavaScript"
       ],
       "priority": "normal",
       "image_url": "",
@@ -350,13 +350,13 @@
       "kind": "github_trending",
       "source_id": "github",
       "source_name": "GitHub Trending",
-      "title": "pydantic/monty",
-      "url": "https://github.com/pydantic/monty",
-      "published": "2026-12-26",
+      "title": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
-        "Rust"
+        "Python"
       ],
       "priority": "normal",
       "image_url": "",
@@ -369,7 +369,7 @@
       "source_name": "arXiv",
       "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
       "url": "http://arxiv.org/abs/2612.41455v1",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -386,7 +386,7 @@
       "source_name": "arXiv",
       "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
       "url": "http://arxiv.org/abs/2612.41454v1",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -403,7 +403,7 @@
       "source_name": "arXiv",
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "url": "http://arxiv.org/abs/2612.41450v1",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -420,7 +420,7 @@
       "source_name": "arXiv",
       "title": "Strongly Language-Centric Causal World Models",
       "url": "http://arxiv.org/abs/2612.41447v1",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -437,7 +437,7 @@
       "source_name": "arXiv",
       "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
       "url": "http://arxiv.org/abs/2612.41437v1",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -454,7 +454,7 @@
       "source_name": "arXiv",
       "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
       "url": "http://arxiv.org/abs/2612.41435v1",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -471,7 +471,7 @@
       "source_name": "arXiv",
       "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
       "url": "http://arxiv.org/abs/2612.41432v1",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -488,7 +488,7 @@
       "source_name": "arXiv",
       "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
       "url": "http://arxiv.org/abs/2612.41429v1",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -588,9 +588,9 @@
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "published": "2026-12-26",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -605,9 +605,9 @@
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "published": "2026-12-26",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -622,9 +622,9 @@
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "published": "2026-12-26",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
@@ -639,9 +639,9 @@
       "kind": "news",
       "source_id": "pick",
       "source_name": "我的挑选",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "published": "2026-12-26",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "published": "2026-12-27",
       "summary": "",
       "raw_text": "",
       "categories": [
