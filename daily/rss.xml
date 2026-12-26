@@ -5,21 +5,21 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:22:55 GMT</lastBuildDate>
-    <item>
-      <title>The Grug Brained Developer (2022)</title>
-      <link>https://grugbrain.dev/</link>
-      <guid>https://grugbrain.dev/</guid>
-      <category>hacker_news</category>
-      <pubDate>Fri, 25 Dec 2026 13:35:44 GMT</pubDate>
-      <description></description>
-    </item>
+    <lastBuildDate>Sat, 26 Dec 2026 00:08:14 GMT</lastBuildDate>
     <item>
       <title>Freenet 1.0</title>
       <link>https://freenet.org/about/news/freenet-1-0/</link>
       <guid>https://freenet.org/about/news/freenet-1-0/</guid>
       <category>hacker_news</category>
       <pubDate>Fri, 25 Dec 2026 18:01:56 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>The Grug Brained Developer (2022)</title>
+      <link>https://grugbrain.dev/</link>
+      <guid>https://grugbrain.dev/</guid>
+      <category>hacker_news</category>
+      <pubDate>Fri, 25 Dec 2026 13:35:44 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -47,6 +47,14 @@
       <description></description>
     </item>
     <item>
+      <title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
+      <link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
+      <guid>https://twitter.com/_sholtodouglas/status/2136543791209455758</guid>
+      <category>hacker_news</category>
+      <pubDate>Fri, 25 Dec 2026 19:58:31 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
       <title>Jev 1.16</title>
       <link>https://typesafe.ai/blog/jev-1-16</link>
       <guid>https://typesafe.ai/blog/jev-1-16</guid>
@@ -60,14 +68,6 @@
       <guid>https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0</guid>
       <category>hacker_news</category>
       <pubDate>Fri, 25 Dec 2026 14:05:26 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
-      <link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
-      <guid>https://twitter.com/_sholtodouglas/status/2136543791209455758</guid>
-      <category>hacker_news</category>
-      <pubDate>Fri, 25 Dec 2026 19:58:31 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -271,17 +271,17 @@
       <description></description>
     </item>
     <item>
-      <title>The Grug Brained Developer (2022)</title>
-      <link>https://grugbrain.dev/</link>
-      <guid>https://grugbrain.dev/</guid>
+      <title>Freenet 1.0</title>
+      <link>https://freenet.org/about/news/freenet-1-0/</link>
+      <guid>https://freenet.org/about/news/freenet-1-0/</guid>
       <category>news</category>
       <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>
     </item>
     <item>
-      <title>Freenet 1.0</title>
-      <link>https://freenet.org/about/news/freenet-1-0/</link>
-      <guid>https://freenet.org/about/news/freenet-1-0/</guid>
+      <title>The Grug Brained Developer (2022)</title>
+      <link>https://grugbrain.dev/</link>
+      <guid>https://grugbrain.dev/</guid>
       <category>news</category>
       <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description></description>

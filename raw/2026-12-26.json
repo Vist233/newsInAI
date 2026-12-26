@@ -1,98 +1,98 @@
 {
  "hacker_news": [
   {
-   "title": "The Grug Brained Developer (2022)",
-   "url": "https://grugbrain.dev/",
-   "points": 542,
-   "comments": 180,
-   "published": "2026-12-25T13:35:44+00:00",
-   "hn_id": "51049398"
-  },
-  {
    "title": "Freenet 1.0",
    "url": "https://freenet.org/about/news/freenet-1-0/",
-   "points": 534,
-   "comments": 170,
+   "points": 588,
+   "comments": 188,
    "published": "2026-12-25T18:01:56+00:00",
    "hn_id": "51052051"
   },
   {
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
+   "points": 554,
+   "comments": 181,
+   "published": "2026-12-25T13:35:44+00:00",
+   "hn_id": "51049398"
+  },
+  {
    "title": "Found a backdoor on my NixOS laptop",
    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-   "points": 476,
-   "comments": 367,
+   "points": 489,
+   "comments": 381,
    "published": "2026-12-25T14:59:10+00:00",
    "hn_id": "51050196"
   },
   {
    "title": "Inference Cooperative",
    "url": "https://docs.inference.coop/",
-   "points": 250,
-   "comments": 94,
+   "points": 263,
+   "comments": 97,
    "published": "2026-12-25T15:49:54+00:00",
    "hn_id": "51050669"
   },
   {
    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "url": "https://news.ycombinator.com/item?id=51050528",
-   "points": 227,
-   "comments": 159,
+   "points": 235,
+   "comments": 162,
    "published": "2026-12-25T15:34:21+00:00",
    "hn_id": "51050528"
   },
   {
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "points": 140,
+   "comments": 89,
+   "published": "2026-12-25T19:58:31+00:00",
+   "hn_id": "51053188"
+  },
+  {
    "title": "Jev 1.16",
    "url": "https://typesafe.ai/blog/jev-1-16",
-   "points": 118,
-   "comments": 65,
+   "points": 128,
+   "comments": 71,
    "published": "2026-12-25T19:15:02+00:00",
    "hn_id": "51052794"
   },
   {
    "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-   "points": 111,
-   "comments": 39,
+   "points": 116,
+   "comments": 41,
    "published": "2026-12-25T14:05:26+00:00",
    "hn_id": "51049698"
   },
   {
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-   "points": 101,
-   "comments": 74,
-   "published": "2026-12-25T19:58:31+00:00",
-   "hn_id": "51053188"
-  },
-  {
    "title": "Challenging projects every programmer should try (2019)",
    "url": "https://austinhenley.com/blog/challengingprojects.html",
-   "points": 97,
-   "comments": 45,
+   "points": 103,
+   "comments": 54,
    "published": "2026-12-25T18:26:27+00:00",
    "hn_id": "51052301"
   },
   {
    "title": "C-Portify: USB-B to USB-C conversion kit",
    "url": "https://github.com/1c3d1v3r/C-Portify",
-   "points": 89,
-   "comments": 15,
+   "points": 102,
+   "comments": 19,
    "published": "2026-12-25T09:12:35+00:00",
    "hn_id": "51047663"
   },
   {
    "title": "Hy4.1 Flash",
    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-   "points": 82,
-   "comments": 9,
+   "points": 90,
+   "comments": 10,
    "published": "2026-12-25T19:50:33+00:00",
    "hn_id": "51053113"
   },
   {
    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-   "points": 74,
-   "comments": 0,
+   "points": 90,
+   "comments": 1,
    "published": "2026-12-25T18:32:19+00:00",
    "hn_id": "51052363"
   }
