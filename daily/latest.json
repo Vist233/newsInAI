@@ -61,23 +61,6 @@
       "kind": "hacker_news",
       "source_id": "hn",
       "source_name": "Hacker News",
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "published": "2026-12-26T15:33:02+00:00",
-      "summary": "",
-      "raw_text": "",
-      "categories": [
-        "hn"
-      ],
-      "priority": "normal",
-      "image_url": "",
-      "rank": 0,
-      "_number": "03"
-    },
-    {
-      "kind": "hacker_news",
-      "source_id": "hn",
-      "source_name": "Hacker News",
       "title": "Simpler, Faster, Alternative to Nix",
       "url": "https://namios.dev/#",
       "published": "2026-12-26T13:08:10+00:00",
@@ -89,24 +72,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "04"
-    },
-    {
-      "kind": "hacker_news",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "published": "2026-12-26T10:26:18+00:00",
-      "summary": "",
-      "raw_text": "",
-      "categories": [
-        "hn"
-      ],
-      "priority": "normal",
-      "image_url": "",
-      "rank": 0,
-      "_number": "05"
+      "_number": "03"
     },
     {
       "kind": "hacker_news",
@@ -123,7 +89,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "06"
+      "_number": "04"
     },
     {
       "kind": "hacker_news",
@@ -140,7 +106,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "07"
+      "_number": "05"
     },
     {
       "kind": "hacker_news",
@@ -157,7 +123,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "08"
+      "_number": "06"
     },
     {
       "kind": "hacker_news",
@@ -174,7 +140,7 @@
       "priority": "normal",
       "image_url": "",
       "rank": 0,
-      "_number": "09"
+      "_number": "07"
     },
     {
       "kind": "hacker_news",
@@ -183,6 +149,40 @@
       "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
       "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
       "published": "2026-12-26T06:07:48+00:00",
+      "summary": "",
+      "raw_text": "",
+      "categories": [
+        "hn"
+      ],
+      "priority": "normal",
+      "image_url": "",
+      "rank": 0,
+      "_number": "08"
+    },
+    {
+      "kind": "hacker_news",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "published": "2026-12-26T17:35:31+00:00",
+      "summary": "",
+      "raw_text": "",
+      "categories": [
+        "hn"
+      ],
+      "priority": "normal",
+      "image_url": "",
+      "rank": 0,
+      "_number": "09"
+    },
+    {
+      "kind": "hacker_news",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "published": "2026-12-25T19:02:26+00:00",
       "summary": "",
       "raw_text": "",
       "categories": [

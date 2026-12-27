@@ -5,7 +5,7 @@
     <link>https://news.zhangyvjing.com/</link>
     <description>Combined feed for Hacker News, GitHub Trending, YouTube, X/Twitter, Bilibili, and paper selections from the Daily Brief.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:23:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:08:47 GMT</lastBuildDate>
     <item>
       <title>Tell HN: Everyone is building something and no one is using anything</title>
       <link>https://news.ycombinator.com/item?id=51061881</link>
@@ -23,27 +23,11 @@
       <description></description>
     </item>
     <item>
-      <title>If using Opus 5.6, check your projects and skills with a different provider</title>
-      <link>https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</link>
-      <guid>https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</guid>
-      <category>hacker_news</category>
-      <pubDate>Sat, 26 Dec 2026 15:33:02 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
       <title>Simpler, Faster, Alternative to Nix</title>
       <link>https://namios.dev/#</link>
       <guid>https://namios.dev/#</guid>
       <category>hacker_news</category>
       <pubDate>Sat, 26 Dec 2026 13:08:10 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Show HN: Touch screens for Home Assistant – esphome / lvgl</title>
-      <link>https://github.com/MaxGramser/homeassistant_espscreen</link>
-      <guid>https://github.com/MaxGramser/homeassistant_espscreen</guid>
-      <category>hacker_news</category>
-      <pubDate>Sat, 26 Dec 2026 10:26:18 GMT</pubDate>
       <description></description>
     </item>
     <item>
@@ -84,6 +68,22 @@
       <guid>https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/</guid>
       <category>hacker_news</category>
       <pubDate>Sat, 26 Dec 2026 06:07:48 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Proxmox VE flaw lets container console users run commands as root on the host</title>
+      <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
+      <guid>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
+      <category>hacker_news</category>
+      <pubDate>Sat, 26 Dec 2026 17:35:31 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Project Skymetal: Incrementally Porting Bazel from Java to Rust</title>
+      <link>https://github.com/bazelbuild/bazel/issues/32824</link>
+      <guid>https://github.com/bazelbuild/bazel/issues/32824</guid>
+      <category>hacker_news</category>
+      <pubDate>Fri, 25 Dec 2026 19:02:26 GMT</pubDate>
       <description></description>
     </item>
     <item>
