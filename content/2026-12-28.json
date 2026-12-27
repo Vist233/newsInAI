@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-28",
+ "summary": "今天：Epoch AI 的估算显示，英伟达 AI 芯片占全球 EUV 产能的比例已从 2023 年的约 1% 升至 6% 到 9%。Asahi Linux 的 7.4 进展报告围绕苹果芯片平台的内核支持、驱动、图形与外设兼容性及补丁向上游合入展开。tinyapps.org 的软件目录收录小于 1.44MB 的 Windows 与 Mac 软件。sergebulaev/linkedin-skills 提供 12 个适用于 Claude Code 与 Codex 的技能，用于在终端完成 LinkedIn 内容创作与运营。WAM 的受控对比中，Q-VLA 与 W-WAM 分别基于 Qwen3-VL-8B 和 Wan2.2-TI2V-5B，并各自搭配 638M 流匹配动作专家，在相同演示数据和训练计划下训练。\n转向：对照《Pulling Up the Ladder, Locking Down the Future》所批评的旧做法——科技行业先行者曾依靠开放网络崛起——如今平台限制、许可收紧、监管门槛和 API 封锁改变了先行者对开放网络的行为。方向是从开放生态转向少数人的围墙花园，限制与封锁变多。",
+ "movie": {
+  "title": "Ikiru",
+  "year": 1952,
+  "director": "黑泽明",
+  "reason": "提醒时间该压在哪件事上",
+  "tags": [
+   "film"
+  ]
+ },
+ "book": {
+  "title": "Thinking in Systems",
+  "author": "Donella H. Meadows",
+  "chapter": "Chapter 1: The Basics",
+  "reason": "先看反馈回路与延迟，再谈单变量优化",
+  "tags": [
+   "book"
+  ]
+ },
+ "items": [
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "published": "2026-12-27T15:02:38+00:00",
+   "summary": "这篇文章批评科技行业的先行者曾依靠开放网络崛起，如今却通过平台限制、许可收紧、监管门槛和API封锁等方式“抽梯子”，把未来锁进少数人的围墙花园。Hacker News上的讨论围绕这究竟是合理的商业防御还是短视的自保展开激烈争论，有人强调开放生态、互操作与竞争的价值，也有人认为成本、安全和可持续性让限制难以避免，话题进一步延伸到AI时代谁掌握入口与规则。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "published": "2026-12-26T20:01:22+00:00",
+   "summary": "Hacker News 上围绕 MIT Media Lab 的“用不重叠程序化花卉图案填充任意形状”项目展开讨论，帖子获 570 分、45 条评论。讨论关注如何生成花卉布局并保证互不重叠，涉及形状约束、碰撞检测、图案变化、算法效率与艺术可控性等实现问题，也谈到这类程序化纹理在设计和图形学中的应用潜力与局限。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "New Collision Attacks on SHA-512",
+   "url": "https://eprint.iacr.org/2026/3595",
+   "published": "2026-12-27T11:10:56+00:00",
+   "summary": "Hacker News 上围绕新论文《New Collision Attacks on SHA-512》的讨论获得512分和159条评论。参与者关注新碰撞攻击的复杂度边界、理论突破与实际可利用性之间的距离，并讨论现有协议和证书体系是否需要立即调整。也有人强调碰撞攻击不等于原像攻击，提醒不要夸大风险，同时认为这类结果会推动哈希函数安全余量和长期迁移策略的再评估。整体看，讨论兼有学术兴趣和工程审慎，重点在于如何解读新攻击对SHA-512现实安全性的影响。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "published": "2026-12-27T09:16:39+00:00",
+   "summary": "这篇Hacker News讨论围绕日本年度词“gyurareru”展开，该词指因人工智能失去工作。帖子获得478分和244条评论，讨论焦点包括AI对白领与创意岗位的替代风险、技能转型与再培训、企业采用AI的动机、政策和社会保障如何回应，以及年度词是否放大了就业焦虑。整体呈现技术乐观与劳动市场担忧并存的争论。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Asahi Linux Progress Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "published": "2026-12-27T10:13:54+00:00",
+   "summary": "Hacker News 上关于 Asahi Linux 7.4 进展报告的技术讨论获得 427 分和 176 条评论。讨论聚焦苹果芯片平台运行 Linux 的最新进展，涉及内核支持、驱动完善、图形与外设兼容性、日常使用体验以及补丁向上游合入等话题，评论既肯定项目推进，也讨论仍存在的兼容性挑战和后续路线。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "published": "2026-12-27T16:51:00+00:00",
+   "summary": "该帖介绍了一种名为JSON Huang的算法，用于在GPU上解析JSON数据。作者探讨了如何利用GPU的大规模并行能力加速JSON解析，并对比了CPU方案在吞吐量、延迟和适用场景上的差异。评论区围绕GPU解析的实际收益、数据搬运开销、分支处理与内存访问模式展开讨论，不少人质疑在多数实际工作负载中是否值得，也有人认为在高吞吐特定场景下具有潜力。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+   "url": "https://news.ycombinator.com/item?id=51073273",
+   "published": "2026-12-27T12:48:39+00:00",
+   "summary": "Hacker News 上一条获得 328 分、347 条评论的提问帖，邀请网友分享自己心中最深刻、优雅或优美的解释。评论区里，人们从数学、物理、计算机、生物和日常生活等角度举例，谈到傅里叶变换、熵与信息、贝叶斯推理、自然选择、递归与不动点等概念，也有人推荐那些能用一句话说清原理却改变思考方式的洞见。整体氛围偏向智识分享，强调好的解释应当简洁、可迁移，并能让人对熟悉的事物产生新的理解。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "published": "2026-12-27T13:29:24+00:00",
+   "summary": "这条 Hacker News 讨论围绕 Epoch AI 的数据洞察展开，估算英伟达 AI 芯片占全球 EUV 产能的比例已从 2023 年的约 1% 升至 6% 到 9%。评论者主要讨论该估算的统计口径、EUV 设备与台积电产能分配、AI 芯片需求增长对供应链的影响，以及这一比例是否被高估或低估，并延伸到消费级芯片和其他行业可能面临的产能挤压。帖子获得 326 分和 240 条评论。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "url": "https://tinyapps.org/",
+   "published": "2026-12-27T13:45:12+00:00",
+   "summary": "Hacker News 上有人分享 tinyapps.org，这个目录收录小于 1.44MB 的 Windows 与 Mac 软件，帖子获 284 分、55 条评论。讨论者怀念软盘时代的精简工具，感叹现代软件臃肿且依赖网络，也有人称赞老工具专注实用，并指出今天复刻这类软件受编译器、打包和兼容性限制，旧软件还存在安全风险。话题最终落在对轻量、离线软件的兴趣上。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "hacker_news",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "title": "He was one of the world’s most wanted men, so he bought a west African country",
+   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+   "published": "2026-12-27T10:48:46+00:00",
+   "summary": "Hacker News上一条关于普利策中心调查报道的讨论获得266分和133条评论。报道讲述一名全球通缉犯如何买下西非国家。讨论围绕调查细节、跨国腐败、执法漏洞和媒体报道方法展开，评论者关注证据链、政治经济背景以及追责困难，也讨论此类报道的调查与呈现方式。",
+   "categories": [
+    "hn"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "published": "2026-12-28",
+   "summary": "Horizon 是一个用 Python 编写的开源项目，目标是借助 AI 构建专属的新闻雷达。它能自动聚合与筛选资讯并生成每日简报，同时支持英文与中文两种语言输出，帮助用户以较低成本持续追踪自己关注的领域动态。项目以“用 AI 构建你专属的新闻雷达”为定位，强调个性化与自动化，今日在 GitHub 上新增约 1,578 颗星，热度较高，适合希望搭建自用信息聚合与摘要流程的开发者尝试。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "published": "2026-12-28",
+   "summary": "agent-sprite-forge 是一个用 Python 编写的开源项目，提供一组 Agent 技能，能够把自然语言请求直接转化为二维游戏美术资源，涵盖角色、动作与地图，如今还能生成完整的、可在浏览器中直接游玩的小游戏。项目今日新增约 770 颗星，热度较高，适合想借助智能体快速产出游戏素材与可玩原型的开发者。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "published": "2026-12-28",
+   "summary": "Agent-Reach 是一个用 Python 编写的开源项目，旨在为 AI 智能体提供浏览和检索整个互联网的能力。它通过统一的命令行工具支持读取与搜索 Twitter、Reddit、YouTube、GitHub、Bilibili 和小红书等平台内容，并且无需支付 API 费用。项目今日新增 1925 颗星，适合希望低成本扩展 AI 信息获取范围的开发者。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "published": "2026-12-28",
+   "summary": "sergebulaev/linkedin-skills 是一个基于 Python 的开源项目，提供 12 个适用于 Claude Code 与 Codex 的技能，帮助用户在终端完成 LinkedIn 内容创作与运营。它能生成听起来像真人撰写的帖子、撰写更容易获得关注的评论、分析信息流，并建立稳定的发布节奏。项目由 Creative Content Crafts 进行内容工程，采用 MIT 许可证，今日新增 679 星。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "google/or-tools",
+   "url": "https://github.com/google/or-tools",
+   "published": "2026-12-28",
+   "summary": "google/or-tools 是 Google 开源的运筹优化工具套件，主要使用 C++ 开发，提供约束规划、线性规划、混合整数规划、车辆路径、调度与网络流等求解器及建模工具，广泛应用于资源分配、路径规划和生产排程等场景。项目今日新增 645 星，热度较高，适合研究者和工程师构建复杂优化决策系统。",
+   "categories": [
+    "C++"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "published": "2026-12-28",
+   "summary": "MinerU 是 OpenDataLab 在 GitHub 上开源的一款 Python 工具，专注于将 PDF、Office 等复杂文档转换为适合大语言模型使用的 Markdown 或 JSON 格式，服务于 Agentic 工作流。项目今日新增 962 星，关注度较高。它能够解析文档中的版面、表格和公式等复杂结构，为下游智能体应用提供干净且结构化的输入数据，降低文档预处理门槛，适合需要批量处理复杂文档的开发者与研究团队使用。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "google-gemini/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "published": "2026-12-28",
+   "summary": "",
+   "categories": [
+    "JavaScript"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "openai/whisper",
+   "url": "https://github.com/openai/whisper",
+   "published": "2026-12-28",
+   "summary": "OpenAI 开源的 Whisper 是一个基于大规模弱监督训练的鲁棒语音识别项目，使用 Python 实现。它利用海量多语言音频与对应文本进行训练，在噪声环境、不同口音和多种语种条件下仍能保持较高的识别准确率，支持语音转录、语音翻译和语言识别等任务。项目提供多种模型规模，方便开发者在不同算力条件下部署和调用。今日该项目在 GitHub 上新增 249 颗星，受到语音处理与机器学习社区的广泛关注，适用于语音转文字、会议记录、字幕生成等场景。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "yushui2022/Moltskin-Browser",
+   "url": "https://github.com/yushui2022/Moltskin-Browser",
+   "published": "2026-12-28",
+   "summary": "Moltskin-Browser 是一个用 Python 开发的开源反检测指纹浏览器，基于经过修改的 Chromium 构建，提供隔离的浏览器配置文件、代理管理与本地运行时环境，并面向 Claude、GPT/Codex、Antigravity 和 MCP 等 AI 代理场景。项目今日新增 227 星，适合需要多账号隔离、指纹防护和自动化代理运行能力的开发者。",
+   "categories": [
+    "Python"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "github_trending",
+   "source_id": "github",
+   "source_name": "GitHub Trending",
+   "title": "HeyPuter/everything",
+   "url": "https://github.com/HeyPuter/everything",
+   "published": "2026-12-28",
+   "summary": "HeyPuter/everything 是一个使用 JavaScript 开发的开源项目，目标是从零开始重建并开源全球软件。项目今日新增 1,465 星，关注度快速上升。它致力于通过开放协作重新实现常用软件，为开发者提供可学习、可复用和可参与改进的代码基础。整体来看，该项目体现了从底层重做软件生态的雄心，适合关注开源软件、JavaScript 开发与社区协作的人了解。",
+   "categories": [
+    "JavaScript"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+   "url": "http://arxiv.org/abs/2612.41455v1",
+   "published": "2026-12-28",
+   "summary": "该论文提出WorldShop，一种无需训练的世界模型场景编辑框架，可在交互式探索的生成过程中持续修改已生成内容。其核心思想是将模型上下文记忆作为编辑接口：将重叠的记忆观测投影为统一全景图，执行用户编辑请求，并同步更新存储的潜在历史，使修改后的记忆引导后续生成，从而实现持久且不中断交互的世界编辑。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+   "url": "http://arxiv.org/abs/2612.41454v1",
+   "published": "2026-12-28",
+   "summary": "本文在控制变量下比较视觉语言动作模型与世界动作模型。二者分别基于规模相近的Qwen3-VL-8B和Wan2.2-TI2V-5B，搭配独立训练的同构638M流匹配动作专家，并在相同演示数据和训练计划下得到Q-VLA与W-WAM。W-WAM仅训练时预测未来帧，推理",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "http://arxiv.org/abs/2612.41450v1",
+   "published": "2026-12-28",
+   "summary": "本文提出RSIBench，用于检验AI智能体能否改进自身运行框架。递归自改进依赖系统不断自我提升的循环，而智能体运行框架日益影响模型对上下文、工具和反馈的使用。RSIBench让智能体在模型权重固定时，依据任务轨迹修改开源Pi运行框架；若修改提升训练任务表现则替换当前框架，智能体再用修订框架解题并提出下一版修改。基准还考察改进能否泛化到未见任务，以及哪些框架改动真正有效。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Strongly Language-Centric Causal World Models",
+   "url": "http://arxiv.org/abs/2612.41447v1",
+   "published": "2026-12-28",
+   "summary": "本文提出强语言中心因果世界模型，主张用语言而非像素表征场景演化中的因果关系。论文从语言粒度与语言整合两个维度定义语言中心性：前者由每帧文本词元和更新频率衡量，后者反映语言模型与视频生成器的协作紧密度。方法每隔数帧由语言模型生成密集的细粒度下一状态描述，流匹配视频生成器仅渲染文本未涵盖的视觉细节，二者共享注意力以紧密耦合，从而提升世界模型对动作、指令和目标下因果进展的建模能力。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+   "url": "http://arxiv.org/abs/2612.41437v1",
+   "published": "2026-12-28",
+   "summary": "该论文提出通用机器人使用智能体RUA-R1，仅通过在线强化学习从Qwen3.8 27B模型训练，覆盖七个模拟器、五种物理引擎、十种机器人形态和13890个场景。为支持跨模拟器学习，RUA-Harness利用三维几何感知、动作分块与共享坐标系实现跨形态探索，RUA-Infra缓解长达20倍的回合时长偏斜并平衡异步采样，DAGPO则解耦异步组策略优化，以提升外观、动力学与形态变化下的泛化能力。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+   "url": "http://arxiv.org/abs/2612.41435v1",
+   "published": "2026-12-28",
+   "summary": "本文介绍多智能体系统Ramulus，面向需要长期持续推进的研究。现有大语言模型智能体虽能完成定理证明，但单次会话中判断力会下降且工作随会话结束。Ramulus用普通程序维护由主张组成的树来保存每条研究线索，使研究能在不同智能体和不同研究阶段间延续。它确定了平面Delaunay三角剖分最坏伸缩因子这一悬置近四十年的问题，此前上下界为1.5932与1.5949，并以两种方式证明该值。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+   "url": "http://arxiv.org/abs/2612.41432v1",
+   "published": "2026-12-28",
+   "summary": "论文提出循环权重空间编程：让大语言模型把算法的一步写入Transformer模块权重，再由循环Transformer按输入需要重复执行该模块。在Maze-Hard上，仅2万权重的写出模型解决100%测试迷宫，而同一架构用梯度下降训练解决率为0%，即使16倍宽且训练计算更多的变体仍为0%。由于循环重复单一确定性步骤，写出权重可泛化到10万乘10万迷宫；该方法还适用于另外八个基准，写出Transformer均达100%，每个任务token成本仅1至37美元。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "paper",
+   "source_id": "arxiv",
+   "source_name": "arXiv",
+   "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+   "url": "http://arxiv.org/abs/2612.41429v1",
+   "published": "2026-12-28",
+   "summary": "该论文审计作为评判者的LLM决策模型中的偏差。近期System One决策模型经训练可直接输出每个选项的概率，系统在概率越过阈值时行动，因此改变概率的线索会影响结果。生成式LLM评判者常因位置、多数、权威或自我作者偏好答案，决策模型以其为骨干训练，可能继承这些偏差。作者审计20个决策模型中的七种偏差，比较19个开放权重模型与其骨干，通过改变单一细节前后读取选项概率，并用盲评配对测试骨干偏好。测试、请求与判断以DECIBEL公开。结果显示决策模型偏好首个开放式答案、跟随权威陈述并偏好其骨干答案。",
+   "categories": [
+    "paper"
+   ],
+   "priority": "normal"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "AI Engineer",
+   "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+   "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
+   "published": "2026-12-17",
+   "summary": "Jakub Hojsan演示用Exa神经搜索API搭建可自主联网检索的个人agent，含完整实现步骤。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/ENfIOhcxbWg/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "AI Engineer",
+   "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+   "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+   "published": "2026-12-16",
+   "summary": "Sonar 的 Gitar 将 AI 代码验证代理接入 CI，演示自动审查代码变更的落地流程。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/d9EXwn1Eshs/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "Y Combinator",
+   "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
+   "url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
+   "published": "2026-12-22",
+   "summary": "Xendit创始人从乐高起步，把支付做到700亿美元规模，并拆解东南亚市场碎片化难题。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/EgWnOHcr_XQ/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "Y Combinator",
+   "title": "How DoorDash Is Building For The Agentic Era",
+   "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
+   "published": "2026-12-15",
+   "summary": "DoorDash工程团队拆解面向AI智能体的订单调度改造方法，用具体规则说明配送平台如何承接代理下单。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/cg-hhrSNXtg/hqdefault.jpg"
+  },
+  {
+   "kind": "youtube",
+   "source_id": "yt",
+   "source_name": "Anthropic",
+   "title": "The latest from our biology team",
+   "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+   "published": "2026-12-17",
+   "summary": "该视频标题未给出讲者、公司、数字、方法或结论，无法据此判断具体观看理由。",
+   "categories": [
+    "video"
+   ],
+   "priority": "normal",
+   "image_url": "https://i.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "published": "2026-12-28",
+   "summary": "先行者靠开放网络崛起后，却用平台限制、许可收紧、监管门槛和API封锁锁住未来；激辩这是商业防御还是短视自保。",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "published": "2026-12-28",
+   "summary": "讨论如何在任意形状内生成互不重叠的花卉图案，涉及形状约束、碰撞检测、算法效率与艺术可控性。",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "published": "2026-12-28",
+   "summary": "它以统一命令行让AI智能体检索Twitter、Reddit等平台且免API费用，今日新增1925颗星。",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  },
+  {
+   "kind": "news",
+   "source_id": "pick",
+   "source_name": "我的挑选",
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "published": "2026-12-28",
+   "summary": "它用 Python 编写，借助 AI 自动聚合筛选资讯并生成中英文每日简报，帮助低成本追踪领域动态，今日 GitHub 新增约 1,578 颗星。",
+   "categories": [
+    "pick"
+   ],
+   "priority": "high"
+  }
+ ]
+}
