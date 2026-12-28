@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Brief · 2026-12-29</title>
+  <link rel="icon" href="/logo.png">
+  <style>
+    :root {
+      --paper:#f1f0ec;
+      --field:#e6e3dc;
+      --ink:#111111;
+      --muted:#6e6c66;
+      --line:#c9c5bc;
+      --line-strong:#1c1c1c;
+      --signal:#d8ff3e;
+      --signal-soft:rgba(216,255,62,.34);
+      --font-sans:Inter,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+      --font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+      --item-no-width:52px;
+      --item-gap:18px;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0;
+      font-family:var(--font-sans);
+      background:
+        linear-gradient(rgba(201,197,188,.34) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(201,197,188,.34) 1px, transparent 1px),
+        var(--paper);
+      background-size:48px 48px,48px 48px,auto;
+      color:var(--ink);
+    }
+    main {
+      max-width:1120px;
+      margin:56px auto;
+      padding:42px 20px 72px;
+      background:var(--paper);
+      box-shadow:0 0 0 12px var(--paper);
+      position:relative;
+    }
+    header {
+      border-bottom:1px solid var(--line-strong);
+      padding-bottom:28px;
+      margin-bottom:0;
+    }
+    .eyebrow,.date,.meta,.tags,.section-no {
+      font-family:var(--font-mono);
+      color:var(--muted);
+      font-size:12px;
+      letter-spacing:0;
+    }
+    .identity {
+      font-family:var(--font-sans);
+      color:var(--ink);
+      font-size:clamp(36px,8vw,86px);
+      line-height:.92;
+      font-weight:800;
+      margin:8px 0 6px;
+      letter-spacing:0;
+    }
+    h1 { font-size:clamp(32px,7vw,74px); line-height:.92; margin:0; letter-spacing:0; font-weight:800; }
+    .hollow { color:transparent; -webkit-text-stroke:1.2px var(--ink); }
+    h2 { font-size:18px; margin:0; }
+    section { border-top:1px solid var(--line-strong); padding:34px 0; background:var(--paper); }
+    header + section { border-top:0; }
+    .section-head { display:flex; align-items:center; gap:12px; margin-bottom:16px; }
+    .section-no {
+      background:var(--signal);
+      color:var(--ink);
+      padding:2px 6px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      min-width:30px;
+      height:20px;
+      transform:translateY(-1px);
+    }
+    .insight { display: flex; flex-direction: column; gap: 14px; }
+    .insight-row { display: grid; grid-template-columns: 48px 1fr; gap: 14px; align-items: start; border-left: 1px solid rgba(60,56,50,.18); padding-left: 14px; }
+    .insight-label { font-size: 11px; letter-spacing: .12em; color: #8a8378; padding-top: 3px; }
+    .insight-text { margin: 0; font-size: 15.5px; line-height: 1.75; color: #2e2b26; }
+    .summary {
+      white-space:pre-wrap;
+      line-height:1.75;
+      font-size:16px;
+    }
+    .section-subtitle { margin:0 0 16px 0; color:var(--muted); font-size:13px; }
+    .feature-card {
+      display:grid;
+      grid-template-columns:260px minmax(0,1fr);
+      gap:24px;
+      align-items:stretch;
+    }
+    .feature-stack {
+      display:grid;
+      gap:22px;
+    }
+    .feature-art {
+      min-height:150px;
+      border:1px solid var(--line-strong);
+      background:
+        linear-gradient(135deg, rgba(216,255,62,.52), transparent 42%),
+        linear-gradient(var(--line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--line) 1px, transparent 1px),
+        var(--field);
+      background-size:auto, 28px 28px, 28px 28px, auto;
+      padding:14px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+    }
+    .feature-art-title {
+      font-size:28px;
+      line-height:.98;
+      font-weight:800;
+    }
+    .feature-art-meta {
+      font-family:var(--font-mono);
+      font-size:12px;
+      color:var(--ink);
+    }
+    .book-art {
+      background:
+        linear-gradient(135deg, rgba(17,17,17,.08), transparent 44%),
+        linear-gradient(var(--line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--line) 1px, transparent 1px),
+        var(--field);
+      background-size:auto, 28px 28px, 28px 28px, auto;
+    }
+    .movie-info p { margin:0 0 10px; }
+    .movie-title { font-size:20px; line-height:1.25; }
+    .movie-reason { line-height:1.75; max-width:720px; }
+    .book-title { font-size:20px; line-height:1.25; margin:0 0 10px; }
+    .book-chapter { margin:0 0 10px; color:var(--ink); line-height:1.5; }
+    .book-reason { margin:0; line-height:1.75; max-width:720px; }
+    .items { border-top:0; }
+    .item {
+      display:grid;
+      grid-template-columns:var(--item-no-width) minmax(0,1fr);
+      gap:var(--item-gap);
+      border-bottom:1px solid var(--line);
+      padding:16px 0;
+      align-items:start;
+    }
+    .item:last-child {
+      border-bottom:0;
+      padding-bottom:0;
+    }
+    .item-no {
+      font-family:var(--font-mono);
+      color:var(--muted);
+      font-size:13px;
+      line-height:1.35;
+      padding-top:2px;
+    }
+    .item-main { min-width:0; }
+    .title-line {
+      display:flex;
+      align-items:baseline;
+      justify-content:space-between;
+      gap:14px;
+      width:100%;
+    }
+    .title-link {
+      color:var(--ink);
+      font-size:17px;
+      line-height:1.35;
+      text-decoration-thickness:1px;
+      text-underline-offset:4px;
+      flex:1;
+      min-width:0;
+    }
+    .item a:hover { background:var(--signal-soft); }
+    .inline-time {
+      flex:0 0 auto;
+      white-space:nowrap;
+      text-align:right;
+    }
+    .item a { color:var(--ink); }
+    .item a:hover { background:var(--signal-soft); }
+    .source-line {
+      margin-top:6px;
+      min-height:16px;
+    }
+    .media-layout {
+      display:grid;
+      grid-template-columns:220px minmax(0,1fr);
+      gap:24px;
+      align-items:stretch;
+    }
+    .media-body {
+      min-height:100%;
+      display:flex;
+      flex-direction:column;
+    }
+    .video-meta {
+      margin-top:auto;
+    }
+    .thumb {
+      display:block;
+      width:100%;
+      aspect-ratio:16/9;
+      object-fit:cover;
+      border:1px solid var(--line-strong);
+      background:var(--field);
+    }
+    .description {
+      margin-top:8px;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.65;
+      display:-webkit-box;
+      -webkit-line-clamp:3;
+      -webkit-box-orient:vertical;
+      overflow:hidden;
+    }
+    .monitor-link-row {
+      display:grid;
+      grid-template-columns:minmax(0,1fr) auto;
+      gap:20px;
+      align-items:center;
+    }
+    .monitor-title {
+      font-size:18px;
+      line-height:1.25;
+      margin:0 0 5px;
+    }
+    .monitor-overview {
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.55;
+      max-width:540px;
+      margin:0;
+    }
+    .monitor-facts {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:10px;
+      margin-top:14px;
+      max-width:620px;
+    }
+    .monitor-fact {
+      min-width:0;
+      padding:10px 12px;
+      border-top:2px solid var(--signal);
+      background:var(--field);
+    }
+    .monitor-fact-label {
+      display:block;
+      color:var(--muted);
+      font:10px/1.2 var(--font-mono);
+      letter-spacing:.04em;
+      text-transform:uppercase;
+    }
+    .monitor-fact-value {
+      display:block;
+      color:var(--ink);
+      font-size:25px;
+      font-weight:800;
+      line-height:1.1;
+      margin:5px 0 3px;
+    }
+    .monitor-fact-copy {
+      display:block;
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.35;
+    }
+    .monitor-link {
+      display:inline-flex;
+      align-items:center;
+      border:1px solid var(--ink);
+      background:var(--field);
+      color:var(--ink);
+      padding:8px 10px;
+      font:12px/1 var(--font-mono);
+      text-decoration:none;
+      max-width:100%;
+      overflow-wrap:anywhere;
+    }
+    .monitor-link:hover {
+      background:var(--signal);
+      color:var(--ink);
+    }
+    .brief-footer {
+          margin-top:42px;
+          padding-top:18px;
+          border-top:1px solid var(--line);
+          display:flex;
+          justify-content:center;
+          align-items:center;
+          font:12px/1 var(--font-mono);
+        }
+        .brief-footer a {
+          color:var(--muted);
+          text-decoration:none;
+        }
+        .brief-footer a:hover {
+          color:var(--ink);
+          text-decoration:underline;
+          text-decoration-color:var(--signal);
+          text-underline-offset:4px;
+        }
+        .brief-footer .footer-sep {
+          color:var(--muted);
+          margin: 0 10px;
+          user-select:none;
+          pointer-events:none;
+        }
+        @media (max-width:720px) {
+          .brief-footer .footer-sep { margin: 0 8px; }
+        }
+    @media (max-width:720px) {
+      :root {
+        --item-no-width:38px;
+      }
+      .title-line {
+        flex-direction:column;
+        align-items:flex-start;
+        gap:4px;
+      }
+      .inline-time {
+        text-align:left;
+      }
+      .media-layout { grid-template-columns:1fr; }
+      .feature-card { grid-template-columns:1fr; }
+      .monitor-link-row {
+        grid-template-columns:1fr;
+        grid-template-areas:"action" "details";
+      }
+      .monitor-copy { grid-area:details; }
+      .monitor-facts { grid-template-columns:repeat(3,minmax(0,1fr)); }
+      .monitor-link { grid-area:action; }
+      .monitor-link { justify-self:start; }
+    }
+  
+  /* 台账行：与主站 item 同一字号阶梯（标题 15 / 正文 14 / 标签 11） */
+  .ledger { border-top: 1px solid var(--line-strong); }
+  .led-cap {
+    display: flex; gap: 10px; align-items: baseline; padding: 15px 0 7px;
+    font-family: var(--font-mono); font-size: 11px; color: var(--muted);
+  }
+  .led-cap span { color: var(--ink); }
+  .led-row {
+    display: grid; grid-template-columns: 180px minmax(0, 1fr);
+    gap: 18px; padding: 11px 0; border-top: 1px solid var(--line); align-items: start;
+  }
+  .led-key { font-size: 15px; font-weight: 500; line-height: 1.5; color: var(--ink); }
+  .led-key-mono { font-family: var(--font-mono); font-weight: 400; font-size: 12px; color: var(--muted); padding-top: 4px; }
+  .led-val { min-width: 0; }
+  .led-val p { margin: 0; font-size: 14px; line-height: 1.62; color: var(--muted); }
+  .led-val a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .led-val a:hover { border-bottom-color: var(--ink); }
+  .led-dim { color: var(--muted); font-size: 12px; }
+  .led-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .led-tags span {
+    font-family: var(--font-mono); font-size: 11px; color: var(--muted);
+    border: 1px solid var(--line); padding: 1px 6px;
+  }
+  .led-quote {
+    margin: 10px 0 0; padding: 0 0 0 16px; border-left: 2px solid var(--ink);
+    font-size: 15px; line-height: 1.7; color: var(--ink);
+  }
+  .led-quote cite {
+    display: block; margin-top: 6px; font-style: normal;
+    font-family: var(--font-mono); font-size: 11px; color: var(--muted);
+  }
+  .led-quote cite a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .led-line { margin: 12px 0 0; font-size: 15px; line-height: 1.7; color: var(--ink); }
+
+  /* 岗位统计 */
+  .stat-top { display: flex; align-items: flex-end; gap: 20px; padding: 6px 0 18px; }
+  .stat-num { font-family: var(--font-mono); font-size: 44px; line-height: 1; color: var(--ink); letter-spacing: -.02em; }
+  .stat-meta { display: flex; flex-wrap: wrap; gap: 16px; padding-bottom: 4px; font-size: 13px; color: var(--muted); }
+  .stat-meta b { font-family: var(--font-mono); font-weight: 400; color: var(--ink); }
+  .stat-dim { color: var(--muted); font-size: 12px; }
+  .stat-body { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 32px; align-items: start; border-top: 1px solid var(--line); padding-top: 18px; }
+  .donut { display: block; }
+  .jobs-table { min-width: 0; }
+  .jobs-row {
+    display: grid; grid-template-columns: minmax(0, 1fr) 64px 64px 64px;
+    gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line);
+    font-size: 14px; align-items: baseline;
+  }
+  .jobs-head {
+    border-bottom: 1px solid var(--line-strong); color: var(--muted);
+    font-family: var(--font-mono); font-size: 11px; padding-bottom: 6px;
+  }
+  .jobs-dir { color: var(--ink); }
+  .jobs-n { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); text-align: right; }
+  .jobs-head div:nth-child(n+2) { text-align: right; }
+
+  @media (max-width: 760px) {
+    .led-row { grid-template-columns: 1fr; gap: 4px; }
+    .led-key-mono { padding-top: 0; }
+    .stat-body { grid-template-columns: 1fr; gap: 16px; }
+    .stat-num { font-size: 36px; }
+  }
+
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="identity">ZhangYvJing's</div>
+    <h1><span class="hollow">Daily Brief</span></h1>
+  </header>
+  <section class="feature-picks">
+    <div class="section-head"><span class="section-no">00</span><h2>Film / Book Chapter</h2></div>
+    <div class="feature-stack">
+      <div class="feature-card">
+        <div class="feature-art">
+          <div class="feature-art-title">First Man</div>
+          <div class="feature-art-meta">2018 / Damien Chazelle</div>
+        </div>
+        <div class="movie-info">
+          <p class="movie-title"><strong>First Man (2018)</strong> · Damien Chazelle</p>
+          <p class="movie-reason">把注意力从持续输入里抽出来的校准</p>
+        </div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-art book-art">
+          <div class="feature-art-title">The Effective Engineer</div>
+          <div class="feature-art-meta">Edmond Lau</div>
+        </div>
+        <div class="movie-info">
+          <p class="book-title"><strong>The Effective Engineer</strong> · Edmond Lau</p>
+          <p class="book-chapter">Focus on High-Leverage Activities</p>
+          <p class="book-reason">讲杠杆与高产出习惯</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section><div class="section-head"><span class="section-no">01</span><h2>Insight</h2></div><div class="insight"><div class="insight-row"><span class="insight-label">今天</span><p class="insight-text">OpenSSH 10.7 发布，发布说明调整默认配置与算法，并继续淘汰旧加密协议和密钥类型。 WAM 论文用 Qwen3-VL-8B 与 Wan2.2-TI2V-5B 两个骨干分别搭配相同设计的 638M 流匹配动作专家，在相同机器人演示和训练计划下比较 Q-VLA 与 W-WAM。 thisnick/agent-wechat 是 Rust 编写的微信客户端替代方案，命令行、API 和 AI 智能体接入构成三种使用方式。 面向移动端的 lusor 支持在云端部署真实 iPhone 和 Android 两类设备，智能体可直接操作手机，项目使用 TypeScript 编写。 Panniantong/Agent-Reach 的统一命令行工具接入 Twitter、Reddit、YouTube、GitHub、哔哩哔哩和小红书共 6 个平台，读取与搜索不支付 API 费用。</p></div><div class="insight-row"><span class="insight-label">对你</span><p class="insight-text">在 Pi 的启动自检中接入 Umber-Finch-check，对 Claude Desktop 相关进程、文件和网络行为跑一次检查，并把误报/漏报数记为故障恢复回归指标。</p></div></div></section>
+  <section>
+    <div class="section-head"><span class="section-no">02</span><h2>Worth Reading</h2></div>
+    <p class="section-subtitle">我的挑选 · 今日值得看</p>
+    <div class="items"><article class="item">
+  <div class="item-no">01</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://twitter.com/addyosmani/status/2137276318526148657">Anthropic engineer confirms putting a trojan in Claude Desktop</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    <div class="meta source-line">我的挑选</div>
+    <div class="description">2787分、743条评论聚焦AI桌面客户端供应链安全，争论隐蔽植入是</div>
+    <div class="meta source-line">pick</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">02</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://twitter.com/centendwiz/status/2137249654743941211">Anthropic is stealing researchers&#x27; work and banning their accounts?</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    <div class="meta source-line">我的挑选</div>
+    <div class="description">围绕指控Anthropic窃取研究并封号，1699票、510条讨论激辩证据是否充分、封禁是否合理及成果归属。</div>
+    <div class="meta source-line">pick</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">03</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    <div class="meta source-line">我的挑选</div>
+    <div class="description">它用Python和AI从海量资讯中过滤噪音、只留有价值信号，可按兴趣定制个人新闻流，今日新增1851个星标。</div>
+    <div class="meta source-line">pick</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">04</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    <div class="meta source-line">我的挑选</div>
+    <div class="description">该项目用 Python 编写，让智能体自主推进侦察、漏洞发现与利用，服务于授权测试。</div>
+    <div class="meta source-line">pick</div>
+  </div>
+</article></div>
+  </section>
+<section>
+    <div class="section-head"><span class="section-no">03</span><h2>Hacker News</h2></div>
+    
+    <div class="items"><article class="item">
+  <div class="item-no">01</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://twitter.com/addyosmani/status/2137276318526148657">Anthropic engineer confirms putting a trojan in Claude Desktop</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-28T02:32:15+00:00">2026-12-28T02:32:15+00:00</time></span></div>
+    
+    <div class="description">Hacker News 上关于 Anthropic 工程师确认在 Claude Desktop 中植入木马的讨论引发热议，获得 2787 分和 743 条评论。讨论集中在 AI 桌面客户端的供应链安全与用户信任问题，不少评论质疑为何采用隐蔽植入而非公开测试，并争论这属于合法的调试和遥测，还是已经越界。也有用户呼吁更透明的披露与第三方安全审计，同时认为标题存在夸大成分，需回溯原始推文与上下文才能判断真实意图。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">02</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://twitter.com/centendwiz/status/2137249654743941211">Anthropic is stealing researchers&#x27; work and banning their accounts?</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-28T12:36:17+00:00">2026-12-28T12:36:17+00:00</time></span></div>
+    
+    <div class="description">这条Hacker News讨论围绕一则推特帖子展开，发帖者指控Anthropic窃取研究人员工作并封禁相关账号。帖子获得1699分和510条评论，引发社区对证据是否充分、账号封禁是否合理、研究成果与知识产权归属、AI公司行为边界及平台审查的激烈争论。讨论中既有对指控的质疑，也有对研究人员权益和公司透明度的担忧，整体反映出对AI实验室权力与问责机制的高度关注。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">03</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1">US launches airstrikes on Cuba</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-28T07:39:31+00:00">2026-12-28T07:39:31+00:00</time></span></div>
+    
+    <div class="description">该帖以美联社关于美国对古巴发动空袭的报道为链接，在 Hacker News 获得 790 分和 1863 条评论，成为高热度讨论。评论围绕报道真实性、地缘政治影响、军事行动合法性、信息核实和媒体来源等展开，体现技术社区对突发国际新闻的集中关注与多方争辩。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">04</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://de-claude.net/">Time to DeClaude</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-28T20:36:07+00:00">2026-12-28T20:36:07+00:00</time></span></div>
+    
+    <div class="description">Hacker News 上出现题为“Time to DeClaude”的讨论，链接指向 de-claude.net，获得 699 分和 141 条评论。帖子围绕降低对 Claude 及单一 AI 助手的依赖展开，讨论涉及模型锁定、工作流与提示可迁移性、成本、隐私和供应商自主可控等议题。评论者从开发者实践出发争论“去 Claude 化”的可行性与代价，既有对依赖风险的担忧，也有对迁移复杂度和实际收益的质疑，整体呈现对 AI 工具链可替代性的集中反思。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">05</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/fournarin/claymation">Claymation with Three.js</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-28T16:52:49+00:00">2026-12-28T16:52:49+00:00</time></span></div>
+    
+    <div class="description">Hacker News 上题为 Claymation with Three.js 的讨论获得 516 分和 92 条评论，聚焦一个用 Three.js 在浏览器中制作黏土动画效果的开源项目，项目地址为 https://github.com/fournarin/claymation。评论围绕实现思路、材质与光照、渲染性能、交互方式和可移植性展开，并讨论这类 Web 图形实验的实用性与演示价值。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">06</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://www.openssh.org/releasenotes.html">OpenSSH 10.7</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-28T13:41:43+00:00">2026-12-28T13:41:43+00:00</time></span></div>
+    
+    <div class="description">Hacker News 上 OpenSSH 10.7 的讨论获 475 分、121 条评论。焦点集中在发布说明里的默认配置与算法调整、对旧有加密协议和密钥类型的继续淘汰，以及对自动化运维和脚本兼容性的影响。不少评论者认可安全加固方向，但提醒升级后可能遇到认证失败或老旧设备无法连接，建议先在测试环境验证；也有人关心各发行版打包跟进速度、补丁审查流程和后量子密钥交换的进展，整体态度务实。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">07</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/">Linux man-pages are no longer maintained due to lack of funding</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-28T20:16:25+00:00">2026-12-28T20:16:25+00:00</time></span></div>
+    
+    <div class="description">Hacker News 上关于 Linux man-pages 因缺乏资金不再维护的讨论获得 416 分和 192 条评论。帖子引用 LWN 邮件列表消息，维护者说明项目缺少持续资金支持，难以继续承担文档维护工作。评论者讨论 man 手册页的重要性、维护负担与资金来源，也探讨发行版、社区和企业是否应接手，以及手册页与在线文档的关系。整体反映开源基础设施文档长期依赖少数维护者、资助模式脆弱的问题。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">08</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/LayoutXML/Umber-Finch-check">Check if Claude&#x27;s trojan ran on your device</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-28T20:36:56+00:00">2026-12-28T20:36:56+00:00</time></span></div>
+    
+    <div class="description">Hacker News 上这篇帖子介绍了一个名为 Umber-Finch-check 的 GitHub 项目，声称可帮助用户检查 Claude 相关木马是否在自己的设备上运行。讨论集中在检测思路、误报与漏报、隐私和供应链风险，以及如何验证可疑进程、文件和网络行为。评论者还质疑所谓木马的性质与证据，并争论检测工具本身是否可信。帖子获得 390 分和 128 条评论，体现出开发者对 AI 客户端安全与供应链攻击的高度关注。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">09</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://lava.security/blog/ansible-galaxy-compromise">Major breach of Ansible&#x27;s official registry</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-28T17:00:54+00:00">2026-12-28T17:00:54+00:00</time></span></div>
+    
+    <div class="description">Hacker News 上关于 Ansible 官方 registry 遭重大入侵的讨论获得 379 分和 87 条评论。帖子指向 Lava Security 的分析，社区聚焦 Ansible Galaxy 的供应链风险，包括恶意角色或集合、发布者账号与信任机制、签名和审计不足，以及运维团队应如何排查受影响内容、收紧权限并加强依赖验证。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">10</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/">A SpaceX Odyssey: Hacking the Starlink User Terminal</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-28T13:07:00+00:00">2026-12-28T13:07:00+00:00</time></span></div>
+    
+    <div class="description">Hacker News 上这条讨论聚焦 CCC 演讲《A SpaceX Odyssey: Hacking the Starlink User Terminal》。研究者拆解星链用户终端，绕过安全启动取得 root 权限，读取固件与密钥，并披露若干漏洞，SpaceX 已部分修复。评论区围绕安全研究伦理、法律边界、硬件成本、漏洞披露流程以及卫星互联网在地缘政治与军事场景中的风险展开，也讨论此类研究对普通用户和产业链的实际影响。</div>
+    <div class="meta source-line">hn</div>
+  </div>
+</article></div>
+  </section>
+<section>
+    <div class="section-head"><span class="section-no">04</span><h2>GitHub Trending</h2></div>
+    <p class="section-subtitle">Daily · Top 10</p>
+    <div class="items"><article class="item">
+  <div class="item-no">01</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">Agent Sprite Forge 是一个用 Python 编写的开源项目，提供一组智能体技能，能把一句自然语言请求直接转化为 2D 游戏美术资源，包括角色、动作和地图，如今还能生成可直接在浏览器中游玩的完整小游戏。项目今日新增约 1490 颗星，热度上升明显。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">02</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">Horizon 是一个用 Python 开发的开源项目，定位为个人 AI 新闻雷达。它借助 AI 从海量资讯中过滤噪音，只保留真正有价值的信号，帮助用户构建专属的新闻信息流。使用者可以按兴趣设定关注主题，让每日阅读更高效、更克制。项目今日新增约 1851 个星标，社区关注度正在快速上升。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">03</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">thisnick/agent-wechat 是一个用 Rust 编写的开源微信客户端替代方案，目标是在桌面端之外同时提供命令行、API 以及面向 AI 智能体的接入能力，让开发者能够通过脚本与自动化流程收发消息、构建基于微信的智能助手。项目今日在 GitHub 上新增约 873 枚星标，热度上升较快，适合关注即时通讯自动化与 AI 代理集成的开发者参考研究。</div>
+    <div class="meta source-line">Rust</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">04</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">BitterSecurity/Decepticon 是 GitHub 上一个用 Python 编写的开源项目，定位为面向红队场景的自主黑客智能体，目标是把侦察、漏洞发现与利用等环节交由智能体自主推进，帮助安全人员在授权测试中提升效率。项目今日新增约 1,547 颗星，关注度快速上升。使用时应遵守法律法规，仅在获得授权的环境中开展安全研究与渗透测试。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">05</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/NVIDIA/warp">NVIDIA/warp</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">NVIDIA Warp 是一个面向 GPU 加速计算的开源 Python 框架，聚焦仿真、机器人与机器学习等场景。它让开发者能够用 Python 编写高性能并行程序，并在 NVIDIA GPU 上高效运行，适用于物理仿真、机器人控制和机器学习工作流。该项目今日新增约 680 颗星，显示出开发者社区对其关注度较高。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">06</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/lusor-ai/lusor">lusor-ai/lusor</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">lusor 是 lusor-ai 团队的开源项目，使用 TypeScript 编写，致力于把智能体带到移动端。它支持在云端大规模部署真实的 iPhone 和 Android 设备，让智能体能够直接操作真实手机并完成移动端任务。项目今日新增 922 星，热度快速上升，适合关注移动智能体与云真机部署的开发者了解。</div>
+    <div class="meta source-line">TypeScript</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">07</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/google/or-tools">google/or-tools</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">google/or-tools 是谷歌开源的运筹优化工具套件，核心用 C++ 实现，并提供 Python、Java、C 等多种语言接口。项目集成了线性规划、混合整数规划、约束规划求解器 CP-SAT、车辆路径问题求解、网络流以及装箱等多种优化算法，可用于排班调度、物流路径规划、资源分配等实际场景。它接口友好、文档完善、性能强劲，既适合学术研究也适合工业落地，是运筹优化领域最受欢迎的开源库之一，近日单日新增约六百余颗星标，热度持续攀升。</div>
+    <div class="meta source-line">C++</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">08</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/yushui2022/Moltskin-Browser">yushui2022/Moltskin-Browser</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">Moltskin-Browser 是 yushui2022 在 GitHub 上开源的反检测指纹浏览器项目，主要使用 Python 开发，基于经过修补的 Chromium 构建。项目提供隔离的浏览器配置文件、代理支持以及本地运行时，面向 Claude、GPT/Codex、Antigravity 和 MCP 等 AI 代理场景，帮助实现环境隔离与指纹管理。该项目今日新增约 532 星，受到开发者关注。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">09</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">Agent-Reach 是一个用 Python 编写的开源项目，目标是让 AI 智能体能够看到整个互联网。它提供统一的命令行工具，让智能体能够读取并搜索 Twitter、Reddit、YouTube、GitHub、哔哩哔哩和小红书等平台上的内容，而且无需支付任何 API 费用，就能零成本接入多个信息源。项目今日新增 2228 颗星，热度持续攀升，适合需要联网检索能力的智能体应用快速集成。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">10</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">MinerU 是 OpenDataLab 开源的 Python 文档解析项目，专注于将 PDF、Office 等格式复杂、版式多样的文档转换为大模型可直接消化的 Markdown 与 JSON 结果，便于接入智能体工作流进行检索、问答与内容生成。项目内置版面分析、公式与表格识别、阅读顺序还原等能力，能较好保留原文结构，减少手工清洗与二次处理成本。今日该项目新增 1076 星，热度持续攀升，适合需要批量解析文档的开发者与研究团队使用。</div>
+    <div class="meta source-line">Python</div>
+  </div>
+</article></div>
+  </section>
+<section>
+    <div class="section-head"><span class="section-no">05</span><h2>YouTube</h2></div>
+    
+    <div class="items"><article class="item">
+  <div class="item-no">01</div>
+  <div class="item-main">
+    <div class="media-layout">
+      <div><a href="https://www.youtube.com/watch?v=ENfIOhcxbWg"><img class="thumb" src="https://i.ytimg.com/vi/ENfIOhcxbWg/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div class="media-body">
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=ENfIOhcxbWg">Build a Personal Agent with Exa Search — Jakub Hojsan, Exa</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-17">2026-12-17</time></span></div>
+        <div class="description">Exa 的 Jakub Hojsan 演示用 Exa Search 搭建个人 agent，并讲解搜索接入方法。</div>
+        <div class="video-meta"><div class="meta source-line">video</div></div>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">02</div>
+  <div class="item-main">
+    <div class="media-layout">
+      <div><a href="https://www.youtube.com/watch?v=d9EXwn1Eshs"><img class="thumb" src="https://i.ytimg.com/vi/d9EXwn1Eshs/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div class="media-body">
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=d9EXwn1Eshs">Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-16">2026-12-16</time></span></div>
+        <div class="description">能看清 Sonar 的 Gitar 如何在 CI 中用 AI 验证代码变更并拦截问题的具体流程。</div>
+        <div class="video-meta"><div class="meta source-line">video</div></div>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">03</div>
+  <div class="item-main">
+    <div class="media-layout">
+      <div><a href="https://www.youtube.com/watch?v=EgWnOHcr_XQ"><img class="thumb" src="https://i.ytimg.com/vi/EgWnOHcr_XQ/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div class="media-body">
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=EgWnOHcr_XQ">Xendit Built A Company Doing $70B In Payments By Starting With Lego</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-22">2026-12-22</time></span></div>
+        <div class="description">视频里Xendit用乐高式模块化方法起步，把支付公司做到700亿美元规模，讲清了小团队怎么搭可复用系统。</div>
+        <div class="video-meta"><div class="meta source-line">video</div></div>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">04</div>
+  <div class="item-main">
+    <div class="media-layout">
+      <div><a href="https://www.youtube.com/watch?v=cg-hhrSNXtg"><img class="thumb" src="https://i.ytimg.com/vi/cg-hhrSNXtg/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div class="media-body">
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=cg-hhrSNXtg">How DoorDash Is Building For The Agentic Era</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-15">2026-12-15</time></span></div>
+        <div class="description">DoorDash 团队讲他们为 AI 智能体接入点餐与配送所做的系统设计，包含订单链路与权限边界上的具体取舍。</div>
+        <div class="video-meta"><div class="meta source-line">video</div></div>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">05</div>
+  <div class="item-main">
+    <div class="media-layout">
+      <div><a href="https://www.youtube.com/watch?v=mY9lemOtqmU"><img class="thumb" src="https://i.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></a></div>
+      <div class="media-body">
+        <div class="title-line"><a class="title-link" href="https://www.youtube.com/watch?v=mY9lemOtqmU">The latest from our biology team</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-17">2026-12-17</time></span></div>
+        <div class="description">视频由你们生物学团队亲自讲解最新实验方法，能直接听到一线研发如何设计对照和验证结论。</div>
+        <div class="video-meta"><div class="meta source-line">video</div></div>
+      </div>
+    </div>
+  </div>
+</article></div>
+  </section>
+<section>
+    <div class="section-head"><span class="section-no">08</span><h2>Papers</h2></div>
+    
+    <div class="items"><article class="item">
+  <div class="item-no">01</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2612.41455v1">WorldShop: Training-Free Scene Editing for Interactive World Models</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">自回归世界模型可由单张参考图像生成可交互探索的环境，并随用户移动逐块生成未见内容，但修改已生成内容仍较困难。现有方法通常需要专门训练，或依赖离线编辑流程而打断交互式生成。本文提出 WorldShop，一种无需训练的 rollout 内世界编辑框架，可在持续探索过程中对已生成内容进行持久修改。其核心思想是将模型上下文记忆作为编辑接口：把重叠的记忆观测投影为统一全景图，执行用户请求的编辑，并将变化同步至存储的潜在历史，再由更新后的记忆引导后续生成。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">02</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2612.41454v1">WAM Beats VLA on Most Tasks in a Controlled Comparison</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">该论文对VLA和WAM进行受控比较，采用Qwen3-VL-8B与Wan2.2-TI2V-5B及其冻结文本编码器两个规模相近的预训练骨干，分别搭配相同设计的638M流匹配动作专家，并在相同机器人演示和训练计划下训练Q-VLA与W-WAM。W-WAM仅在训练时预测未来帧，推理时直接由当前观测生成动作。结果显示，在LIBERO、RoboTwin和RoboCasa中，W-WAM赢得114项任务中的62项，20项持平，且三项基准的总体成功率均更高。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">03</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2612.41450v1">RSIBench: Can AI Agents Improve Their Own Harnesses?</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">该论文提出RSIBench基准，检验AI智能体能否改进自身运行框架。递归自我改进依赖系统不断改进自身并重复这一循环，而智能体的运行框架日益影响语言模型如何使用上下文、工具和反馈。RSIBench让智能体在模型权重固定时，根据任务轨迹修改开源Pi框架；若修改提升训练任务表现就替换当前框架，并继续解题和提出下一轮修改。该基准旨在评估最终框架能否泛化到未见任务，以及哪些框架改动真正有效。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">04</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2612.41447v1">Strongly Language-Centric Causal World Models</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">该论文提出强语言中心因果世界模型，主张语言比像素更适合建模世界中的因果推进。作者从语言粒度和语言整合两个维度定义语言中心性：前者由每帧文本词元数和文本更新频率衡量，后者反映语言模型与视频生成器的协作紧密程度。方法上，模型每隔数帧由语言模型生成下一密集状态，以细粒度文本尽可能描述场景，流匹配视频生成器仅作为渲染器补足文本未涵盖的视觉细节，二者通过共享注意力协同工作。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">05</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2612.41437v1">RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">本文提出RUA-R1，一种面向机器人使用代理的通用模型，基于Qwen3.8-27B仅通过在线强化学习训练，覆盖七个模拟器、五种物理引擎、十种机器人形态和13,890个场景。为支持大规模异构训练，RUA-Harness利用三维几何感知、动作分块和共享坐标系实现跨形态探索，RUA-Infra缓解20倍回合时长偏差下的异步采样失衡，DAGPO则解耦异步组策略优化以提升训练稳定性与泛化能力。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">06</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2612.41435v1">Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">本文提出Ramulus，一个面向长期科研的多智能体系统。它用普通程序维护由主张构成的树，使研究能在不同智能体和不同研究阶段之间接续，缓解单次会话中判断力衰减与工作终止的问题。Ramulus解决了平面Delaunay三角剖分最坏拉伸因子这一近四十年未决问题，此前最好下界为1.5932、上界为1.5949，并以两种不同方式证明了该值。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">07</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2612.41432v1">Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">本文提出循环权重空间编程，让大语言模型把算法的一步写入一个变换器块的权重，再由循环变换器按输入需要重复执行该块。在 Maze Hard 上，仅含两万权重的写入式变换器解决全部测试迷宫，梯度下降训练同一架构成功率为零，十六倍宽且训练更充分的变体仍为零。由于循环重复单步确定性操作，写入权重可泛化到十万乘十万迷宫。该方法还适用于另外八个基准，各基准写入式变换器均达百分之百，令牌成本仅一至三十七美元。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article>
+<article class="item">
+  <div class="item-no">08</div>
+  <div class="item-main">
+    <div class="title-line"><a class="title-link" href="http://arxiv.org/abs/2612.41429v1">Auditing LLM-as-a-Judge Biases in Decision Models</a><span class="meta inline-time"><time class="rel-time" datetime="2026-12-29">2026-12-29</time></span></div>
+    
+    <div class="description">本文审计决策模型中的大语言模型裁判偏见。近期决策模型即系统一模型，经训练直接输出各选项概率，当概率越过阈值时系统行动，因此能改变概率的线索会改变结果。生成式裁判易受位置、多数、权威和自我作者影响，而决策模型由这些模型作为骨干训练。研究审计20个决策模型中的七类偏见，并比较19个开放权重模型与其骨干。对六类偏见，比较单一细节变化前后选项概率；对骨干偏好，则让模型判断来自其骨干与无关模型的盲配对。测试、请求和判断以DECIBEL公开。总体上，决策模型偏好首个开放式答案，遵循权威陈述，并偏好其骨干的答案。</div>
+    <div class="meta source-line">paper</div>
+  </div>
+</article></div>
+  </section>
+  
+  <section><div class="section-head"><span class="section-no">09</span><h2>方向雷达</h2></div><div class='ledger'><div class="led-cap"><span>01</span>钱去哪了</div><div class="led-row"><div class="led-key">AI代办客服</div><div class="led-val"><p>消费者侧Agent替人打电话申诉，企业侧开始开放接口</p><div class="led-tags"><span>Pine AI、Decagon</span></div></div></div><div class="led-row"><div class="led-key">AI知识内容</div><div class="led-val"><p>AI答案泛滥后，长视频深度内容反成稀缺资产</p><div class="led-tags"><span>B站</span></div></div></div><div class="led-cap"><span>02</span>我能做什么开源项目</div><div class="led-row"><div class="led-key led-key-mono"><strong>sqlite-remote-snapshot</strong></div><div class="led-val"><p>小磁盘实例做不了本地快照，远程增量备份是真空档</p><div class="led-tags"><span>MVP 一条命令把 SQLite 库经 SSH 增量快照到远端，带…</span><span>栈 Python/sqlite3_rsync/SSH</span></div></div></div><div class="led-row"><div class="led-key led-key-mono"><strong>datasette-mcp-charts</strong></div><div class="led-val"><p>Datasette 已内置 MCP，缺的是让模型直接出图那一层</p><div class="led-tags"><span>MVP 给任意 Datasette 实例挂 MCP，模型可查表并生…</span><span>栈 Python/Datasette/MCP</span></div></div></div><div class="led-cap"><span>03</span>名人原句</div><blockquote class="led-quote">Among the many already existing effects of AI has been a great de-individualization.<cite>Simon Willison · Simon Willison's Weblog · <a href="https://simonwillison.net/2026/Nov/26/jack-despain-zhou/">原文</a></cite></blockquote><div class="led-cap"><span>04</span>一句话</div><p class="led-line">AI 从屏幕里走出来替人办事，深度内容与数据工具同步升值。</p></div></section><section><div class="section-head"><span class="section-no">10</span><h2>岗位</h2></div><div class='ledger'><div class="stat-top"><div class="stat-num">96</div><div class="stat-meta"><span></span><span>昨日 0</span><span>最大方向 后端/服务端 44.8%</span><span class="stat-dim">同比：数据累计 17/7 天</span></div></div><div class="stat-body"><svg class="donut" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="岗位方向占比"><circle cx="75.0" cy="75.0" r="54" fill="none" stroke="#1c1c1c" stroke-width="18" stroke-dasharray="151.97 187.32" stroke-dashoffset="-0.00" transform="rotate(-90 75.0 75.0)"><title>后端/服务端 43 · 44.8%</title></circle><circle cx="75.0" cy="75.0" r="54" fill="none" stroke="#4a463f" stroke-width="18" stroke-dasharray="60.08 279.21" stroke-dashoffset="-151.97" transform="rotate(-90 75.0 75.0)"><title>前端/全栈 17 · 17.7%</title></circle><circle cx="75.0" cy="75.0" r="54" fill="none" stroke="#6e6c66" stroke-width="18" stroke-dasharray="60.08 279.21" stroke-dashoffset="-212.06" transform="rotate(-90 75.0 75.0)"><title>芯片/半导体 17 · 17.7%</title></circle><circle cx="75.0" cy="75.0" r="54" fill="none" stroke="#8a8378" stroke-width="18" stroke-dasharray="35.34 303.95" stroke-dashoffset="-272.14" transform="rotate(-90 75.0 75.0)"><title>数据 10 · 10.4%</title></circle><circle cx="75.0" cy="75.0" r="54" fill="none" stroke="#a8a29a" stroke-width="18" stroke-dasharray="31.81 307.48" stroke-dashoffset="-307.48" transform="rotate(-90 75.0 75.0)"><title>测试/质量 9 · 9.4%</title></circle></svg><div class="jobs-table"><div class="jobs-row jobs-head"><div>方向</div><div>条数</div><div>占比</div><div>环比</div></div><div class="jobs-row"><div class="jobs-dir">后端/服务端</div><div class="jobs-n">43</div><div class="jobs-n">44.8%</div><div class="jobs-n">—</div></div><div class="jobs-row"><div class="jobs-dir">前端/全栈</div><div class="jobs-n">17</div><div class="jobs-n">17.7%</div><div class="jobs-n">—</div></div><div class="jobs-row"><div class="jobs-dir">芯片/半导体</div><div class="jobs-n">17</div><div class="jobs-n">17.7%</div><div class="jobs-n">—</div></div><div class="jobs-row"><div class="jobs-dir">数据</div><div class="jobs-n">10</div><div class="jobs-n">10.4%</div><div class="jobs-n">—</div></div><div class="jobs-row"><div class="jobs-dir">测试/质量</div><div class="jobs-n">9</div><div class="jobs-n">9.4%</div><div class="jobs-n">—</div></div></div></div><p class="stat-dim">（上次快照 2026-11-27，间隔 2 天）</p></div></section>
+  <footer class="brief-footer">
+    <a href="/history/">History</a>
+    <span class="footer-sep">·</span>
+    <a href="/rss.xml">RSS</a>
+  </footer>
+</main>
+<script>
+(function() {
+  function relative(iso) {
+    const then = new Date(iso);
+    if (isNaN(then.getTime())) return iso;
+    const diff = Math.floor((Date.now() - then.getTime()) / 1000);
+    if (diff < 60) return 'just now';
+    if (diff < 3600) return Math.floor(diff / 60) + ' min ago';
+    if (diff < 86400) return Math.floor(diff / 3600) + ' hr ago';
+    if (diff < 2592000) return Math.floor(diff / 86400) + ' d ago';
+    const months = Math.floor(diff / 2592000);
+    if (months < 12) return months + ' mo ago';
+    return Math.floor(months / 12) + ' yr ago';
+  }
+  document.querySelectorAll('.rel-time').forEach(el => {
+    const iso = el.getAttribute('datetime');
+    if (iso) el.textContent = relative(iso);
+  });
+})();
+</script>
+</body>
+</html>
